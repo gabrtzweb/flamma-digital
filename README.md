@@ -12,12 +12,12 @@ Through the site, potential clients can learn more about our work, explore our s
 
 * Astro (Framework)
 * HTML/CSS/JavaScript
-* Hosted on Netlify
+* Hosted on GitHub Pages
 
 ## Live Site
 
 Check out the live website here:
-https://flamma.digital/
+<https://gabrtzweb.github.io/flamma-digital/>
 
 ## Contact
 

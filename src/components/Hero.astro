@@ -4,11 +4,13 @@ import avatar1 from '../assets/avatar-1.png';
 import avatar2 from '../assets/avatar-2.png';
 import avatar3 from '../assets/avatar-3.png';
 import avatar4 from '../assets/avatar-4.png';
+
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 ---
 
 <section class="hero" id="hero">
   <video class="hero-bg-video" autoplay muted loop playsinline>
-    <source src="/assets/hero-background.mov" type="video/mp4" />
+    <source src={`${base}assets/hero-background.mov`} type="video/mp4" />
   </video>
 
   <div class="hero-content">
