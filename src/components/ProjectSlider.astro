@@ -6,6 +6,7 @@ interface Slide {
   src: ImageMetadata;
   alt: string;
   caption: string;
+  captionKey?: string;
   fit?: "cover" | "contain";
 }
 
@@ -36,7 +37,11 @@ const {
   <div class="slider-viewport">
     <div class="slider-track" data-slider-track>
       {slides.map((slide, idx) => (
-        <div class="slider-slide" data-caption={slide.caption}>
+        <div
+          class="slider-slide"
+          data-caption={slide.caption}
+          data-i18n-caption={slide.captionKey}
+        >
           <Image
             src={slide.src}
             alt={slide.alt}
@@ -122,6 +127,13 @@ const {
 
     prevBtn?.addEventListener("click", () => goTo(current - 1));
     nextBtn?.addEventListener("click", () => goTo(current + 1));
+
+    window.addEventListener("flamma:langchange", () => {
+      if (captionEl) {
+        const label = slides[current].dataset.caption || "";
+        captionEl.textContent = `${current + 1} / ${slides.length} — ${label}`;
+      }
+    });
 
     slider.setAttribute("tabindex", "0");
     slider.addEventListener("keydown", (e) => {

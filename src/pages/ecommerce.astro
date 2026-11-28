@@ -16,138 +16,41 @@ import mundomoob from "../assets/mundomoob.png";
 import belamagazine from "../assets/belamagazine.png";
 import botrelJoias from "../assets/portfolio/botrel-joias-new.png";
 import piticosPetshop from "../assets/portfolio/piticos-petshop.png";
+import enUS from "../i18n/en-us.json";
 
 const base = import.meta.env.BASE_URL.replace(/\/?$/, "/");
+const t = enUS.ecommerce;
+const c = enUS.common;
+const marqueeItems = t.marquee;
 
-const marqueeItems = [
-  "SHOPIFY SOLUTIONS",
-  "CUSTOM THEMES",
-  "HIGH CONVERSION",
-  "LIQUID 2.0",
-  "STORE PERFORMANCE",
-  "OMNICHANNEL SALES",
-  "SHOPIFY PLUS",
-  "TAILORED UX",
+const highlightMeta = [
+  { num: "01", tone: "blue" },
+  { num: "02", tone: "cream" },
+  { num: "03", tone: "butter" },
+  { num: "04", tone: "lavender" },
 ];
 
-const highlights = [
-  {
-    num: "01",
-    tone: "blue",
-    title: "Ease of use and rich features",
-    text: "A user-friendly interface with no technical team required, plus plenty of Shopify App Store apps to customize your store your way.",
-  },
-  {
-    num: "02",
-    tone: "cream",
-    title: "Security and scalability",
-    text: "Secure and scalable: with SSL and PCI DSS, Shopify protects your data and grows with your business, from startups to enterprises.",
-  },
-  {
-    num: "03",
-    tone: "butter",
-    title: "Complete app ecosystem",
-    text: "Connect your store to social media, sales channels, marketing tools, and even shipping platforms with ease — all in one place.",
-  },
-  {
-    num: "04",
-    tone: "lavender",
-    title: "24/7 support team",
-    text: "Continuous assistance to keep your store online, with fast and direct account support, no long queues or ticket delays.",
-  },
+const featureMeta = [
+  { img: featureCard1, tone: "blue", tilt: "left" },
+  { img: featureCard2, tone: "butter", tilt: "right" },
+  { img: featureCard3, tone: "lavender", tilt: "left-sm" },
 ];
 
-const features = [
-  {
-    img: featureCard1,
-    alt: "Real-time insights",
-    tone: "blue",
-    tilt: "left",
-    tag: "ANALYTICS",
-    title: "Real-time insights",
-    text: "Monitor your campaigns in real time to maximize effectiveness and identify opportunities for improvement.",
-  },
-  {
-    img: featureCard2,
-    alt: "Realistic data",
-    tone: "butter",
-    tilt: "right",
-    tag: "PERFORMANCE",
-    title: "Realistic data",
-    text: "Leverage analytics to streamline workflows, boost engagement, and make smarter decisions.",
-  },
-  {
-    img: featureCard3,
-    alt: "Publish across multiple channels",
-    tone: "lavender",
-    tilt: "left-sm",
-    tag: "OMNICHANNEL",
-    title: "Publish across multiple channels",
-    text: "Use multichannel integration and show up everywhere your customers browse.",
-  },
-];
-
-const advantages = [
-  "Essential Apps",
-  "Data Security",
-  "Scalability",
-  "Payment Integration",
-  "Simplified Management",
-  "Marketing Integration",
-  "Mobile-Friendly",
-  "SEO Optimized",
-];
-
-const faqs = [
-  {
-    code: "Q—01",
-    tag: "PLATFORM",
-    question: "What is Shopify?",
-    answer:
-      "Shopify is the world's most used e-commerce platform, allowing you to create and manage online stores easily and professionally, with advanced sales, payment, and marketing features built in.",
-  },
-  {
-    code: "Q—02",
-    tag: "MANAGEMENT",
-    question: "How will I manage my store?",
-    answer:
-      "After launch, you will have full access to the Shopify admin panel, where you can manage products, orders, customers, and reports intuitively. We also provide training so you feel comfortable with the platform.",
-  },
-  {
-    code: "Q—03",
-    tag: "SUPPORT",
-    question: "Do you offer post-launch support?",
-    answer:
-      "Yes! We offer post-launch support to ensure your store runs perfectly. Our plans include technical support, updates, and ongoing guidance to resolve any questions you may have.",
-  },
-  {
-    code: "Q—04",
-    tag: "TIMELINE",
-    question: "How long does it take to launch my store?",
-    answer:
-      "The timeline depends on project complexity, but typically between 2 and 6 weeks. Simpler projects can be delivered faster, while stores with advanced features take a bit longer.",
-  },
-  {
-    code: "Q—05",
-    tag: "MOBILE",
-    question: "Are your stores mobile responsive?",
-    answer:
-      "Yes, all stores we develop are fully responsive and mobile-optimized, ensuring an excellent shopping experience on any device.",
-  },
-];
+const faqCodes = ["Q—01", "Q—02", "Q—03", "Q—04", "Q—05"];
 ---
 
 <HubLayout
   lang="en"
-  title="Shopify Solutions | Flamma Digital"
+  title={t.pageTitle}
+  titleKey="ecommerce.pageTitle"
   description="Transform your business with Shopify solutions from Flamma Digital: custom design, performance, and expert support for e-commerce."
 >
   <div class="ecom-page">
     <!-- Minimal sticky header matching /games and /web -->
     <header class="ecom-header">
       <div class="container ecom-header__inner">
-        <a href={base} class="ecom-back">← Back to Flamma Digital</a>
-        <span class="ecom-pill">SHOPIFY SOLUTIONS • LIVE</span>
+        <a href={base} class="ecom-back" data-i18n="common.backToHub">{c.backToHub}</a>
+        <span class="ecom-pill" data-i18n="ecommerce.pill">{t.pill}</span>
       </div>
     </header>
 
@@ -172,22 +75,20 @@ const faqs = [
               <Image src={avatar3} width={30} height={30} alt="Merchant 3" loading="eager" />
               <Image src={avatar4} width={30} height={30} alt="Merchant 4" loading="eager" />
             </div>
-            <p class="social-proof__text">
-              Join over <strong><span id="merchantCount" data-start="72894" data-end="91425">91,425</span>+ merchants</strong> already using Shopify.
-            </p>
+            <p class="social-proof__text" data-i18n-html="ecommerce.hero.socialProofHtml" set:html={t.hero.socialProofHtml} />
           </div>
 
           <h1 class="hero__title">
-            Elevate your eCommerce<br />
-            <span class="hero__title-accent">to the next level.</span>
+            <span data-i18n="ecommerce.hero.titleLine1">{t.hero.titleLine1}</span><br />
+            <span class="hero__title-accent" data-i18n="ecommerce.hero.titleAccent">{t.hero.titleAccent}</span>
           </h1>
 
-          <p class="hero__sub">
-            Transform your local business into a true sales and performance machine, powered by Shopify technology.
+          <p class="hero__sub" data-i18n="ecommerce.hero.sub">
+            {t.hero.sub}
           </p>
 
           <a href="#solution" class="hero__scroll">
-            <span>Explore solutions</span>
+            <span data-i18n="ecommerce.hero.cta">{t.hero.cta}</span>
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
               <path d="M12 5v14" />
               <path d="m19 12-7 7-7-7" />
@@ -200,17 +101,17 @@ const faqs = [
       <div class="marquee-wrap" aria-hidden="true">
         <div class="marquee-track">
           <div class="marquee-group">
-            {marqueeItems.map((item) => (
+            {marqueeItems.map((item, idx) => (
               <>
-                <span>{item}</span>
+                <span data-i18n={`ecommerce.marquee.${idx}`}>{item}</span>
                 <span class="marquee-star">✦</span>
               </>
             ))}
           </div>
           <div class="marquee-group" aria-hidden="true">
-            {marqueeItems.map((item) => (
+            {marqueeItems.map((item, idx) => (
               <>
-                <span>{item}</span>
+                <span data-i18n={`ecommerce.marquee.${idx}`}>{item}</span>
                 <span class="marquee-star">✦</span>
               </>
             ))}
@@ -225,13 +126,13 @@ const faqs = [
         <div class="container">
           <div class="solution__split">
             <div class="solution__copy">
-              <p class="eyebrow">BEST SOLUTIONS</p>
+              <p class="eyebrow" data-i18n="ecommerce.solution.eyebrow">{t.solution.eyebrow}</p>
               <h2 class="section-title">
-                WHY CHOOSE<br />
-                <span class="text-blue">SHOPIFY?</span>
+                <span data-i18n="ecommerce.solution.titleLine1">{t.solution.titleLine1}</span><br />
+                <span class="text-blue" data-i18n="ecommerce.solution.titleAccent">{t.solution.titleAccent}</span>
               </h2>
-              <p class="section-desc">
-                We especially recommend it for teams that are not very large and need a practical way to manage all day-to-day eCommerce demands. If you are looking for better workflow efficiency, exclusive design, and easier sales management for your online store, Shopify is an excellent solution.
+              <p class="section-desc" data-i18n="ecommerce.solution.desc">
+                {t.solution.desc}
               </p>
 
               <a
@@ -240,7 +141,7 @@ const faqs = [
                 rel="noopener noreferrer"
                 class="btn btn--blue"
               >
-                <span>I want to create a Shopify store</span>
+                <span data-i18n="ecommerce.solution.cta">{t.solution.cta}</span>
                 <span aria-hidden="true">↗</span>
               </a>
             </div>
@@ -259,14 +160,14 @@ const faqs = [
           </div>
 
           <div class="highlights-grid">
-            {highlights.map((item) => (
-              <article class={`highlight-card highlight-card--${item.tone}`}>
+            {t.solution.highlights.map((item, idx) => (
+              <article class={`highlight-card highlight-card--${highlightMeta[idx].tone}`}>
                 <div class="highlight-card__top">
-                  <span class="highlight-card__num">{item.num}</span>
+                  <span class="highlight-card__num">{highlightMeta[idx].num}</span>
                   <span class="highlight-card__dot" aria-hidden="true">✦</span>
                 </div>
-                <h3>{item.title}</h3>
-                <p>{item.text}</p>
+                <h3 data-i18n={`ecommerce.solution.highlights.${idx}.title`}>{item.title}</h3>
+                <p data-i18n={`ecommerce.solution.highlights.${idx}.text`}>{item.text}</p>
               </article>
             ))}
           </div>
@@ -280,35 +181,35 @@ const faqs = [
         <div class="container">
           <div class="section-head">
             <div>
-              <p class="eyebrow">AVAILABLE FEATURES</p>
+              <p class="eyebrow" data-i18n="ecommerce.features.eyebrow">{t.features.eyebrow}</p>
               <h2 class="section-title">
-                SELL HERE, THERE AND<br />
-                <span class="text-blue">ANYWHERE!</span>
+                <span data-i18n="ecommerce.features.titleLine1">{t.features.titleLine1}</span><br />
+                <span class="text-blue" data-i18n="ecommerce.features.titleAccent">{t.features.titleAccent}</span>
               </h2>
             </div>
-            <p class="section-aside">
-              Reach customers everywhere — selling online, on marketplaces, in person, B2B, and on any device.
+            <p class="section-aside" data-i18n="ecommerce.features.aside">
+              {t.features.aside}
             </p>
           </div>
 
           <div class="features-grid">
-            {features.map((feat) => (
-              <article class={`feature-card feature-card--${feat.tone} feature-card--tilt-${feat.tilt}`}>
+            {t.features.cards.map((feat, idx) => (
+              <article class={`feature-card feature-card--${featureMeta[idx].tone} feature-card--tilt-${featureMeta[idx].tilt}`}>
                 <div class="feature-card__media">
-                  <span class="feature-card__tag">{feat.tag}</span>
-                  <Image src={feat.img} alt={feat.alt} width={520} />
+                  <span class="feature-card__tag" data-i18n={`ecommerce.features.cards.${idx}.tag`}>{feat.tag}</span>
+                  <Image src={featureMeta[idx].img} alt={feat.title} width={520} />
                 </div>
                 <div class="feature-card__body">
-                  <h3>{feat.title}</h3>
-                  <p>{feat.text}</p>
+                  <h3 data-i18n={`ecommerce.features.cards.${idx}.title`}>{feat.title}</h3>
+                  <p data-i18n={`ecommerce.features.cards.${idx}.text`}>{feat.text}</p>
                 </div>
               </article>
             ))}
           </div>
 
           <div class="advantages-wrap" aria-label="Platform advantages">
-            {advantages.map((adv) => (
-              <span class="adv-pill">✦ {adv}</span>
+            {t.features.advantages.map((adv, idx) => (
+              <span class="adv-pill" data-i18n={`ecommerce.features.advantages.${idx}`}>{adv}</span>
             ))}
           </div>
         </div>
@@ -321,9 +222,9 @@ const faqs = [
         <div class="container">
           <div class="cta-box">
             <div class="cta-box__copy">
-              <p class="eyebrow eyebrow--light">READY TO SCALE?</p>
-              <h2 class="cta-box__title">
-                Interested and need a personalized, high-quality service?
+              <p class="eyebrow eyebrow--light" data-i18n="ecommerce.cta.eyebrow">{t.cta.eyebrow}</p>
+              <h2 class="cta-box__title" data-i18n="ecommerce.cta.title">
+                {t.cta.title}
               </h2>
             </div>
             <a
@@ -335,7 +236,7 @@ const faqs = [
               <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 256 256">
                 <path d="M187.3,159.06A36.09,36.09,0,0,1,152,188a84.09,84.09,0,0,1-84-84A36.09,36.09,0,0,1,96.94,68.7,12,12,0,0,1,110,75.1l11.48,23a12,12,0,0,1-.75,12l-8.52,12.78a44.56,44.56,0,0,0,20.91,20.91l12.78-8.52a12,12,0,0,1,12-.75l23,11.48A12,12,0,0,1,187.3,159.06ZM236,128A108,108,0,0,1,78.77,224.15L46.34,235A20,20,0,0,1,21,209.66l10.81-32.43A108,108,0,1,1,236,128Zm-24,0A84,84,0,1,0,55.27,170.06a12,12,0,0,1,1,9.81l-9.93,29.79,29.79-9.93a12.1,12.1,0,0,1,3.8-.62,12,12,0,0,1,6,1.62A84,84,0,0,0,212,128Z" />
               </svg>
-              <span>Get in touch ↗</span>
+              <span data-i18n="ecommerce.cta.btn">{t.cta.btn}</span>
             </a>
           </div>
         </div>
@@ -348,14 +249,14 @@ const faqs = [
         <div class="container">
           <div class="section-head">
             <div>
-              <p class="eyebrow">MY STORE PORTFOLIO</p>
+              <p class="eyebrow" data-i18n="ecommerce.portfolio.eyebrow">{t.portfolio.eyebrow}</p>
               <h2 class="section-title">
-                SHOPIFY STORES<br />
-                <span class="text-blue">I'VE BUILT.</span>
+                <span data-i18n="ecommerce.portfolio.titleLine1">{t.portfolio.titleLine1}</span><br />
+                <span class="text-blue" data-i18n="ecommerce.portfolio.titleAccent">{t.portfolio.titleAccent}</span>
               </h2>
             </div>
-            <p class="section-aside">
-              Real e-commerce storefronts I designed and developed — custom-built for conversion and full merchant control.
+            <p class="section-aside" data-i18n="ecommerce.portfolio.aside">
+              {t.portfolio.aside}
             </p>
           </div>
 
@@ -368,7 +269,7 @@ const faqs = [
                     <span></span><span></span><span></span>
                   </div>
                   <span class="frame-url">mundomoob.com.br</span>
-                  <span class="frame-status">LIVE</span>
+                  <span class="frame-status" data-i18n="common.live">{c.live}</span>
                 </div>
                 <div class="store-card__screen">
                   <Image src={mundomoob} alt="Mundo Moob — Shopify Store" width={720} />
@@ -377,17 +278,18 @@ const faqs = [
 
               <div class="store-card__body">
                 <div>
-                  <p class="store-card__kicker">SHOPIFY STOREFRONT</p>
+                  <p class="store-card__kicker" data-i18n="ecommerce.portfolio.stores.mundomoob.kicker">{t.portfolio.stores.mundomoob.kicker}</p>
                   <h3>Mundo Moob</h3>
-                  <p class="store-card__desc">Chairs and electronics</p>
+                  <p class="store-card__desc" data-i18n="ecommerce.portfolio.stores.mundomoob.desc">{t.portfolio.stores.mundomoob.desc}</p>
                 </div>
                 <a
                   href="https://www.mundomoob.com.br/"
                   target="_blank"
                   rel="noopener noreferrer"
                   class="btn btn--ink"
+                  data-i18n="common.visitStore"
                 >
-                  Visit store ↗
+                  {c.visitStore}
                 </a>
               </div>
             </article>
@@ -400,7 +302,7 @@ const faqs = [
                     <span></span><span></span><span></span>
                   </div>
                   <span class="frame-url">piticospetshop.com.br</span>
-                  <span class="frame-status frame-status--muted">ARCHIVE</span>
+                  <span class="frame-status frame-status--muted" data-i18n="common.archive">{c.archive}</span>
                 </div>
                 <div class="store-card__screen">
                   <Image src={piticosPetshop} alt="Piticos PetShop — Online Pet Store" width={720} />
@@ -409,11 +311,11 @@ const faqs = [
 
               <div class="store-card__body">
                 <div>
-                  <p class="store-card__kicker">SHOPIFY STOREFRONT • PET SHOP</p>
+                  <p class="store-card__kicker" data-i18n="ecommerce.portfolio.stores.piticos.kicker">{t.portfolio.stores.piticos.kicker}</p>
                   <h3>Piticos PetShop</h3>
-                  <p class="store-card__desc">Pet accessories, curated collections &amp; care</p>
+                  <p class="store-card__desc" data-i18n="ecommerce.portfolio.stores.piticos.desc">{t.portfolio.stores.piticos.desc}</p>
                 </div>
-                <span class="soon-chip">Archived Store</span>
+                <span class="soon-chip" data-i18n="common.archivedStore">{c.archivedStore}</span>
               </div>
             </article>
 
@@ -425,7 +327,7 @@ const faqs = [
                     <span></span><span></span><span></span>
                   </div>
                   <span class="frame-url">botreljoias.com.br</span>
-                  <span class="frame-status">CLIENT STORE</span>
+                  <span class="frame-status" data-i18n="common.clientStore">{c.clientStore}</span>
                 </div>
                 <div class="store-card__screen">
                   <Image src={botrelJoias} alt="Botrel Joias — 18k Gold Wedding Rings" width={720} />
@@ -434,17 +336,18 @@ const faqs = [
 
               <div class="store-card__body">
                 <div>
-                  <p class="store-card__kicker">JEWELRY • E-COMMERCE</p>
+                  <p class="store-card__kicker" data-i18n="ecommerce.portfolio.stores.botrel.kicker">{t.portfolio.stores.botrel.kicker}</p>
                   <h3>Botrel Joias</h3>
-                  <p class="store-card__desc">Handcrafted 18k gold wedding rings &amp; fine jewelry</p>
+                  <p class="store-card__desc" data-i18n="ecommerce.portfolio.stores.botrel.desc">{t.portfolio.stores.botrel.desc}</p>
                 </div>
                 <a
                   href="https://www.botreljoias.com/"
                   target="_blank"
                   rel="noopener noreferrer"
                   class="btn btn--ink"
+                  data-i18n="common.visitStore"
                 >
-                  Visit store ↗
+                  {c.visitStore}
                 </a>
               </div>
             </article>
@@ -457,7 +360,7 @@ const faqs = [
                     <span></span><span></span><span></span>
                   </div>
                   <span class="frame-url">belamagazine.com.br</span>
-                  <span class="frame-status">CLIENT STORE</span>
+                  <span class="frame-status" data-i18n="common.clientStore">{c.clientStore}</span>
                 </div>
                 <div class="store-card__screen">
                   <Image src={belamagazine} alt="Bela Magazine — Shopify Store" width={720} />
@@ -466,17 +369,18 @@ const faqs = [
 
               <div class="store-card__body">
                 <div>
-                  <p class="store-card__kicker">SHOPIFY STOREFRONT • RETAIL</p>
+                  <p class="store-card__kicker" data-i18n="ecommerce.portfolio.stores.bela.kicker">{t.portfolio.stores.bela.kicker}</p>
                   <h3>Bela Magazine</h3>
-                  <p class="store-card__desc">Custom Shopify e-commerce storefront &amp; catalog setup</p>
+                  <p class="store-card__desc" data-i18n="ecommerce.portfolio.stores.bela.desc">{t.portfolio.stores.bela.desc}</p>
                 </div>
                 <a
                   href="https://www.belamagazine.com.br/"
                   target="_blank"
                   rel="noopener noreferrer"
                   class="btn btn--ink"
+                  data-i18n="common.visitStore"
                 >
-                  Visit store ↗
+                  {c.visitStore}
                 </a>
               </div>
             </article>
@@ -491,27 +395,27 @@ const faqs = [
         <div class="container">
           <div class="section-head">
             <div>
-              <p class="eyebrow">FREQUENTLY ASKED QUESTIONS</p>
+              <p class="eyebrow" data-i18n="ecommerce.faq.eyebrow">{t.faq.eyebrow}</p>
               <h2 class="section-title">
-                QUESTIONS? WE HAVE<br />
-                <span class="text-blue">THE ANSWERS!</span>
+                <span data-i18n="ecommerce.faq.titleLine1">{t.faq.titleLine1}</span><br />
+                <span class="text-blue" data-i18n="ecommerce.faq.titleAccent">{t.faq.titleAccent}</span>
               </h2>
             </div>
-            <p class="section-aside">
-              Click any ticket below to stamp and reveal quick answers about our Shopify process.
+            <p class="section-aside" data-i18n="ecommerce.faq.aside">
+              {t.faq.aside}
             </p>
           </div>
 
           <div class="ticket-stack">
-            {faqs.map((item, idx) => (
+            {t.faq.items.map((item, idx) => (
               <details class="ticket" open={idx === 0}>
                 <summary class="ticket__summary">
                   <div class="ticket__stub">
-                    <span class="ticket__code">{item.code}</span>
-                    <span class="ticket__tag">{item.tag}</span>
+                    <span class="ticket__code">{faqCodes[idx]}</span>
+                    <span class="ticket__tag" data-i18n={`ecommerce.faq.items.${idx}.tag`}>{item.tag}</span>
                   </div>
                   <div class="ticket__main">
-                    <span class="ticket__question">{item.question}</span>
+                    <span class="ticket__question" data-i18n={`ecommerce.faq.items.${idx}.question`}>{item.question}</span>
                     <span class="ticket__toggle" aria-hidden="true">+</span>
                   </div>
                 </summary>
@@ -520,7 +424,7 @@ const faqs = [
                     <span>ADMIT ONE</span>
                   </div>
                   <div class="ticket__answer">
-                    <p>{item.answer}</p>
+                    <p data-i18n={`ecommerce.faq.items.${idx}.answer`}>{item.answer}</p>
                   </div>
                 </div>
               </details>
@@ -587,7 +491,7 @@ const faqs = [
     font-family: var(--font-body);
     background: var(--cream);
     color: var(--ink);
-    overflow-x: hidden;
+    overflow-x: clip;
     -webkit-font-smoothing: antialiased;
   }
 
@@ -766,6 +670,7 @@ const faqs = [
   .hero {
     position: relative;
     min-height: calc(100svh - 68px);
+    padding-bottom: 3rem;
     background: #081948;
     color: var(--cream);
     display: flex;
@@ -920,7 +825,7 @@ const faqs = [
     border-top: 2px solid var(--ink);
     border-bottom: 2px solid var(--ink);
     transform: rotate(-1.1deg) scale(1.04);
-    margin: -1.1rem 0 2rem;
+    margin: calc(-1.5rem - 1vw) 0 2rem;
     position: relative;
     z-index: 5;
   }

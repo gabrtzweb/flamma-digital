@@ -1,0 +1,435 @@
+{
+  "common": {
+    "backToHub": "← Voltar para Flamma Digital",
+    "footerNote": "Feito com foco em design & código",
+    "viewOnGithub": "Ver no GitHub ↗",
+    "exploreRepo": "Explorar Repositório ↗",
+    "aboutProject": "SOBRE O PROJETO",
+    "keyHighlights": "PRINCIPAIS DESTAQUES",
+    "privateRepo": "Repositório Privado",
+    "privateRepoLock": "🔒 Repositório Privado",
+    "visitStore": "Visitar loja ↗",
+    "visitSite": "Visitar site ↗",
+    "archivedStore": "Loja Arquivada",
+    "private": "Privado",
+    "clientBuild": "Projeto de cliente",
+    "live": "NO AR",
+    "comingSoon": "EM BREVE",
+    "inDev": "EM DESENV.",
+    "prototype": "PROTÓTIPO",
+    "archive": "ARQUIVO",
+    "archived": "ARQUIVADO",
+    "clientStore": "LOJA DE CLIENTE",
+    "privateRepoBadge": "REPO PRIVADO"
+  },
+  "home": {
+    "pageTitle": "Flamma Digital",
+    "nav": {
+      "projects": "Projetos",
+      "contact": "Contato",
+      "about": "Sobre"
+    },
+    "hero": {
+      "kicker": "ESTÚDIO INDEPENDENTE • PRODUTOS & EXPERIÊNCIAS DIGITAIS",
+      "quoteLine1": "Onde ideias ganham",
+      "quoteAccent": "forma, código & chama.",
+      "sub": "Um hub vivo que reúne meus projetos de design, desenvolvimento web e produtos digitais.",
+      "cta": "Explorar projetos"
+    },
+    "marquee": [
+      "FLAMMA DIGITAL",
+      "E-COMMERCE SHOPIFY",
+      "JOGOS INDIE",
+      "VOXEL ENGINE",
+      "LANDING PAGES",
+      "PAINÉIS CUSTOMIZADOS",
+      "GAME ART",
+      "WEB DESIGN"
+    ],
+    "projects": {
+      "eyebrow": "TRABALHOS SELECIONADOS",
+      "titleLine1": "ESCOLHA O QUE",
+      "titleAccent": "EXPLORAR.",
+      "asideHtml": "Lojas sob medida, experimentos web, jogos e novos produtos digitais.<br /><strong>Por onde você quer começar?</strong>",
+      "openProject": "Abrir projeto ↗",
+      "soon": "Em breve",
+      "cards": {
+        "ecommerce": {
+          "brand": "ECOMMERCE",
+          "sub": "eCommerce • Shopify",
+          "kicker": "AGÊNCIA • SHOPIFY & PERFORMANCE",
+          "title": "Soluções Shopify",
+          "desc": "Página dedicada a temas Shopify sob medida e engenharia de e-commerce focada em alta conversão.",
+          "meta": "Rota: /ecommerce"
+        },
+        "web": {
+          "brand": "WEB STUDIO",
+          "sub": "Sites & Painéis Customizados",
+          "kicker": "WEB • LANDING PAGES & DASHBOARDS",
+          "title": "Web & Painéis Sob Medida",
+          "desc": "Landing pages autorais, web apps e dashboards personalizados — destaque para o Froggy Wallet com Open Finance.",
+          "meta": "Rota: /web"
+        },
+        "games": {
+          "brand": "GAMES & MODS",
+          "sub": "Voxel Engine • Rust & Bevy",
+          "kicker": "GAME DEV • ENGINE & GAME ART",
+          "title": "Desenvolvimento de Jogos",
+          "desc": "Jogos indie e game art estilizada — incluindo minha Voxel Engine própria desenvolvida em Rust & Bevy.",
+          "meta": "Rota: /games"
+        },
+        "lab": {
+          "brand": "LAB TOOLS",
+          "sub": "Experimentos & Ferramentas",
+          "kicker": "P&D • FERRAMENTAS & EXPERIMENTOS",
+          "title": "Projeto Não Anunciado",
+          "desc": "Futuros experimentos de código criativo, fluxos com IA e novas ferramentas digitais que uso nos meus projetos.",
+          "meta": "Status: No laboratório"
+        }
+      }
+    },
+    "contact": {
+      "leftEyebrow": "FLAMMA DIGITAL • BRIEFING DE PROJETO",
+      "leftTitleLine1": "O QUE VOCÊ",
+      "leftTitleAccent": "PRECISA?",
+      "leftIntro": "Escolha uma ou mais áreas abaixo para eu entender que tipo de projeto vamos tirar do papel.",
+      "stamps": {
+        "ecommerceName": "E-COMMERCE",
+        "ecommerceSub": "Shopify & Lojas Virtuais",
+        "webName": "WEBSITES",
+        "webSub": "Landing Pages & Painéis",
+        "gamesName": "JOGOS",
+        "gamesSub": "Dev Indie & Game Art",
+        "hireName": "CONTRATAR",
+        "hireSub": "Vagas & Colaborações"
+      },
+      "selectStamps": "SELECIONE SEUS SELOS",
+      "rightEyebrow": "PRÓXIMO DESTINO",
+      "rightTitleLine1": "PRONTO PARA CRIAR?",
+      "rightTitleAccent": "VAMOS CONVERSAR.",
+      "rightSub": "Envie uma mensagem rápida com sua ideia, prazo ou oportunidade — respondo em breve.",
+      "labelName": "NOME",
+      "placeholderName": "Seu nome",
+      "labelEmail": "E-MAIL",
+      "placeholderEmail": "voce@email.com",
+      "labelMessage": "MENSAGEM",
+      "placeholderMessage": "Conte sobre seu projeto, loja, jogo ou vaga...",
+      "submit": "Enviar Mensagem",
+      "sending": "Enviando...",
+      "success": "Mensagem enviada! Retorno em breve.",
+      "error": "Não foi possível enviar a mensagem. Tente novamente.",
+      "networkError": "Erro de conexão. Verifique sua internet e tente novamente."
+    },
+    "about": {
+      "eyebrow": "POR TRÁS DA MARCA",
+      "titleLine1": "SOBRE",
+      "titleLine2": "MIM.",
+      "lead": "Olá, eu sou Rodrigo Gabirobertz — Desenvolvedor Front-end, Especialista Shopify e Desenvolvedor de Jogos Indie por trás da Flamma Digital.",
+      "text": "Com 4+ anos criando interfaces web modernas e 6+ anos liderando operações de e-commerce (Shopify Plus, Liquid, Theme Architecture 2.0 e GraphQL), uno engenharia limpa com performance real de negócio. Além da web, desenvolvo jogos indie, arte estilizada e engines próprias em Rust & Bevy.",
+      "meta": "Baseado no Brasil • Cidadão Europeu • Aberto a vagas remotas globais",
+      "githubBtn": "GitHub ↗"
+    }
+  },
+  "ecommerce": {
+    "pageTitle": "Soluções Shopify | Flamma Digital",
+    "pill": "SOLUÇÕES SHOPIFY • NO AR",
+    "hero": {
+      "socialProofHtml": "Junte-se a mais de <strong><span id=\"merchantCount\" data-start=\"72894\" data-end=\"91425\">91,425</span>+ lojistas</strong> que já usam a Shopify.",
+      "titleLine1": "Eleve seu eCommerce",
+      "titleAccent": "para o próximo nível.",
+      "sub": "Transforme seu negócio em uma verdadeira máquina de vendas e performance com a tecnologia da Shopify.",
+      "cta": "Explorar soluções"
+    },
+    "marquee": [
+      "SOLUÇÕES SHOPIFY",
+      "TEMAS SOB MEDIDA",
+      "ALTA CONVERSÃO",
+      "LIQUID 2.0",
+      "PERFORMANCE",
+      "VENDAS OMNICHANNEL",
+      "SHOPIFY PLUS",
+      "UX SOB MEDIDA"
+    ],
+    "solution": {
+      "eyebrow": "MELHORES SOLUÇÕES",
+      "titleLine1": "POR QUE ESCOLHER",
+      "titleAccent": "A SHOPIFY?",
+      "desc": "Recomendamos especialmente para equipes enxutas que precisam de praticidade para gerenciar todas as demandas do dia a dia do e-commerce. Se você busca mais eficiência operacional, design exclusivo e gestão de vendas simplificada, a Shopify é a escolha ideal.",
+      "cta": "Quero criar uma loja Shopify",
+      "highlights": [
+        {
+          "title": "Facilidade de uso e recursos completos",
+          "text": "Interface intuitiva sem precisar de equipe técnica dedicada, além de milhares de apps na Shopify App Store para personalizar sua loja."
+        },
+        {
+          "title": "Segurança e escalabilidade",
+          "text": "Segura e escalável: com SSL e PCI DSS, a Shopify protege seus dados e cresce junto com o seu negócio, de startups a grandes marcas."
+        },
+        {
+          "title": "Ecossistema completo de apps",
+          "text": "Conecte sua loja às redes sociais, canais de venda, ferramentas de marketing e plataformas de envio com facilidade — tudo em um só lugar."
+        },
+        {
+          "title": "Suporte 24/7",
+          "text": "Assistência contínua para manter sua loja no ar, com atendimento rápido e direto, sem filas longas ou demora em chamados."
+        }
+      ]
+    },
+    "features": {
+      "eyebrow": "RECURSOS DISPONÍVEIS",
+      "titleLine1": "VENDA AQUI, ALI E",
+      "titleAccent": "EM TODO LUGAR!",
+      "aside": "Alcance clientes onde eles estiverem — vendendo online, em marketplaces, presencialmente, B2B e em qualquer dispositivo.",
+      "cards": [
+        {
+          "tag": "ANALYTICS",
+          "title": "Insights em tempo real",
+          "text": "Acompanhe suas campanhas em tempo real para maximizar resultados e identificar oportunidades de melhoria."
+        },
+        {
+          "tag": "PERFORMANCE",
+          "title": "Dados reais e acionáveis",
+          "text": "Use análises claras para otimizar processos, aumentar o engajamento e tomar decisões mais inteligentes."
+        },
+        {
+          "tag": "OMNICHANNEL",
+          "title": "Publique em múltiplos canais",
+          "text": "Use a integração multicanal e marque presença em todos os lugares onde seus clientes navegam."
+        }
+      ],
+      "advantages": [
+        "✦ Apps Essenciais",
+        "✦ Segurança de Dados",
+        "✦ Escalabilidade",
+        "✦ Integração de Pagamentos",
+        "✦ Gestão Simplificada",
+        "✦ Integração de Marketing",
+        "✦ Mobile-Friendly",
+        "✦ Otimizado para SEO"
+      ]
+    },
+    "cta": {
+      "eyebrow": "PRONTO PARA ESCALAR?",
+      "title": "Interessado e precisa de um serviço personalizado de alta qualidade?",
+      "btn": "Entrar em contato ↗"
+    },
+    "portfolio": {
+      "eyebrow": "MEU PORTFÓLIO DE LOJAS",
+      "titleLine1": "LOJAS SHOPIFY",
+      "titleAccent": "QUE EU FIZ.",
+      "aside": "Lojas reais que eu projetei e desenvolvi — pensadas sob medida para conversão e controle total do lojista.",
+      "stores": {
+        "mundomoob": {
+          "kicker": "LOJA SHOPIFY",
+          "desc": "Cadeiras e eletrônicos"
+        },
+        "piticos": {
+          "kicker": "LOJA SHOPIFY • PET SHOP",
+          "desc": "Acessórios pet, coleções curadas e cuidados"
+        },
+        "botrel": {
+          "kicker": "JOALHERIA • E-COMMERCE",
+          "desc": "Alianças artesanais em ouro 18k e joias finas"
+        },
+        "bela": {
+          "kicker": "LOJA SHOPIFY • VAREJO",
+          "desc": "Loja virtual Shopify sob medida e estruturação de catálogo"
+        }
+      }
+    },
+    "faq": {
+      "eyebrow": "PERGUNTAS FREQUENTES",
+      "titleLine1": "DÚVIDAS? TEMOS",
+      "titleAccent": "AS RESPOSTAS!",
+      "aside": "Clique em qualquer ticket abaixo para revelar respostas rápidas sobre o nosso processo na Shopify.",
+      "items": [
+        {
+          "tag": "PLATAFORMA",
+          "question": "O que é a Shopify?",
+          "answer": "A Shopify é a plataforma de e-commerce mais usada no mundo, permitindo criar e gerenciar lojas virtuais com facilidade e profissionalismo, com recursos avançados de vendas, pagamentos e marketing."
+        },
+        {
+          "tag": "GESTÃO",
+          "question": "Como vou gerenciar minha loja?",
+          "answer": "Após o lançamento, você terá acesso completo ao painel administrativo da Shopify, onde gerencia produtos, pedidos, clientes e relatórios de forma intuitiva. Também oferecemos treinamento."
+        },
+        {
+          "tag": "SUPORTE",
+          "question": "Vocês oferecem suporte pós-lançamento?",
+          "answer": "Sim! Oferecemos suporte pós-lançamento para garantir que sua loja funcione perfeitamente, com acompanhamento técnico, atualizações e orientação contínua."
+        },
+        {
+          "tag": "PRAZO",
+          "question": "Quanto tempo leva para lançar minha loja?",
+          "answer": "O prazo varia conforme a complexidade do projeto, geralmente entre 2 e 6 semanas. Projetos mais simples ficam prontos mais rápido, enquanto lojas com recursos avançados levam um pouco mais."
+        },
+        {
+          "tag": "MOBILE",
+          "question": "As lojas são responsivas para celular?",
+          "answer": "Sim, todas as lojas que desenvolvemos são 100% responsivas e otimizadas para mobile, garantindo uma excelente experiência de compra em qualquer dispositivo."
+        }
+      ]
+    }
+  },
+  "web": {
+    "pageTitle": "Web Studio | Sites & Painéis Sob Medida — Flamma Digital",
+    "pill": "WEB STUDIO • NO AR",
+    "hero": {
+      "badge": "WEB STUDIO • LANDING PAGES & DASHBOARDS",
+      "titleLine1": "Sites sob medida &",
+      "titleAccent": "painéis web.",
+      "sub": "Aplicações web rápidas e bem projetadas, dashboards financeiros pessoais e landing pages focadas em conversão, clareza e velocidade.",
+      "cta": "Explorar projetos"
+    },
+    "marquee": [
+      "WEB STUDIO",
+      "LANDING PAGES",
+      "DASHBOARDS SOB MEDIDA",
+      "OPEN FINANCE",
+      "NEXT.JS & ASTRO",
+      "ENGENHARIA DE UI",
+      "UX RESPONSIVA",
+      "PRODUTOS DIGITAIS"
+    ],
+    "featured": {
+      "eyebrow": "PROJETOS PRINCIPAIS",
+      "titleLine1": "PROJETOS EM",
+      "titleAccent": "DESTAQUE.",
+      "aside": "Meus principais web apps recentes — de um dashboard full-stack com Open Finance até um sistema pessoal offline-first de carreira e produtividade."
+    },
+    "froggy": {
+      "tagline": "Dashboard de finanças pessoais com integração bancária via Open Finance usando a Pluggy API.",
+      "slides": [
+        "Landing Page & Contas Conectadas",
+        "Visão Geral Financeira & Evolução de Saldo"
+      ],
+      "aboutHtml": "<strong>Froggy Wallet</strong> é um dashboard moderno de finanças pessoais que conecta contas bancárias, cartões de crédito e investimentos em uma visão unificada via <strong>Open Finance (Pluggy API)</strong>. Desenvolvido com TypeScript, Next.js e SWR para leituras instantâneas em cache e revalidação em segundo plano.",
+      "highlights": [
+        "Visão geral unificada acompanhando contas bancárias conectadas, cartões de crédito, investimentos e evolução patrimonial.",
+        "Modal de configurações BYOK (Bring Your Own Keys) com importação/exportação JSON local para controle privado das credenciais.",
+        "Arquitetura SWR no client mantendo a interface responsiva em cache durante sincronizações em segundo plano.",
+        "Roadmap ativo expandindo para análises de Fluxo de Caixa, detalhamento de Ativos e Planejamento Financeiro."
+      ],
+      "meta": "Web app de finanças pessoais • Em desenvolvimento ativo"
+    },
+    "lifepanel": {
+      "tagline": "Sistema operacional pessoal modular para acompanhamento de carreira internacional, gerador bilíngue de currículo A4 em PDF e planejamento financeiro.",
+      "slides": [
+        "Radar de Vagas & Rastreador Multi-Portais",
+        "Gerador Bilíngue de Currículo & Cover Letter em PDF A4",
+        "Dossiê Pessoal & Workspace Modular em JSON"
+      ],
+      "aboutHtml": "<strong>LifePanel</strong> é um cockpit pessoal offline-first, sem servidor, construído com HTML5 modular, CSS3 moderno e JavaScript puro. Cada módulo — do funil de vagas às metas financeiras — roda direto no navegador com persistência automática em <code>localStorage</code> e backup JSON em um clique.",
+      "highlightsHtml": [
+        "<strong>Radar de Vagas &amp; Funil:</strong> Acompanha oportunidades remotas selecionadas na Europa, EUA e Brasil com filtros por stack e etapas.",
+        "<strong>Gerador Ao Vivo de Currículo &amp; Cover Letter:</strong> Edição inline bilíngue (EN / PT) com CSS calibrado para exportar em exatamente 1 página A4 em PDF.",
+        "<strong>Arsenal de Respostas &amp; Dossiê:</strong> Abordagens copiáveis em um clique, perfil estruturado de carreira e painel de voluntariado na Europa.",
+        "<strong>Planejamento Financeiro &amp; Portabilidade JSON:</strong> Simulador de reserva para mudança internacional com exportação/importação completa entre dispositivos."
+      ],
+      "meta": "Ferramenta pessoal privada • Imagens borradas por privacidade"
+    },
+    "archive": {
+      "eyebrow": "TRABALHOS DE CLIENTES & ARQUIVO",
+      "titleLine1": "MAIS SITES",
+      "titleAccent": "& PAINÉIS.",
+      "aside": "Uma curadoria de landing pages de clientes, sites institucionais e ferramentas personalizadas que projetei e desenvolvi.",
+      "items": [
+        {
+          "category": "SAÚDE • INSTITUCIONAL",
+          "desc": "Site institucional para serviços humanizados de home-care, cursos e solicitação de orçamentos em Belo Horizonte."
+        },
+        {
+          "category": "FINTECH • LANDING PAGE",
+          "desc": "Landing page institucional em verde-esmeralda escuro para trading e sinais de mercado com estética de terminal."
+        },
+        {
+          "category": "LANDING VIP • CASINO NOIR",
+          "desc": "Landing page de alto contraste em dourado e esmeralda em português para análise de roleta ao vivo e acesso VIP no Telegram."
+        },
+        {
+          "category": "ENTRETENIMENTO • WEB APP",
+          "desc": "Conceito de homepage para cassino online em carmesim e dourado com HUD de jackpot ao vivo e lobby interativo."
+        },
+        {
+          "category": "ENGENHARIA • CORPORATIVO",
+          "desc": "Site corporativo para empresa de engenharia civil e vistorias técnicas prediais com mais de 35 anos de história."
+        },
+        {
+          "title": "Infoprodutos Digitais",
+          "category": "EBOOK • DESIGN VISUAL & LANÇAMENTO",
+          "desc": "Criação completa de infoprodutos digitais — diagramação editorial de eBook, mockups 3D e criativos de lançamento."
+        }
+      ]
+    }
+  },
+  "games": {
+    "pageTitle": "Desenvolvimento de Jogos | Flamma Digital",
+    "pill": "DESENVOLVIMENTO DE JOGOS • NO AR",
+    "hero": {
+      "badge": "ESTÚDIO DE JOGOS INDIE • RUST, BEVY & UNITY",
+      "titleLine1": "Mundos jogáveis &",
+      "titleAccent": "engines próprias.",
+      "sub": "Jogos indie originais, game art rústica estilizada e engenharia de engines de alta performance — criados do zero sob a Flamma Digital.",
+      "cta": "Explorar jogos"
+    },
+    "marquee": [
+      "DESENVOLVIMENTO DE JOGOS",
+      "RUST & BEVY",
+      "UNITY & C#",
+      "VOXEL ENGINE",
+      "GAME ART",
+      "FÍSICA CO-OP",
+      "MUNDOS PROCEDURAIS",
+      "ESTÚDIO INDIE"
+    ],
+    "featured": {
+      "eyebrow": "PROJETOS EM DESTAQUE",
+      "titleLine1": "JOGOS &",
+      "titleAccent": "ENGINES.",
+      "aside": "De mundos voxel procedurais em Rust a cozinhas cooperativas caóticas feitas na Unity."
+    },
+    "voxel": {
+      "tagline": "Voxel engine procedural experimental construída do zero em Rust & Bevy 0.20.",
+      "slides": [
+        "Nascer do Sol Volumétrico & Campo de Flores",
+        "Aurora Boreal & Céu Noturno Ártico",
+        "Recife de Corais Subaquático & Raios de Luz",
+        "Clima Dinâmico & Arco-Íris sobre o Vale",
+        "Tempestade de Neve & Bioma Taiga",
+        "Pôr do Sol na Savana & Árvores Procedurais",
+        "Mapa Continental Procedural do Mundo",
+        "Catálogo de Blocos & Inventário Criativo",
+        "Diário de Descoberta de Biomas & Regiões",
+        "HUD In-Game, Minimapa & Floresta de Outono"
+      ],
+      "aboutHtml": "<strong>VoxelGameEngine</strong> foca em um mundo voxel procedural totalmente editável feito de blocos de 1,0 m³, projetado para altas taxas de quadros e streaming de grandes mundos. Toda a direção criativa, conceitos de design e texturas 16×16 low-fantasy rústicas são autorais.",
+      "highlights": [
+        "Streaming de chunks para mundos grandes com greedy meshing assíncrono, surface culling e LODs em múltiplas camadas.",
+        "Edição de terreno em tempo real, iluminação dinâmica, simulação de fluidos, biomas e sistemas de plantio.",
+        "Minimapa e mapa-múndi, modos Sobrevivência / Criativo / Espectador e controles remapeáveis no jogo.",
+        "Arquitetura modular validada por uma suíte automatizada de testes de integração."
+      ],
+      "meta": "Build experimental open-source • Em desenvolvimento ativo"
+    },
+    "kitchen": {
+      "tagline": "Jogo cooperativo caótico de culinária e construção de restaurante feito na Unity com jogabilidade baseada em física.",
+      "slides": [
+        "Cozinha Modular de Pizzaria & Estações de Preparo",
+        "Balcão de Sobremesas, Máquinas de Sorvete & Mesas",
+        "Modelos 3D dos Chefs Jogáveis em Co-op"
+      ],
+      "aboutHtml": "<strong>Kitchen Delight</strong> é um jogo cooperativo caótico de restaurante onde os jogadores montam o layout da cozinha, arremessam ingredientes pela sala, controlam o ponto do fogo e atendem clientes impacientes em um ciclo completo de Manhã, Pico e Noite.",
+      "highlights": [
+        "Movimentação e dash baseados em física: pegue, arremesse ingredientes pela cozinha ou chute itens pelo chão.",
+        "Estações de preparo dinâmicas (tábuas de corte e fogões com controle de queima) e montagem flexível de receitas.",
+        "Modo Construção em grade com rotação de móveis, prévias translúcidas e fluxo de estações de estoque e preparo.",
+        "IA de clientes com assentos nas mesas, pedidos aleatórios, tempo de paciência, limpeza de pratos e ciclo Dia/Noite."
+      ],
+      "meta": "Projeto co-op em Unity & C# • Repositório público"
+    },
+    "nextSlot": {
+      "label": "PRÓXIMO LANÇAMENTO",
+      "text": "Mais devlogs, builds jogáveis e títulos originais da Flamma Games chegando em breve."
+    }
+  }
+}

@@ -15,107 +15,64 @@ import voxel10 from "../assets/voxel/10-hud-autumn-forest.png";
 import kitchen01 from "../assets/kitchen/01-pizzeria.png";
 import kitchen02 from "../assets/kitchen/02-dessert-station.png";
 import kitchen03 from "../assets/kitchen/03-chef-characters.png";
+import enUS from "../i18n/en-us.json";
 
 const base = import.meta.env.BASE_URL.replace(/\/?$/, "/");
-
-const marqueeItems = [
-  "GAME DEVELOPMENT",
-  "RUST & BEVY",
-  "UNITY & C#",
-  "VOXEL ENGINE",
-  "GAME ART",
-  "CO-OP PHYSICS",
-  "PROCEDURAL WORLDS",
-  "INDIE STUDIO",
-];
+const t = enUS.games;
+const c = enUS.common;
+const marqueeItems = t.marquee;
 
 const kitchenSlides = [
   {
     src: kitchen01,
     alt: "Kitchen Delight — Stylized pizzeria kitchen layout and cooking stations",
-    caption: "Modular Pizzeria Kitchen & Cooking Stations",
+    caption: t.kitchen.slides[0],
+    captionKey: "games.kitchen.slides.0",
   },
   {
     src: kitchen02,
     alt: "Kitchen Delight — Dessert bar, ice cream machines, and dining tables",
-    caption: "Dessert Bar, Ice Cream Dispensers & Dining Setup",
+    caption: t.kitchen.slides[1],
+    captionKey: "games.kitchen.slides.1",
   },
   {
     src: kitchen03,
     alt: "Kitchen Delight — Playable co-op chef character models",
-    caption: "Playable Co-op Chef Character Models",
+    caption: t.kitchen.slides[2],
+    captionKey: "games.kitchen.slides.2",
   },
 ];
 
 const voxelSlides = [
-  {
-    src: voxel01,
-    alt: "Voxel Game Engine volumetric sunrise over wildflower meadow",
-    caption: "Volumetric Sunrise & Wildflower Meadow",
-  },
-  {
-    src: voxel02,
-    alt: "Voxel Game Engine aurora borealis over arctic mountains at night",
-    caption: "Aurora Borealis & Arctic Night Sky",
-  },
-  {
-    src: voxel03,
-    alt: "Voxel Game Engine underwater coral reef with light shafts",
-    caption: "Underwater Coral Reef & Light Shafts",
-  },
-  {
-    src: voxel04,
-    alt: "Voxel Game Engine dynamic weather and rainbow over lush valley",
-    caption: "Dynamic Weather & Rainbow over Lush Valley",
-  },
-  {
-    src: voxel05,
-    alt: "Voxel Game Engine snowstorm and pine taiga biome",
-    caption: "Snowstorm & Pine Taiga Biome",
-  },
-  {
-    src: voxel06,
-    alt: "Voxel Game Engine savanna sunset with procedural trees",
-    caption: "Savanna Sunset & Procedural Trees",
-  },
-  {
-    src: voxel07,
-    alt: "Voxel Game Engine procedural continental world map",
-    caption: "Procedural Continental World Map",
-  },
-  {
-    src: voxel08,
-    alt: "Voxel Game Engine creative block catalog and inventory UI",
-    caption: "Block Catalog & Creative Inventory",
-  },
-  {
-    src: voxel09,
-    alt: "Voxel Game Engine biomes and regions discovery journal",
-    caption: "Biomes & Regions Discovery Journal",
-  },
-  {
-    src: voxel10,
-    alt: "Voxel Game Engine in-game HUD, minimap and autumn forest",
-    caption: "In-Game HUD, Minimap & Autumn Forest",
-  },
+  { src: voxel01, alt: "Voxel Game Engine volumetric sunrise over wildflower meadow", caption: t.voxel.slides[0], captionKey: "games.voxel.slides.0" },
+  { src: voxel02, alt: "Voxel Game Engine aurora borealis over arctic mountains at night", caption: t.voxel.slides[1], captionKey: "games.voxel.slides.1" },
+  { src: voxel03, alt: "Voxel Game Engine underwater coral reef with light shafts", caption: t.voxel.slides[2], captionKey: "games.voxel.slides.2" },
+  { src: voxel04, alt: "Voxel Game Engine dynamic weather and rainbow over lush valley", caption: t.voxel.slides[3], captionKey: "games.voxel.slides.3" },
+  { src: voxel05, alt: "Voxel Game Engine snowstorm and pine taiga biome", caption: t.voxel.slides[4], captionKey: "games.voxel.slides.4" },
+  { src: voxel06, alt: "Voxel Game Engine savanna sunset with procedural trees", caption: t.voxel.slides[5], captionKey: "games.voxel.slides.5" },
+  { src: voxel07, alt: "Voxel Game Engine procedural continental world map", caption: t.voxel.slides[6], captionKey: "games.voxel.slides.6" },
+  { src: voxel08, alt: "Voxel Game Engine creative block catalog and inventory UI", caption: t.voxel.slides[7], captionKey: "games.voxel.slides.7" },
+  { src: voxel09, alt: "Voxel Game Engine biomes and regions discovery journal", caption: t.voxel.slides[8], captionKey: "games.voxel.slides.8" },
+  { src: voxel10, alt: "Voxel Game Engine in-game HUD, minimap and autumn forest", caption: t.voxel.slides[9], captionKey: "games.voxel.slides.9" },
 ];
 ---
 
 <HubLayout
   lang="en"
-  title="Game Development | Flamma Digital"
+  title={t.pageTitle}
+  titleKey="games.pageTitle"
   description="Indie game development, game art, and custom Rust + Bevy Voxel Game Engine under Flamma Digital."
 >
   <div class="vertical-page">
     <header class="vertical-header">
       <div class="vertical-container vertical-header__inner">
-        <a href={base} class="vertical-back">← Back to Flamma Digital</a>
-        <span class="vertical-pill">GAME DEVELOPMENT • LIVE</span>
+        <a href={base} class="vertical-back" data-i18n="common.backToHub">{c.backToHub}</a>
+        <span class="vertical-pill" data-i18n="games.pill">{t.pill}</span>
       </div>
     </header>
 
     <main class="vertical-main">
-      <!-- Full-height Hero with Animated Amber-Gold Flames matching /ecommerce & /web -->
+      <!-- Full-height Hero with Animated Pastel Green Flames matching /ecommerce & /web -->
       <section class="hero" id="hero">
         <div class="hero__bg" aria-hidden="true">
           <video class="hero__video" autoplay muted loop playsinline>
@@ -126,19 +83,19 @@ const voxelSlides = [
         </div>
 
         <div class="vertical-container hero__content">
-          <span class="hero__badge">INDIE GAME STUDIO • RUST, BEVY &amp; UNITY</span>
+          <span class="hero__badge" data-i18n="games.hero.badge">{t.hero.badge}</span>
 
           <h1 class="hero__title">
-            Playable worlds &amp;<br />
-            <span class="hero__title-accent">custom game engines.</span>
+            <span data-i18n="games.hero.titleLine1">{t.hero.titleLine1}</span><br />
+            <span class="hero__title-accent" data-i18n="games.hero.titleAccent">{t.hero.titleAccent}</span>
           </h1>
 
-          <p class="hero__sub">
-            Original indie games, rustic stylized game art, and high-performance engine engineering — crafted from scratch under Flamma Digital.
+          <p class="hero__sub" data-i18n="games.hero.sub">
+            {t.hero.sub}
           </p>
 
           <a href="#featured" class="hero__scroll">
-            <span>Explore games</span>
+            <span data-i18n="games.hero.cta">{t.hero.cta}</span>
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
               <path d="M12 5v14" />
               <path d="m19 12-7 7-7-7" />
@@ -151,17 +108,17 @@ const voxelSlides = [
       <div class="marquee-wrap" aria-hidden="true">
         <div class="marquee-track">
           <div class="marquee-group">
-            {marqueeItems.map((item) => (
+            {marqueeItems.map((item, idx) => (
               <>
-                <span>{item}</span>
+                <span data-i18n={`games.marquee.${idx}`}>{item}</span>
                 <span class="marquee-star">✦</span>
               </>
             ))}
           </div>
           <div class="marquee-group" aria-hidden="true">
-            {marqueeItems.map((item) => (
+            {marqueeItems.map((item, idx) => (
               <>
-                <span>{item}</span>
+                <span data-i18n={`games.marquee.${idx}`}>{item}</span>
                 <span class="marquee-star">✦</span>
               </>
             ))}
@@ -172,14 +129,14 @@ const voxelSlides = [
       <section class="vertical-container vertical-projects" id="featured">
         <div class="section-head">
           <div>
-            <p class="vertical-eyebrow">FEATURED BUILDS</p>
+            <p class="vertical-eyebrow" data-i18n="games.featured.eyebrow">{t.featured.eyebrow}</p>
             <h2 class="vertical-title">
-              GAMES &amp;<br />
-              <span class="text-green">ENGINES.</span>
+              <span data-i18n="games.featured.titleLine1">{t.featured.titleLine1}</span><br />
+              <span class="text-green" data-i18n="games.featured.titleAccent">{t.featured.titleAccent}</span>
             </h2>
           </div>
-          <p class="section-aside">
-            From procedural Rust voxel worlds to chaotic co-op kitchens built in Unity.
+          <p class="section-aside" data-i18n="games.featured.aside">
+            {t.featured.aside}
           </p>
         </div>
         <article class="showcase-card showcase-card--sage">
@@ -187,12 +144,12 @@ const voxelSlides = [
           <div class="showcase-card__head">
             <div>
               <div class="showcase-card__badges">
-                <span class="badge badge--coral">IN DEV</span>
+                <span class="badge badge--coral" data-i18n="common.inDev">{c.inDev}</span>
                 <span class="badge badge--outline">ALPHA 0.3.0</span>
               </div>
               <h2 class="showcase-card__title">Voxel Game Engine</h2>
-              <p class="showcase-card__tagline">
-                Experimental procedural voxel engine built from scratch in Rust &amp; Bevy 0.20.
+              <p class="showcase-card__tagline" data-i18n="games.voxel.tagline">
+                {t.voxel.tagline}
               </p>
             </div>
 
@@ -201,8 +158,9 @@ const voxelSlides = [
               target="_blank"
               rel="noopener noreferrer"
               class="btn btn--ink"
+              data-i18n="common.viewOnGithub"
             >
-              View on GitHub ↗
+              {c.viewOnGithub}
             </a>
           </div>
 
@@ -217,10 +175,8 @@ const voxelSlides = [
           <!-- Project explanation & highlights below the image -->
           <div class="showcase-details">
             <div class="showcase-details__about">
-              <p class="detail-eyebrow">ABOUT THE PROJECT</p>
-              <p class="detail-text">
-                <strong>VoxelGameEngine</strong> focuses on a fully editable procedural voxel world made of 1.0 m³ blocks, engineered for high frame rates and large-world streaming. All creative direction, core design concepts, and 16×16 rustic low-fantasy textures are custom-crafted for the engine.
-              </p>
+              <p class="detail-eyebrow" data-i18n="common.aboutProject">{c.aboutProject}</p>
+              <p class="detail-text" data-i18n-html="games.voxel.aboutHtml" set:html={t.voxel.aboutHtml} />
               <div class="tech-tags">
                 <span>Rust</span>
                 <span>Bevy 0.20</span>
@@ -232,37 +188,28 @@ const voxelSlides = [
             </div>
 
             <div class="showcase-details__highlights">
-              <p class="detail-eyebrow">KEY HIGHLIGHTS</p>
+              <p class="detail-eyebrow" data-i18n="common.keyHighlights">{c.keyHighlights}</p>
               <ul class="highlight-list">
-                <li>
-                  <span class="highlight-star" aria-hidden="true">✦</span>
-                  <span>Large-world chunk streaming with async greedy meshing, surface culling, and multi-tier LODs.</span>
-                </li>
-                <li>
-                  <span class="highlight-star" aria-hidden="true">✦</span>
-                  <span>Runtime terrain editing, dynamic lighting, fluid simulation, biomes, and crop systems.</span>
-                </li>
-                <li>
-                  <span class="highlight-star" aria-hidden="true">✦</span>
-                  <span>Minimap &amp; world map, Survival / Creative / Spectator modes, and rebindable in-game controls.</span>
-                </li>
-                <li>
-                  <span class="highlight-star" aria-hidden="true">✦</span>
-                  <span>Modular architecture backed by an automated integration test suite.</span>
-                </li>
+                {t.voxel.highlights.map((item, idx) => (
+                  <li>
+                    <span class="highlight-star" aria-hidden="true">✦</span>
+                    <span data-i18n={`games.voxel.highlights.${idx}`}>{item}</span>
+                  </li>
+                ))}
               </ul>
             </div>
           </div>
 
           <div class="showcase-card__foot">
-            <span class="showcase-card__meta">Open-source experimental build • Active development</span>
+            <span class="showcase-card__meta" data-i18n="games.voxel.meta">{t.voxel.meta}</span>
             <a
               href="https://github.com/gabrtzweb/VoxelGameEngine"
               target="_blank"
               rel="noopener noreferrer"
               class="btn btn--coral"
+              data-i18n="common.exploreRepo"
             >
-              Explore Repository ↗
+              {c.exploreRepo}
             </a>
           </div>
         </article>
@@ -272,12 +219,12 @@ const voxelSlides = [
           <div class="showcase-card__head">
             <div>
               <div class="showcase-card__badges">
-                <span class="badge badge--coral">PROTOTYPE</span>
+                <span class="badge badge--coral" data-i18n="common.prototype">{c.prototype}</span>
                 <span class="badge badge--outline">UNITY • CO-OP</span>
               </div>
               <h2 class="showcase-card__title">Kitchen Delight</h2>
-              <p class="showcase-card__tagline">
-                Chaotic co-op cooking &amp; restaurant-building game built in Unity with physics-driven kitchen gameplay.
+              <p class="showcase-card__tagline" data-i18n="games.kitchen.tagline">
+                {t.kitchen.tagline}
               </p>
             </div>
 
@@ -286,8 +233,9 @@ const voxelSlides = [
               target="_blank"
               rel="noopener noreferrer"
               class="btn btn--ink"
+              data-i18n="common.viewOnGithub"
             >
-              View on GitHub ↗
+              {c.viewOnGithub}
             </a>
           </div>
 
@@ -300,10 +248,8 @@ const voxelSlides = [
 
           <div class="showcase-details">
             <div class="showcase-details__about">
-              <p class="detail-eyebrow">ABOUT THE PROJECT</p>
-              <p class="detail-text">
-                <strong>Kitchen Delight</strong> is a chaotic co-op restaurant game where players design their kitchen layout, toss ingredients across the room, manage cooking heat, and serve impatient diners across a full Morning, Rush, and Night gameplay loop.
-              </p>
+              <p class="detail-eyebrow" data-i18n="common.aboutProject">{c.aboutProject}</p>
+              <p class="detail-text" data-i18n-html="games.kitchen.aboutHtml" set:html={t.kitchen.aboutHtml} />
               <div class="tech-tags">
                 <span>Unity</span>
                 <span>C#</span>
@@ -315,44 +261,35 @@ const voxelSlides = [
             </div>
 
             <div class="showcase-details__highlights">
-              <p class="detail-eyebrow">KEY HIGHLIGHTS</p>
+              <p class="detail-eyebrow" data-i18n="common.keyHighlights">{c.keyHighlights}</p>
               <ul class="highlight-list">
-                <li>
-                  <span class="highlight-star" aria-hidden="true">✦</span>
-                  <span>Physics-based movement &amp; dash: pick up, throw ingredients across the kitchen, or kick items across the floor.</span>
-                </li>
-                <li>
-                  <span class="highlight-star" aria-hidden="true">✦</span>
-                  <span>Dynamic cooking stations (cutting boards &amp; stoves with burn management) plus flexible recipe assembly.</span>
-                </li>
-                <li>
-                  <span class="highlight-star" aria-hidden="true">✦</span>
-                  <span>Grid-based Build Mode with furniture rotation, visual ghost previews, and storage/processor station workflows.</span>
-                </li>
-                <li>
-                  <span class="highlight-star" aria-hidden="true">✦</span>
-                  <span>Customer AI with table seating, randomized orders, patience timers, dish cleanup, and Day/Night cycle.</span>
-                </li>
+                {t.kitchen.highlights.map((item, idx) => (
+                  <li>
+                    <span class="highlight-star" aria-hidden="true">✦</span>
+                    <span data-i18n={`games.kitchen.highlights.${idx}`}>{item}</span>
+                  </li>
+                ))}
               </ul>
             </div>
           </div>
 
           <div class="showcase-card__foot">
-            <span class="showcase-card__meta">Unity &amp; C# co-op game project • Public repository</span>
+            <span class="showcase-card__meta" data-i18n="games.kitchen.meta">{t.kitchen.meta}</span>
             <a
               href="https://github.com/gabrtzweb/kitchen-delight"
               target="_blank"
               rel="noopener noreferrer"
               class="btn btn--coral"
+              data-i18n="common.exploreRepo"
             >
-              Explore Repository ↗
+              {c.exploreRepo}
             </a>
           </div>
         </article>
 
         <div class="next-slot">
-          <span class="next-slot__label">NEXT RELEASE</span>
-          <p>More devlogs, playable builds, and original Flamma Games titles coming soon.</p>
+          <span class="next-slot__label" data-i18n="games.nextSlot.label">{t.nextSlot.label}</span>
+          <p data-i18n="games.nextSlot.text">{t.nextSlot.text}</p>
         </div>
       </section>
     </main>
@@ -462,6 +399,7 @@ const voxelSlides = [
   .hero {
     position: relative;
     min-height: calc(100svh - 68px);
+    padding-bottom: 3rem;
     background: #3aa17e;
     color: var(--cream);
     display: flex;
@@ -591,7 +529,7 @@ const voxelSlides = [
     border-top: 2px solid var(--ink);
     border-bottom: 2px solid var(--ink);
     transform: rotate(-1.1deg) scale(1.04);
-    margin: -1.1rem 0 2rem;
+    margin: calc(-1.5rem - 1vw) 0 2rem;
     position: relative;
     z-index: 5;
   }

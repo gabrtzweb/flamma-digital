@@ -1,0 +1,435 @@
+{
+  "common": {
+    "backToHub": "← Back to Flamma Digital",
+    "footerNote": "Built with focus on design & code",
+    "viewOnGithub": "View on GitHub ↗",
+    "exploreRepo": "Explore Repository ↗",
+    "aboutProject": "ABOUT THE PROJECT",
+    "keyHighlights": "KEY HIGHLIGHTS",
+    "privateRepo": "Private Repository",
+    "privateRepoLock": "🔒 Private Repository",
+    "visitStore": "Visit store ↗",
+    "visitSite": "Visit site ↗",
+    "archivedStore": "Archived Store",
+    "private": "Private",
+    "clientBuild": "Client build",
+    "live": "LIVE",
+    "comingSoon": "COMING SOON",
+    "inDev": "IN DEV",
+    "prototype": "PROTOTYPE",
+    "archive": "ARCHIVE",
+    "archived": "ARCHIVED",
+    "clientStore": "CLIENT STORE",
+    "privateRepoBadge": "PRIVATE REPO"
+  },
+  "home": {
+    "pageTitle": "Flamma Digital",
+    "nav": {
+      "projects": "Projects",
+      "contact": "Contact",
+      "about": "About"
+    },
+    "hero": {
+      "kicker": "INDEPENDENT STUDIO • DIGITAL PRODUCTS & EXPERIENCES",
+      "quoteLine1": "Where ideas take",
+      "quoteAccent": "shape, code & flame.",
+      "sub": "A living hub bringing together my design, web development, and digital product projects.",
+      "cta": "Explore projects"
+    },
+    "marquee": [
+      "FLAMMA DIGITAL",
+      "SHOPIFY E-COMMERCE",
+      "INDIE GAMES",
+      "VOXEL ENGINE",
+      "LANDING PAGES",
+      "CUSTOM DASHBOARDS",
+      "GAME ART",
+      "WEB DESIGN"
+    ],
+    "projects": {
+      "eyebrow": "SELECTED WORK",
+      "titleLine1": "PICK WHAT TO",
+      "titleAccent": "EXPLORE.",
+      "asideHtml": "Custom storefronts, web experiments, games and new digital products.<br /><strong>Where do you want to start?</strong>",
+      "openProject": "Open project ↗",
+      "soon": "Soon",
+      "cards": {
+        "ecommerce": {
+          "brand": "ECOMMERCE",
+          "sub": "eCommerce • Shopify",
+          "kicker": "AGENCY • SHOPIFY & PERFORMANCE",
+          "title": "Shopify Solutions",
+          "desc": "Dedicated landing page for custom Shopify themes and high-converting e-commerce engineering.",
+          "meta": "Route: /ecommerce"
+        },
+        "web": {
+          "brand": "WEB STUDIO",
+          "sub": "Sites & Custom Panels",
+          "kicker": "WEB • LANDING PAGES & DASHBOARDS",
+          "title": "Web & Custom Panels",
+          "desc": "Bespoke landing pages, web apps, and tailored dashboards — featuring Froggy Wallet with Open Finance.",
+          "meta": "Route: /web"
+        },
+        "games": {
+          "brand": "GAMES & MODS",
+          "sub": "Voxel Engine • Rust & Bevy",
+          "kicker": "GAME DEV • ENGINE & GAME ART",
+          "title": "Game Development",
+          "desc": "Indie game development and stylized game art — featuring our custom Voxel Engine built in Rust & Bevy.",
+          "meta": "Route: /games"
+        },
+        "lab": {
+          "brand": "LAB TOOLS",
+          "sub": "Experiments & Tools",
+          "kicker": "R&D • TOOLS & EXPERIMENTS",
+          "title": "Unannounced Project",
+          "desc": "Upcoming creative coding experiments, AI workflows, and new digital tools used in my works.",
+          "meta": "Status: In the lab"
+        }
+      }
+    },
+    "contact": {
+      "leftEyebrow": "FLAMMA DIGITAL • PROJECT BRIEF",
+      "leftTitleLine1": "WHAT DO YOU",
+      "leftTitleAccent": "NEED?",
+      "leftIntro": "Pick one or more areas below so I know what kind of project we're bringing to life.",
+      "stamps": {
+        "ecommerceName": "E-COMMERCE",
+        "ecommerceSub": "Shopify & Online Stores",
+        "webName": "WEBSITES",
+        "webSub": "Landing Pages & Panels",
+        "gamesName": "GAMES",
+        "gamesSub": "Indie Dev & Game Art",
+        "hireName": "HIRE ME",
+        "hireSub": "Roles & Collaborations"
+      },
+      "selectStamps": "SELECT YOUR STAMPS",
+      "rightEyebrow": "NEXT DESTINATION",
+      "rightTitleLine1": "READY TO BUILD?",
+      "rightTitleAccent": "LET'S TALK.",
+      "rightSub": "Drop a quick message with your idea, timeline, or opportunity — I'll get back to you soon.",
+      "labelName": "NAME",
+      "placeholderName": "Your name",
+      "labelEmail": "EMAIL",
+      "placeholderEmail": "you@email.com",
+      "labelMessage": "MESSAGE",
+      "placeholderMessage": "Tell me about your project, store, game, or role...",
+      "submit": "Send Message",
+      "sending": "Sending...",
+      "success": "Message sent! I'll get back to you soon.",
+      "error": "Could not send message. Please try again.",
+      "networkError": "Network error. Please check your connection and try again."
+    },
+    "about": {
+      "eyebrow": "BEHIND THE BRAND",
+      "titleLine1": "ABOUT",
+      "titleLine2": "ME.",
+      "lead": "Hi, I'm Rodrigo Gabirobertz — Front-end Developer, Shopify Specialist, and Indie Game Developer behind Flamma Digital.",
+      "text": "With 4+ years building modern web interfaces and 6+ years leading e-commerce operations (Shopify Plus, Liquid, Theme Architecture 2.0, and GraphQL), I bridge clean engineering with real business performance. Beyond the web, I build indie games, stylized game art, and custom engines in Rust & Bevy.",
+      "meta": "Based in Brazil • EU Citizen • Open to remote global roles",
+      "githubBtn": "GitHub ↗"
+    }
+  },
+  "ecommerce": {
+    "pageTitle": "Shopify Solutions | Flamma Digital",
+    "pill": "SHOPIFY SOLUTIONS • LIVE",
+    "hero": {
+      "socialProofHtml": "Join over <strong><span id=\"merchantCount\" data-start=\"72894\" data-end=\"91425\">91,425</span>+ merchants</strong> already using Shopify.",
+      "titleLine1": "Elevate your eCommerce",
+      "titleAccent": "to the next level.",
+      "sub": "Transform your local business into a true sales and performance machine, powered by Shopify technology.",
+      "cta": "Explore solutions"
+    },
+    "marquee": [
+      "SHOPIFY SOLUTIONS",
+      "CUSTOM THEMES",
+      "HIGH CONVERSION",
+      "LIQUID 2.0",
+      "STORE PERFORMANCE",
+      "OMNICHANNEL SALES",
+      "SHOPIFY PLUS",
+      "TAILORED UX"
+    ],
+    "solution": {
+      "eyebrow": "BEST SOLUTIONS",
+      "titleLine1": "WHY CHOOSE",
+      "titleAccent": "SHOPIFY?",
+      "desc": "We especially recommend it for teams that are not very large and need a practical way to manage all day-to-day eCommerce demands. If you are looking for better workflow efficiency, exclusive design, and easier sales management for your online store, Shopify is an excellent solution.",
+      "cta": "I want to create a Shopify store",
+      "highlights": [
+        {
+          "title": "Ease of use and rich features",
+          "text": "A user-friendly interface with no technical team required, plus plenty of Shopify App Store apps to customize your store your way."
+        },
+        {
+          "title": "Security and scalability",
+          "text": "Secure and scalable: with SSL and PCI DSS, Shopify protects your data and grows with your business, from startups to enterprises."
+        },
+        {
+          "title": "Complete app ecosystem",
+          "text": "Connect your store to social media, sales channels, marketing tools, and even shipping platforms with ease — all in one place."
+        },
+        {
+          "title": "24/7 support team",
+          "text": "Continuous assistance to keep your store online, with fast and direct account support, no long queues or ticket delays."
+        }
+      ]
+    },
+    "features": {
+      "eyebrow": "AVAILABLE FEATURES",
+      "titleLine1": "SELL HERE, THERE AND",
+      "titleAccent": "ANYWHERE!",
+      "aside": "Reach customers everywhere — selling online, on marketplaces, in person, B2B, and on any device.",
+      "cards": [
+        {
+          "tag": "ANALYTICS",
+          "title": "Real-time insights",
+          "text": "Monitor your campaigns in real time to maximize effectiveness and identify opportunities for improvement."
+        },
+        {
+          "tag": "PERFORMANCE",
+          "title": "Realistic data",
+          "text": "Leverage analytics to streamline workflows, boost engagement, and make smarter decisions."
+        },
+        {
+          "tag": "OMNICHANNEL",
+          "title": "Publish across multiple channels",
+          "text": "Use multichannel integration and show up everywhere your customers browse."
+        }
+      ],
+      "advantages": [
+        "✦ Essential Apps",
+        "✦ Data Security",
+        "✦ Scalability",
+        "✦ Payment Integration",
+        "✦ Simplified Management",
+        "✦ Marketing Integration",
+        "✦ Mobile-Friendly",
+        "✦ SEO Optimized"
+      ]
+    },
+    "cta": {
+      "eyebrow": "READY TO SCALE?",
+      "title": "Interested and need a personalized, high-quality service?",
+      "btn": "Get in touch ↗"
+    },
+    "portfolio": {
+      "eyebrow": "MY STORE PORTFOLIO",
+      "titleLine1": "SHOPIFY STORES",
+      "titleAccent": "I'VE BUILT.",
+      "aside": "Real e-commerce storefronts I designed and developed — custom-built for conversion and full merchant control.",
+      "stores": {
+        "mundomoob": {
+          "kicker": "SHOPIFY STOREFRONT",
+          "desc": "Chairs and electronics"
+        },
+        "piticos": {
+          "kicker": "SHOPIFY STOREFRONT • PET SHOP",
+          "desc": "Pet accessories, curated collections & care"
+        },
+        "botrel": {
+          "kicker": "JEWELRY • E-COMMERCE",
+          "desc": "Handcrafted 18k gold wedding rings & fine jewelry"
+        },
+        "bela": {
+          "kicker": "SHOPIFY STOREFRONT • RETAIL",
+          "desc": "Custom Shopify e-commerce storefront & catalog setup"
+        }
+      }
+    },
+    "faq": {
+      "eyebrow": "FREQUENTLY ASKED QUESTIONS",
+      "titleLine1": "QUESTIONS? WE HAVE",
+      "titleAccent": "THE ANSWERS!",
+      "aside": "Click any ticket below to stamp and reveal quick answers about our Shopify process.",
+      "items": [
+        {
+          "tag": "PLATFORM",
+          "question": "What is Shopify?",
+          "answer": "Shopify is the world's most used e-commerce platform, allowing you to create and manage online stores easily and professionally, with advanced sales, payment, and marketing features built in."
+        },
+        {
+          "tag": "MANAGEMENT",
+          "question": "How will I manage my store?",
+          "answer": "After launch, you will have full access to the Shopify admin panel, where you can manage products, orders, customers, and reports intuitively. We also provide training so you feel comfortable with the platform."
+        },
+        {
+          "tag": "SUPPORT",
+          "question": "Do you offer post-launch support?",
+          "answer": "Yes! We offer post-launch support to ensure your store runs perfectly. Our plans include technical support, updates, and ongoing guidance to resolve any questions you may have."
+        },
+        {
+          "tag": "TIMELINE",
+          "question": "How long does it take to launch my store?",
+          "answer": "The timeline depends on project complexity, but typically between 2 and 6 weeks. Simpler projects can be delivered faster, while stores with advanced features take a bit longer."
+        },
+        {
+          "tag": "MOBILE",
+          "question": "Are your stores mobile responsive?",
+          "answer": "Yes, all stores we develop are fully responsive and mobile-optimized, ensuring an excellent shopping experience on any device."
+        }
+      ]
+    }
+  },
+  "web": {
+    "pageTitle": "Web Studio | Websites & Custom Panels — Flamma Digital",
+    "pill": "WEB STUDIO • LIVE",
+    "hero": {
+      "badge": "WEB STUDIO • LANDING PAGES & DASHBOARDS",
+      "titleLine1": "Bespoke websites &",
+      "titleAccent": "custom web panels.",
+      "sub": "Fast, thoughtfully designed web applications, personal finance dashboards, and conversion-focused landing pages engineered for clarity and speed.",
+      "cta": "Explore projects"
+    },
+    "marquee": [
+      "WEB STUDIO",
+      "LANDING PAGES",
+      "CUSTOM DASHBOARDS",
+      "OPEN FINANCE",
+      "NEXT.JS & ASTRO",
+      "UI ENGINEERING",
+      "RESPONSIVE UX",
+      "DIGITAL PRODUCTS"
+    ],
+    "featured": {
+      "eyebrow": "FLAGSHIP BUILDS",
+      "titleLine1": "FEATURED",
+      "titleAccent": "PROJECTS.",
+      "aside": "My latest flagship web apps — from a full-stack Open Finance dashboard to an offline-first personal career & productivity OS."
+    },
+    "froggy": {
+      "tagline": "Personal finance dashboard with Open Finance bank integration powered by the Pluggy API.",
+      "slides": [
+        "Landing & Connected Accounts",
+        "Financial Overview & Balance Evolution"
+      ],
+      "aboutHtml": "<strong>Froggy Wallet</strong> is a modern personal finance dashboard that connects bank accounts, credit cards, and investments into one unified view via <strong>Open Finance (Pluggy API)</strong>. Built with TypeScript, Next.js, and SWR for instant cached reads and background revalidation.",
+      "highlights": [
+        "Unified Overview tracking connected bank accounts, credit cards, investments, and net worth evolution.",
+        "BYOK (Bring Your Own Keys) Settings modal with local JSON import/export for private credential control.",
+        "SWR client data-fetching architecture that keeps cached UI responsive during background syncs.",
+        "Active roadmap expanding into Cash Flow analytics, Asset breakdowns, and Financial Planning."
+      ],
+      "meta": "Personal finance web app • Active development"
+    },
+    "lifepanel": {
+      "tagline": "Modular personal operating system for international career tracking, bilingual 1-page A4 resume PDF generation, and financial planning.",
+      "slides": [
+        "Job Radar & Multi-Portal Opportunity Tracker",
+        "Bilingual 1-Page A4 Resume & Cover Letter PDF Generator",
+        "Personal Dossier & Modular JSON Workspace"
+      ],
+      "aboutHtml": "<strong>LifePanel</strong> is a zero-server, offline-first personal cockpit built with modular HTML5, modern CSS3, and Vanilla JavaScript. Every module — from career tracking to financial goals — runs directly in the browser with automatic <code>localStorage</code> persistence and one-click JSON import/export.",
+      "highlightsHtml": [
+        "<strong>Job Radar &amp; Funnel:</strong> Tracks curated remote opportunities across Europe, US &amp; Brazil with stack filters and stage pipelines.",
+        "<strong>Live Resume &amp; Cover Letter Generator:</strong> Bilingual (EN / PT) inline editing with precision CSS calibrated to export cleanly onto 1 single A4 PDF page.",
+        "<strong>Response Arsenal &amp; Dossier:</strong> One-click copyable cold pitches, structured career profile, and Europe volunteering board.",
+        "<strong>Financial Planning &amp; JSON Portability:</strong> Relocation savings simulator with full local state export/import across devices."
+      ],
+      "meta": "Personal & private tool • Screenshots blurred for privacy"
+    },
+    "archive": {
+      "eyebrow": "SELECTED CLIENT & PAST WORK",
+      "titleLine1": "MORE WEBSITES",
+      "titleAccent": "& PANELS.",
+      "aside": "A curated collection of client landing pages, corporate sites, and custom tools I've designed and built.",
+      "items": [
+        {
+          "category": "HEALTHCARE • INSTITUTIONAL",
+          "desc": "Institutional website for humanized home-care services, courses, and quote requests in Belo Horizonte."
+        },
+        {
+          "category": "FINTECH • LANDING PAGE",
+          "desc": "Dark-emerald institutional trading & market signals landing page with live terminal aesthetics."
+        },
+        {
+          "category": "VIP LANDING • CASINO NOIR",
+          "desc": "High-contrast gold & emerald landing page in Portuguese for live roulette table analysis and private Telegram access."
+        },
+        {
+          "category": "ENTERTAINMENT • WEB APP",
+          "desc": "Luxury crimson-and-gold online casino homepage concept with live jackpot HUD and interactive game lobby."
+        },
+        {
+          "category": "ENGINEERING • CORPORATE",
+          "desc": "Corporate website for a civil engineering and technical building inspection firm with 35+ years of history."
+        },
+        {
+          "title": "Digital Info-Products",
+          "category": "EBOOK • VISUAL & LAUNCH DESIGN",
+          "desc": "End-to-end digital info-product creation — editorial eBook layout, 3D mockups, and launch visuals."
+        }
+      ]
+    }
+  },
+  "games": {
+    "pageTitle": "Game Development | Flamma Digital",
+    "pill": "GAME DEVELOPMENT • LIVE",
+    "hero": {
+      "badge": "INDIE GAME STUDIO • RUST, BEVY & UNITY",
+      "titleLine1": "Playable worlds &",
+      "titleAccent": "custom game engines.",
+      "sub": "Original indie games, rustic stylized game art, and high-performance engine engineering — crafted from scratch under Flamma Digital.",
+      "cta": "Explore games"
+    },
+    "marquee": [
+      "GAME DEVELOPMENT",
+      "RUST & BEVY",
+      "UNITY & C#",
+      "VOXEL ENGINE",
+      "GAME ART",
+      "CO-OP PHYSICS",
+      "PROCEDURAL WORLDS",
+      "INDIE STUDIO"
+    ],
+    "featured": {
+      "eyebrow": "FEATURED BUILDS",
+      "titleLine1": "GAMES &",
+      "titleAccent": "ENGINES.",
+      "aside": "From procedural Rust voxel worlds to chaotic co-op kitchens built in Unity."
+    },
+    "voxel": {
+      "tagline": "Experimental procedural voxel engine built from scratch in Rust & Bevy 0.20.",
+      "slides": [
+        "Volumetric Sunrise & Wildflower Meadow",
+        "Aurora Borealis & Arctic Night Sky",
+        "Underwater Coral Reef & Light Shafts",
+        "Dynamic Weather & Rainbow over Lush Valley",
+        "Snowstorm & Pine Taiga Biome",
+        "Savanna Sunset & Procedural Trees",
+        "Procedural Continental World Map",
+        "Block Catalog & Creative Inventory",
+        "Biomes & Regions Discovery Journal",
+        "In-Game HUD, Minimap & Autumn Forest"
+      ],
+      "aboutHtml": "<strong>VoxelGameEngine</strong> focuses on a fully editable procedural voxel world made of 1.0 m³ blocks, engineered for high frame rates and large-world streaming. All creative direction, core design concepts, and 16×16 rustic low-fantasy textures are custom-crafted for the engine.",
+      "highlights": [
+        "Large-world chunk streaming with async greedy meshing, surface culling, and multi-tier LODs.",
+        "Runtime terrain editing, dynamic lighting, fluid simulation, biomes, and crop systems.",
+        "Minimap & world map, Survival / Creative / Spectator modes, and rebindable in-game controls.",
+        "Modular architecture backed by an automated integration test suite."
+      ],
+      "meta": "Open-source experimental build • Active development"
+    },
+    "kitchen": {
+      "tagline": "Chaotic co-op cooking & restaurant-building game built in Unity with physics-driven kitchen gameplay.",
+      "slides": [
+        "Modular Pizzeria Kitchen & Cooking Stations",
+        "Dessert Bar, Ice Cream Dispensers & Dining Setup",
+        "Playable Co-op Chef Character Models"
+      ],
+      "aboutHtml": "<strong>Kitchen Delight</strong> is a chaotic co-op restaurant game where players design their kitchen layout, toss ingredients across the room, manage cooking heat, and serve impatient diners across a full Morning, Rush, and Night gameplay loop.",
+      "highlights": [
+        "Physics-based movement & dash: pick up, throw ingredients across the kitchen, or kick items across the floor.",
+        "Dynamic cooking stations (cutting boards & stoves with burn management) plus flexible recipe assembly.",
+        "Grid-based Build Mode with furniture rotation, visual ghost previews, and storage/processor station workflows.",
+        "Customer AI with table seating, randomized orders, patience timers, dish cleanup, and Day/Night cycle."
+      ],
+      "meta": "Unity & C# co-op game project • Public repository"
+    },
+    "nextSlot": {
+      "label": "NEXT RELEASE",
+      "text": "More devlogs, playable builds, and original Flamma Games titles coming soon."
+    }
+  }
+}

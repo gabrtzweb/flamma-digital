@@ -16,30 +16,25 @@ import duskImg from "../assets/portfolio/dusk-roleta-pt.png";
 import fortuneImg from "../assets/portfolio/fortune-casino.png";
 import geneveImg from "../assets/portfolio/geneve.png";
 import infoprodutoImg from "../assets/portfolio/infoprodutos-cover.jpg";
+import enUS from "../i18n/en-us.json";
 
 const base = import.meta.env.BASE_URL.replace(/\/?$/, "/");
-
-const marqueeItems = [
-  "WEB STUDIO",
-  "LANDING PAGES",
-  "CUSTOM DASHBOARDS",
-  "OPEN FINANCE",
-  "NEXT.JS & ASTRO",
-  "UI ENGINEERING",
-  "RESPONSIVE UX",
-  "DIGITAL PRODUCTS",
-];
+const t = enUS.web;
+const c = enUS.common;
+const marqueeItems = t.marquee;
 
 const froggySlides = [
   {
     src: froggyWalletImg,
     alt: "Froggy Wallet landing page and connected bank accounts preview",
-    caption: "Landing & Connected Accounts",
+    caption: t.froggy.slides[0],
+    captionKey: "web.froggy.slides.0",
   },
   {
     src: froggyOverviewImg,
     alt: "Froggy Wallet Overview dashboard with bank accounts, credit cards, investments, and balance evolution",
-    caption: "Financial Overview & Balance Evolution",
+    caption: t.froggy.slides[1],
+    captionKey: "web.froggy.slides.1",
   },
 ];
 
@@ -47,72 +42,87 @@ const lifePanelSlides = [
   {
     src: lifeRadarBlurImg,
     alt: "LifePanel Job Radar interface with region, modality, and stack filters (personal data blurred)",
-    caption: "Job Radar & Multi-Portal Opportunity Tracker",
+    caption: t.lifepanel.slides[0],
+    captionKey: "web.lifepanel.slides.0",
   },
   {
     src: lifeResumeBlurImg,
     alt: "LifePanel Live Bilingual 1-Page A4 Resume & Cover Letter PDF Generator (personal data blurred)",
-    caption: "Bilingual 1-Page A4 Resume & Cover Letter PDF Generator",
+    caption: t.lifepanel.slides[1],
+    captionKey: "web.lifepanel.slides.1",
   },
   {
     src: lifeProfileBlurImg,
     alt: "LifePanel Personal & Professional Dossier view (personal data blurred)",
-    caption: "Personal Dossier & Modular JSON Workspace",
+    caption: t.lifepanel.slides[2],
+    captionKey: "web.lifepanel.slides.2",
   },
 ];
 
 const archiveProjects = [
   {
     title: "Anjos do Lar",
-    category: "HEALTHCARE • INSTITUTIONAL",
-    desc: "Institutional website for humanized home-care services, courses, and quote requests in Belo Horizonte.",
+    titleKey: undefined,
+    category: t.archive.items[0].category,
+    desc: t.archive.items[0].desc,
     img: anjosImg,
-    status: "LIVE",
+    status: c.live,
+    statusKey: "common.live",
     href: "https://anjosdolarbh.com.br/",
     tags: ["Institutional", "Responsive", "Lead Gen"],
   },
   {
     title: "Broker 100K",
-    category: "FINTECH • LANDING PAGE",
-    desc: "Dark-emerald institutional trading & market signals landing page with live terminal aesthetics.",
+    titleKey: undefined,
+    category: t.archive.items[1].category,
+    desc: t.archive.items[1].desc,
     img: brokerImg,
-    status: "PRIVATE REPO",
+    status: c.privateRepoBadge,
+    statusKey: "common.privateRepoBadge",
     href: null,
     tags: ["Landing Page", "Fintech UI", "Conversion"],
   },
   {
     title: "Dusk Roleta",
-    category: "VIP LANDING • CASINO NOIR",
-    desc: "High-contrast gold & emerald landing page in Portuguese for live roulette table analysis and private Telegram access.",
+    titleKey: undefined,
+    category: t.archive.items[2].category,
+    desc: t.archive.items[2].desc,
     img: duskImg,
-    status: "PRIVATE REPO",
+    status: c.privateRepoBadge,
+    statusKey: "common.privateRepoBadge",
     href: null,
     tags: ["Landing Page", "Editorial UI", "Conversion"],
   },
   {
     title: "Fortune Casino",
-    category: "ENTERTAINMENT • WEB APP",
-    desc: "Luxury crimson-and-gold online casino homepage concept with live jackpot HUD and interactive game lobby.",
+    titleKey: undefined,
+    category: t.archive.items[3].category,
+    desc: t.archive.items[3].desc,
     img: fortuneImg,
-    status: "PRIVATE REPO",
+    status: c.privateRepoBadge,
+    statusKey: "common.privateRepoBadge",
     href: null,
     tags: ["Casino UI", "Web Design", "Concept"],
   },
   {
     title: "Geneve Imobiliária",
-    category: "ENGINEERING • CORPORATE",
-    desc: "Corporate website for a civil engineering and technical building inspection firm with 35+ years of history.",
+    titleKey: undefined,
+    category: t.archive.items[4].category,
+    desc: t.archive.items[4].desc,
     img: geneveImg,
-    status: "ARCHIVED",
+    status: c.archived,
+    statusKey: "common.archived",
     href: null,
     tags: ["Corporate", "Real Estate", "UI Design"],
   },
   {
-    title: "Digital Info-Products",
-    category: "EBOOK • VISUAL & LAUNCH DESIGN",
-    desc: "End-to-end digital info-product creation — editorial eBook layout, 3D mockups, and launch visuals.",
+    title: t.archive.items[5].title || "Digital Info-Products",
+    titleKey: "web.archive.items.5.title",
+    category: t.archive.items[5].category,
+    desc: t.archive.items[5].desc,
     img: infoprodutoImg,
-    status: "ARCHIVED",
+    status: c.archived,
+    statusKey: "common.archived",
     href: null,
     tags: ["eBook Design", "Info-Products", "Mockups"],
   },
@@ -121,17 +131,18 @@ const archiveProjects = [
 
 <HubLayout
   lang="en"
-  title="Web Studio | Websites & Custom Panels — Flamma Digital"
+  title={t.pageTitle}
+  titleKey="web.pageTitle"
   description="Bespoke landing pages, web apps, and custom operational dashboards built by Flamma Digital."
 >
   <div class="web-page">
     <!-- Minimal sticky header matching /ecommerce and /games -->
     <header class="web-header">
       <div class="container web-header__inner">
-        <a href={base} class="web-back">
-          ← Back to Flamma Digital
+        <a href={base} class="web-back" data-i18n="common.backToHub">
+          {c.backToHub}
         </a>
-        <span class="web-pill">WEB STUDIO • LIVE</span>
+        <span class="web-pill" data-i18n="web.pill">{t.pill}</span>
       </div>
     </header>
 
@@ -152,24 +163,22 @@ const archiveProjects = [
         </div>
 
         <div class="container hero__content">
-          <span class="hero__badge">
-            WEB STUDIO • LANDING PAGES &amp; DASHBOARDS
+          <span class="hero__badge" data-i18n="web.hero.badge">
+            {t.hero.badge}
           </span>
 
           <h1 class="hero__title">
-            Bespoke websites &amp;
+            <span data-i18n="web.hero.titleLine1">{t.hero.titleLine1}</span>
             <br />
-            <span class="hero__title-accent">custom web panels.</span>
+            <span class="hero__title-accent" data-i18n="web.hero.titleAccent">{t.hero.titleAccent}</span>
           </h1>
 
-          <p class="hero__sub">
-            Fast, thoughtfully designed web applications, personal finance
-            dashboards, and conversion-focused landing pages engineered for
-            clarity and speed.
+          <p class="hero__sub" data-i18n="web.hero.sub">
+            {t.hero.sub}
           </p>
 
           <a href="#featured" class="hero__scroll">
-            <span>Explore projects</span>
+            <span data-i18n="web.hero.cta">{t.hero.cta}</span>
             <svg
               width="18"
               height="18"
@@ -191,17 +200,17 @@ const archiveProjects = [
       <div class="marquee-wrap" aria-hidden="true">
         <div class="marquee-track">
           <div class="marquee-group">
-            {marqueeItems.map((item) => (
+            {marqueeItems.map((item, idx) => (
               <>
-                <span>{item}</span>
+                <span data-i18n={`web.marquee.${idx}`}>{item}</span>
                 <span class="marquee-star">✦</span>
               </>
             ))}
           </div>
           <div class="marquee-group" aria-hidden="true">
-            {marqueeItems.map((item) => (
+            {marqueeItems.map((item, idx) => (
               <>
-                <span>{item}</span>
+                <span data-i18n={`web.marquee.${idx}`}>{item}</span>
                 <span class="marquee-star">✦</span>
               </>
             ))}
@@ -210,23 +219,21 @@ const archiveProjects = [
       </div>
 
       <!-- =========================================
-           2. FLAGSHIP PROJECT — Froggy Wallet
+           2. FLAGSHIP PROJECTS — Froggy Wallet & LifePanel
            ========================================= -->
       <section class="section" id="featured">
         <div class="container">
           <div class="section-head">
             <div>
-              <p class="eyebrow">FLAGSHIP BUILDS</p>
+              <p class="eyebrow" data-i18n="web.featured.eyebrow">{t.featured.eyebrow}</p>
               <h2 class="section-title">
-                FEATURED
+                <span data-i18n="web.featured.titleLine1">{t.featured.titleLine1}</span>
                 <br />
-                <span class="text-purple">PROJECTS.</span>
+                <span class="text-purple" data-i18n="web.featured.titleAccent">{t.featured.titleAccent}</span>
               </h2>
             </div>
-            <p class="section-aside">
-              My latest flagship web apps — from a full-stack Open Finance
-              dashboard to an offline-first personal career &amp; productivity
-              OS.
+            <p class="section-aside" data-i18n="web.featured.aside">
+              {t.featured.aside}
             </p>
           </div>
 
@@ -234,13 +241,12 @@ const archiveProjects = [
             <div class="showcase-card__head">
               <div>
                 <div class="showcase-card__badges">
-                  <span class="badge badge--purple">IN DEV</span>
+                  <span class="badge badge--purple" data-i18n="common.inDev">{c.inDev}</span>
                   <span class="badge badge--outline">OPEN FINANCE</span>
                 </div>
                 <h3 class="showcase-card__title">Froggy Wallet</h3>
-                <p class="showcase-card__tagline">
-                  Personal finance dashboard with Open Finance bank integration
-                  powered by the Pluggy API.
+                <p class="showcase-card__tagline" data-i18n="web.froggy.tagline">
+                  {t.froggy.tagline}
                 </p>
               </div>
 
@@ -249,8 +255,9 @@ const archiveProjects = [
                 target="_blank"
                 rel="noopener noreferrer"
                 class="btn btn--ink"
+                data-i18n="common.viewOnGithub"
               >
-                View on GitHub ↗
+                {c.viewOnGithub}
               </a>
             </div>
 
@@ -263,15 +270,8 @@ const archiveProjects = [
 
             <div class="showcase-details">
               <div class="showcase-details__about">
-                <p class="detail-eyebrow">ABOUT THE PROJECT</p>
-                <p class="detail-text">
-                  <strong>Froggy Wallet</strong> is a modern personal finance
-                  dashboard that connects bank accounts, credit cards, and
-                  investments into one unified view via{" "}
-                  <strong>Open Finance (Pluggy API)</strong>. Built with
-                  TypeScript, Next.js, and SWR for instant cached reads and
-                  background revalidation.
-                </p>
+                <p class="detail-eyebrow" data-i18n="common.aboutProject">{c.aboutProject}</p>
+                <p class="detail-text" data-i18n-html="web.froggy.aboutHtml" set:html={t.froggy.aboutHtml} />
                 <div class="tech-tags">
                   <span>TypeScript</span>
                   <span>Next.js</span>
@@ -283,59 +283,30 @@ const archiveProjects = [
               </div>
 
               <div class="showcase-details__highlights">
-                <p class="detail-eyebrow">KEY HIGHLIGHTS</p>
+                <p class="detail-eyebrow" data-i18n="common.keyHighlights">{c.keyHighlights}</p>
                 <ul class="highlight-list">
-                  <li>
-                    <span class="highlight-star" aria-hidden="true">
-                      ✦
-                    </span>
-                    <span>
-                      Unified Overview tracking connected bank accounts, credit
-                      cards, investments, and net worth evolution.
-                    </span>
-                  </li>
-                  <li>
-                    <span class="highlight-star" aria-hidden="true">
-                      ✦
-                    </span>
-                    <span>
-                      BYOK (Bring Your Own Keys) Settings modal with local JSON
-                      import/export for private credential control.
-                    </span>
-                  </li>
-                  <li>
-                    <span class="highlight-star" aria-hidden="true">
-                      ✦
-                    </span>
-                    <span>
-                      SWR client data-fetching architecture that keeps cached UI
-                      responsive during background syncs.
-                    </span>
-                  </li>
-                  <li>
-                    <span class="highlight-star" aria-hidden="true">
-                      ✦
-                    </span>
-                    <span>
-                      Active roadmap expanding into Cash Flow analytics, Asset
-                      breakdowns, and Financial Planning.
-                    </span>
-                  </li>
+                  {t.froggy.highlights.map((item, idx) => (
+                    <li>
+                      <span class="highlight-star" aria-hidden="true">✦</span>
+                      <span data-i18n={`web.froggy.highlights.${idx}`}>{item}</span>
+                    </li>
+                  ))}
                 </ul>
               </div>
             </div>
 
             <div class="showcase-card__foot">
-              <span class="showcase-card__meta">
-                Personal finance web app • Active development
+              <span class="showcase-card__meta" data-i18n="web.froggy.meta">
+                {t.froggy.meta}
               </span>
               <a
                 href="https://github.com/gabrtzweb/froggy-wallet"
                 target="_blank"
                 rel="noopener noreferrer"
                 class="btn btn--purple"
+                data-i18n="common.exploreRepo"
               >
-                Explore Repository ↗
+                {c.exploreRepo}
               </a>
             </div>
           </article>
@@ -345,19 +316,17 @@ const archiveProjects = [
             <div class="showcase-card__head">
               <div>
                 <div class="showcase-card__badges">
-                  <span class="badge badge--purple">PRIVATE REPO</span>
+                  <span class="badge badge--purple" data-i18n="common.privateRepoBadge">{c.privateRepoBadge}</span>
                   <span class="badge badge--outline">OFFLINE-FIRST OS</span>
                 </div>
                 <h3 class="showcase-card__title">LifePanel</h3>
-                <p class="showcase-card__tagline">
-                  Modular personal operating system for international career
-                  tracking, bilingual 1-page A4 resume PDF generation, and
-                  financial planning.
+                <p class="showcase-card__tagline" data-i18n="web.lifepanel.tagline">
+                  {t.lifepanel.tagline}
                 </p>
               </div>
 
-              <span class="btn btn--private" aria-label="Private repository">
-                🔒 Private Repository
+              <span class="btn btn--private" aria-label="Private repository" data-i18n="common.privateRepoLock">
+                {c.privateRepoLock}
               </span>
             </div>
 
@@ -370,15 +339,8 @@ const archiveProjects = [
 
             <div class="showcase-details">
               <div class="showcase-details__about">
-                <p class="detail-eyebrow">ABOUT THE PROJECT</p>
-                <p class="detail-text">
-                  <strong>LifePanel</strong> is a zero-server, offline-first
-                  personal cockpit built with modular HTML5, modern CSS3, and
-                  Vanilla JavaScript. Every module — from career tracking to
-                  financial goals — runs directly in the browser with automatic{" "}
-                  <code>localStorage</code> persistence and one-click JSON
-                  import/export.
-                </p>
+                <p class="detail-eyebrow" data-i18n="common.aboutProject">{c.aboutProject}</p>
+                <p class="detail-text" data-i18n-html="web.lifepanel.aboutHtml" set:html={t.lifepanel.aboutHtml} />
                 <div class="tech-tags">
                   <span>Vanilla JS</span>
                   <span>HTML5 / CSS3</span>
@@ -390,59 +352,23 @@ const archiveProjects = [
               </div>
 
               <div class="showcase-details__highlights">
-                <p class="detail-eyebrow">KEY HIGHLIGHTS</p>
+                <p class="detail-eyebrow" data-i18n="common.keyHighlights">{c.keyHighlights}</p>
                 <ul class="highlight-list">
-                  <li>
-                    <span class="highlight-star" aria-hidden="true">
-                      ✦
-                    </span>
-                    <span>
-                      <strong>Job Radar &amp; Funnel:</strong> Tracks curated
-                      remote opportunities across Europe, US &amp; Brazil with
-                      stack filters and stage pipelines.
-                    </span>
-                  </li>
-                  <li>
-                    <span class="highlight-star" aria-hidden="true">
-                      ✦
-                    </span>
-                    <span>
-                      <strong>Live Resume &amp; Cover Letter Generator:</strong>{" "}
-                      Bilingual (EN / PT) inline editing with precision CSS
-                      calibrated to export cleanly onto 1 single A4 PDF page.
-                    </span>
-                  </li>
-                  <li>
-                    <span class="highlight-star" aria-hidden="true">
-                      ✦
-                    </span>
-                    <span>
-                      <strong>Response Arsenal &amp; Dossier:</strong> One-click
-                      copyable cold pitches, structured career profile, and
-                      Europe volunteering board.
-                    </span>
-                  </li>
-                  <li>
-                    <span class="highlight-star" aria-hidden="true">
-                      ✦
-                    </span>
-                    <span>
-                      <strong>
-                        Financial Planning &amp; JSON Portability:
-                      </strong>{" "}
-                      Relocation savings simulator with full local state
-                      export/import across devices.
-                    </span>
-                  </li>
+                  {t.lifepanel.highlightsHtml.map((item, idx) => (
+                    <li>
+                      <span class="highlight-star" aria-hidden="true">✦</span>
+                      <span data-i18n-html={`web.lifepanel.highlightsHtml.${idx}`} set:html={item} />
+                    </li>
+                  ))}
                 </ul>
               </div>
             </div>
 
             <div class="showcase-card__foot">
-              <span class="showcase-card__meta">
-                Personal &amp; private tool • Screenshots blurred for privacy
+              <span class="showcase-card__meta" data-i18n="web.lifepanel.meta">
+                {t.lifepanel.meta}
               </span>
-              <span class="private-note">Private Repository</span>
+              <span class="private-note" data-i18n="common.privateRepo">{c.privateRepo}</span>
             </div>
           </article>
         </div>
@@ -455,21 +381,20 @@ const archiveProjects = [
         <div class="container">
           <div class="section-head">
             <div>
-              <p class="eyebrow">SELECTED CLIENT &amp; PAST WORK</p>
+              <p class="eyebrow" data-i18n="web.archive.eyebrow">{t.archive.eyebrow}</p>
               <h2 class="section-title">
-                MORE WEBSITES
+                <span data-i18n="web.archive.titleLine1">{t.archive.titleLine1}</span>
                 <br />
-                <span class="text-purple">&amp; PANELS.</span>
+                <span class="text-purple" data-i18n="web.archive.titleAccent">{t.archive.titleAccent}</span>
               </h2>
             </div>
-            <p class="section-aside">
-              A curated collection of client landing pages, corporate sites, and
-              custom tools I've designed and built.
+            <p class="section-aside" data-i18n="web.archive.aside">
+              {t.archive.aside}
             </p>
           </div>
 
           <div class="archive-grid">
-            {archiveProjects.map((proj) => (
+            {archiveProjects.map((proj, idx) => (
               <article class="mini-card">
                 <div class="mini-card__media">
                   <Image
@@ -481,20 +406,21 @@ const archiveProjects = [
                   />
                   <span
                     class={`mini-badge ${proj.href ? "mini-badge--live" : ""}`}
+                    data-i18n={proj.statusKey}
                   >
                     {proj.status}
                   </span>
                 </div>
 
                 <div class="mini-card__body">
-                  <p class="mini-card__cat">{proj.category}</p>
-                  <h3 class="mini-card__title">{proj.title}</h3>
-                  <p class="mini-card__desc">{proj.desc}</p>
+                  <p class="mini-card__cat" data-i18n={`web.archive.items.${idx}.category`}>{proj.category}</p>
+                  <h3 class="mini-card__title" data-i18n={proj.titleKey}>{proj.title}</h3>
+                  <p class="mini-card__desc" data-i18n={`web.archive.items.${idx}.desc`}>{proj.desc}</p>
 
                   <div class="mini-card__foot">
                     <div class="mini-tags">
-                      {proj.tags.map((t) => (
-                        <span>{t}</span>
+                      {proj.tags.map((tag) => (
+                        <span>{tag}</span>
                       ))}
                     </div>
 
@@ -504,14 +430,13 @@ const archiveProjects = [
                         target="_blank"
                         rel="noopener noreferrer"
                         class="mini-link"
+                        data-i18n="common.visitSite"
                       >
-                        Visit site ↗
+                        {c.visitSite}
                       </a>
                     ) : (
-                      <span class="mini-private">
-                        {proj.status === "CLIENT SITE"
-                          ? "Client build"
-                          : "Private"}
+                      <span class="mini-private" data-i18n="common.private">
+                        {c.private}
                       </span>
                     )}
                   </div>
@@ -558,7 +483,7 @@ const archiveProjects = [
     font-family: var(--font-body);
     background: var(--cream);
     color: var(--ink);
-    overflow-x: hidden;
+    overflow-x: clip;
     -webkit-font-smoothing: antialiased;
   }
 
@@ -678,6 +603,7 @@ const archiveProjects = [
     position: relative;
     min-height: calc(100svh - 68px);
     background: #1b0f3a;
+    padding-bottom: 3rem;
     color: var(--cream);
     display: flex;
     align-items: center;
@@ -822,7 +748,7 @@ const archiveProjects = [
     border-top: 2px solid var(--ink);
     border-bottom: 2px solid var(--ink);
     transform: rotate(-1.1deg) scale(1.04);
-    margin: -1.1rem 0 2rem;
+    margin: calc(-1.5rem - 1vw) 0 2rem;
     position: relative;
     z-index: 5;
   }
