@@ -2,10 +2,19 @@
 import HubLayout from "../layouts/HubLayout.astro";
 import HubFooter from "../components/HubFooter.astro";
 import ProjectSlider from "../components/ProjectSlider.astro";
-import voxelEngineImg from "../assets/voxel-engine.png";
-import voxelInventoryImg from "../assets/voxel-engine-inventory.jpg";
-import voxelSettingsImg from "../assets/voxel-engine-settings.jpg";
-import kitchenDelightImg from "../assets/kitchen-delight.png";
+import voxel01 from "../assets/voxel/01-sunrise-meadow.png";
+import voxel02 from "../assets/voxel/02-aurora-arctic.png";
+import voxel03 from "../assets/voxel/03-underwater-reef.png";
+import voxel04 from "../assets/voxel/04-rainbow-valley.png";
+import voxel05 from "../assets/voxel/05-snowstorm-taiga.png";
+import voxel06 from "../assets/voxel/06-savanna-sunset.png";
+import voxel07 from "../assets/voxel/07-world-map.png";
+import voxel08 from "../assets/voxel/08-creative-inventory.png";
+import voxel09 from "../assets/voxel/09-biomes-journal.png";
+import voxel10 from "../assets/voxel/10-hud-autumn-forest.png";
+import kitchen01 from "../assets/kitchen/01-pizzeria.png";
+import kitchen02 from "../assets/kitchen/02-dessert-station.png";
+import kitchen03 from "../assets/kitchen/03-chef-characters.png";
 
 const base = import.meta.env.BASE_URL.replace(/\/?$/, "/");
 
@@ -22,28 +31,72 @@ const marqueeItems = [
 
 const kitchenSlides = [
   {
-    src: kitchenDelightImg,
-    alt: "Kitchen Delight — Chaotic co-op cooking and restaurant building game built in Unity",
-    caption: "Co-op Kitchen Gameplay & Dynamic Cooking Stations",
+    src: kitchen01,
+    alt: "Kitchen Delight — Stylized pizzeria kitchen layout and cooking stations",
+    caption: "Modular Pizzeria Kitchen & Cooking Stations",
+  },
+  {
+    src: kitchen02,
+    alt: "Kitchen Delight — Dessert bar, ice cream machines, and dining tables",
+    caption: "Dessert Bar, Ice Cream Dispensers & Dining Setup",
+  },
+  {
+    src: kitchen03,
+    alt: "Kitchen Delight — Playable co-op chef character models",
+    caption: "Playable Co-op Chef Character Models",
   },
 ];
 
 const voxelSlides = [
   {
-    src: voxelEngineImg,
-    alt: "Voxel Game Engine procedural world at sunrise",
-    caption: "Procedural World & Volumetric Sunrise",
+    src: voxel01,
+    alt: "Voxel Game Engine volumetric sunrise over wildflower meadow",
+    caption: "Volumetric Sunrise & Wildflower Meadow",
   },
   {
-    src: voxelInventoryImg,
-    alt: "Voxel Game Engine Rocks & Geology block catalog inventory",
+    src: voxel02,
+    alt: "Voxel Game Engine aurora borealis over arctic mountains at night",
+    caption: "Aurora Borealis & Arctic Night Sky",
+  },
+  {
+    src: voxel03,
+    alt: "Voxel Game Engine underwater coral reef with light shafts",
+    caption: "Underwater Coral Reef & Light Shafts",
+  },
+  {
+    src: voxel04,
+    alt: "Voxel Game Engine dynamic weather and rainbow over lush valley",
+    caption: "Dynamic Weather & Rainbow over Lush Valley",
+  },
+  {
+    src: voxel05,
+    alt: "Voxel Game Engine snowstorm and pine taiga biome",
+    caption: "Snowstorm & Pine Taiga Biome",
+  },
+  {
+    src: voxel06,
+    alt: "Voxel Game Engine savanna sunset with procedural trees",
+    caption: "Savanna Sunset & Procedural Trees",
+  },
+  {
+    src: voxel07,
+    alt: "Voxel Game Engine procedural continental world map",
+    caption: "Procedural Continental World Map",
+  },
+  {
+    src: voxel08,
+    alt: "Voxel Game Engine creative block catalog and inventory UI",
     caption: "Block Catalog & Creative Inventory",
-    fit: "contain" as const,
   },
   {
-    src: voxelSettingsImg,
-    alt: "Voxel Game Engine graphics settings and snow biome",
-    caption: "Graphics Settings, Shaders & Snow Biome",
+    src: voxel09,
+    alt: "Voxel Game Engine biomes and regions discovery journal",
+    caption: "Biomes & Regions Discovery Journal",
+  },
+  {
+    src: voxel10,
+    alt: "Voxel Game Engine in-game HUD, minimap and autumn forest",
+    caption: "In-Game HUD, Minimap & Autumn Forest",
   },
 ];
 ---

@@ -14,7 +14,7 @@ import featureCard2 from "../assets/feature-card-2.png";
 import featureCard3 from "../assets/feature-card-3.png";
 import mundomoob from "../assets/mundomoob.png";
 import belamagazine from "../assets/belamagazine.png";
-import botrelJoias from "../assets/portfolio/botrel-joias.jpg";
+import botrelJoias from "../assets/portfolio/botrel-joias-new.png";
 import piticosPetshop from "../assets/portfolio/piticos-petshop.png";
 
 const base = import.meta.env.BASE_URL.replace(/\/?$/, "/");
@@ -348,14 +348,14 @@ const faqs = [
         <div class="container">
           <div class="section-head">
             <div>
-              <p class="eyebrow">STORE PORTFOLIO</p>
+              <p class="eyebrow">MY STORE PORTFOLIO</p>
               <h2 class="section-title">
-                SOME EXAMPLES OF<br />
-                <span class="text-blue">SHOPIFY STORES!</span>
+                SHOPIFY STORES<br />
+                <span class="text-blue">I'VE BUILT.</span>
               </h2>
             </div>
             <p class="section-aside">
-              Get a stunning store built to sell, fully customized to give you total control.
+              Real e-commerce storefronts I designed and developed — custom-built for conversion and full merchant control.
             </p>
           </div>
 
@@ -438,35 +438,46 @@ const faqs = [
                   <h3>Botrel Joias</h3>
                   <p class="store-card__desc">Handcrafted 18k gold wedding rings &amp; fine jewelry</p>
                 </div>
-                <span class="soon-chip">Client Build</span>
+                <a
+                  href="https://www.botreljoias.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn--ink"
+                >
+                  Visit store ↗
+                </a>
               </div>
             </article>
 
-            <!-- Case 4: Bela Magazine (Coming soon) -->
-            <article class="store-card store-card--lavender store-card--soon">
+            <!-- Case 4: Bela Magazine -->
+            <article class="store-card store-card--lavender">
               <div class="store-card__browser">
                 <div class="frame-bar">
                   <div class="frame-dots" aria-hidden="true">
                     <span></span><span></span><span></span>
                   </div>
-                  <span class="frame-url">Coming soon</span>
-                  <span class="frame-status frame-status--muted">IN PROGRESS</span>
+                  <span class="frame-url">belamagazine.com.br</span>
+                  <span class="frame-status">CLIENT STORE</span>
                 </div>
-                <div class="store-card__screen store-card__screen--soon">
-                  <Image src={belamagazine} alt="Bela Magazine — Coming soon" width={720} />
-                  <div class="store-soon-overlay">
-                    <span>COMING SOON</span>
-                  </div>
+                <div class="store-card__screen">
+                  <Image src={belamagazine} alt="Bela Magazine — Shopify Store" width={720} />
                 </div>
               </div>
 
               <div class="store-card__body">
                 <div>
-                  <p class="store-card__kicker">NEW BUILD</p>
-                  <h3>Coming soon</h3>
-                  <p class="store-card__desc">New project in progress</p>
+                  <p class="store-card__kicker">SHOPIFY STOREFRONT • RETAIL</p>
+                  <h3>Bela Magazine</h3>
+                  <p class="store-card__desc">Custom Shopify e-commerce storefront &amp; catalog setup</p>
                 </div>
-                <span class="soon-chip">In Progress</span>
+                <a
+                  href="https://www.belamagazine.com.br/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn--ink"
+                >
+                  Visit store ↗
+                </a>
               </div>
             </article>
           </div>

@@ -123,6 +123,12 @@ const {
     prevBtn?.addEventListener("click", () => goTo(current - 1));
     nextBtn?.addEventListener("click", () => goTo(current + 1));
 
+    slider.setAttribute("tabindex", "0");
+    slider.addEventListener("keydown", (e) => {
+      if (e.key === "ArrowLeft") goTo(current - 1);
+      if (e.key === "ArrowRight") goTo(current + 1);
+    });
+
     dots.forEach((dot) => {
       dot.addEventListener("click", () => {
         const idx = Number(dot.dataset.sliderDot);
@@ -290,12 +296,14 @@ const {
   .slider-pips {
     display: inline-flex;
     align-items: center;
-    gap: 0.45rem;
+    flex-wrap: wrap;
+    gap: 0.38rem;
+    max-width: 100%;
   }
 
   .slider-pip {
-    width: 10px;
-    height: 10px;
+    width: 8px;
+    height: 8px;
     border-radius: 999px;
     border: none;
     background: rgba(250, 246, 240, 0.3);
@@ -305,7 +313,7 @@ const {
   }
 
   .slider-pip.is-active {
-    width: 26px;
+    width: 22px;
     background: var(--coral, #eb5b6c);
   }
 
