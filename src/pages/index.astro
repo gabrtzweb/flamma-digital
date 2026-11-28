@@ -187,7 +187,7 @@ const marqueeItems = [
             </h2>
           </div>
           <p class="projects__aside">
-            Custom storefronts, web experiments, and new digital products.
+            Custom storefronts, web experiments, games and new digital products.
             <br />
             <strong>Where do you want to start?</strong>
           </p>
@@ -202,7 +202,7 @@ const marqueeItems = [
             <div class="project-card__media project-card__media--ecommerce">
               <div class="media-badge">LIVE</div>
               <div class="media-preview">
-                <span class="media-preview__brand">FLAMMA ECOM</span>
+                <span class="media-preview__brand">ECOMMERCE</span>
                 <span class="media-preview__sub">eCommerce • Shopify</span>
               </div>
               <span class="media-pin" aria-hidden="true">
@@ -242,7 +242,7 @@ const marqueeItems = [
             <div class="project-card__media project-card__media--butter">
               <div class="media-badge">IN DEV</div>
               <div class="media-preview">
-                <span class="media-preview__brand">FLAMMA GAMES</span>
+                <span class="media-preview__brand">GAMES & MODS</span>
                 <span class="media-preview__sub">
                   Voxel Engine • Rust &amp; Bevy
                 </span>
@@ -276,16 +276,22 @@ const marqueeItems = [
             </div>
           </a>
 
-          <!-- Card 3: Web & Dashboards -->
-          <article class="project-card project-card--lavender project-card--tilt-left-sm project-card--soon">
+          <!-- Card 3: Web & Dashboards (Active /web subpage) -->
+          <a
+            href={`${base}web`}
+            class="project-card project-card--lavender project-card--tilt-left-sm"
+          >
             <div class="project-card__media project-card__media--lavender">
-              <div class="media-badge media-badge--dark">COMING SOON</div>
+              <div class="media-badge">IN DEV</div>
               <div class="media-preview">
                 <span class="media-preview__brand">WEB STUDIO</span>
                 <span class="media-preview__sub">
                   Sites &amp; Custom Panels
                 </span>
               </div>
+              <span class="media-pin" aria-hidden="true">
+                ↗
+              </span>
             </div>
 
             <div class="project-card__body">
@@ -294,32 +300,30 @@ const marqueeItems = [
               </p>
               <h3 class="project-card__title">Web &amp; Custom Panels</h3>
               <p class="project-card__desc">
-                Bespoke landing pages, interactive web experiences, and tailored
-                operational dashboards built for speed.
+                Bespoke landing pages, web apps, and tailored dashboards —
+                featuring Froggy Wallet with Open Finance.
               </p>
 
               <div class="project-card__meta">
-                <span>Status: Coming soon</span>
-                <span class="project-card__cta project-card__cta--muted">
-                  Soon
-                </span>
+                <span>Route: /web</span>
+                <span class="project-card__cta">Open project ↗</span>
               </div>
             </div>
 
             <div class="project-card__tags">
-              <span>Landing Pages</span>
+              <span>Next.js</span>
+              <span>TypeScript</span>
               <span>Dashboards</span>
-              <span>Astro</span>
               <span>UI / UX</span>
             </div>
-          </article>
+          </a>
 
           <!-- Card 4: Flamma Lab / Unannounced -->
           <article class="project-card project-card--sage project-card--tilt-right-sm project-card--soon">
             <div class="project-card__media project-card__media--sage">
               <div class="media-badge media-badge--dark">COMING SOON</div>
               <div class="media-preview">
-                <span class="media-preview__brand">FLAMMA LAB</span>
+                <span class="media-preview__brand">LAB TOOLS</span>
                 <span class="media-preview__sub">Experiments &amp; Tools</span>
               </div>
             </div>
@@ -330,8 +334,8 @@ const marqueeItems = [
               </p>
               <h3 class="project-card__title">Unannounced Project</h3>
               <p class="project-card__desc">
-                A dedicated slot for upcoming creative coding experiments, AI
-                workflows, and new digital tools in the works.
+                Upcoming creative coding experiments, AI workflows, and new
+                digital tools used in my works.
               </p>
 
               <div class="project-card__meta">
@@ -1369,7 +1373,7 @@ const marqueeItems = [
     overflow: hidden;
     text-decoration: none;
     color: var(--ink);
-    box-shadow: 7px 9px 0 var(--ink);
+    box-shadow: 7px 9px 0 var(--coral);
     transition:
       transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
       box-shadow 0.28s ease;
@@ -1409,7 +1413,7 @@ const marqueeItems = [
 
   .project-card:hover {
     transform: rotate(0deg) translateY(-8px);
-    box-shadow: 10px 14px 0 var(--ink);
+    box-shadow: 10px 14px 0 var(--coral);
   }
 
   .project-card--soon {

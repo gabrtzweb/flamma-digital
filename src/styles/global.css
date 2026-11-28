@@ -287,6 +287,53 @@ small, .text-small {
     z-index: 6;
 }
 
+.nav-brand-group {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    flex-shrink: 0;
+}
+
+.nav-back {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    text-decoration: none;
+    color: var(--header-fg);
+    font-size: 0.76rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    padding: 0.42rem 0.85rem;
+    border-radius: var(--radius-full);
+    border: 1px solid rgba(233, 240, 255, 0.35);
+    background-color: rgba(233, 240, 255, 0.08);
+    white-space: nowrap;
+    flex-shrink: 0;
+    transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease, transform 0.2s ease;
+}
+
+.site-header.is-past-hero .nav-back {
+    border-color: rgba(8, 10, 15, 0.22);
+    background-color: rgba(8, 10, 15, 0.05);
+}
+
+.nav-back:hover {
+    background-color: var(--primary);
+    border-color: var(--primary);
+    color: var(--background);
+    transform: translateX(-2px);
+}
+
+.nav-mobile-back {
+    opacity: 0.85;
+}
+
+@media (max-width: 960px) {
+    .nav-back {
+        display: none;
+    }
+}
+
 .nav-logo {
     display: flex;
     align-items: center;

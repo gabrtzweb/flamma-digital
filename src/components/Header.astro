@@ -1,12 +1,21 @@
 ---
 import { WHATSAPP_HREF } from "../data/site.js";
+
+const base = import.meta.env.BASE_URL.replace(/\/?$/, "/");
 ---
 
 <header class="site-header">
   <div class="nav-container">
-    <a href="#hero" class="nav-logo" aria-label="Flamma Digital">
-      <span class="logo-img"></span>
-    </a>
+    <div class="nav-brand-group">
+      <a href={base} class="nav-back" aria-label="Back to Flamma Digital">
+        <span aria-hidden="true">←</span>
+        <span>Flamma Digital</span>
+      </a>
+
+      <a href="#hero" class="nav-logo" aria-label="Flamma eCommerce">
+        <span class="logo-img"></span>
+      </a>
+    </div>
 
     <ul class="nav-links">
       <li><a href="#solution" data-i18n="nav.solution">Solução</a></li>
@@ -35,6 +44,7 @@ import { WHATSAPP_HREF } from "../data/site.js";
 
   <nav class="nav-mobile-menu" aria-label="Mobile navigation">
     <ul>
+      <li><a href={base} class="nav-mobile-back">← Flamma Digital</a></li>
       <li><a href="#solution" data-i18n="nav.solution">Solução</a></li>
       <li><a href="#feature" data-i18n="nav.feature">Recursos</a></li>
       <li><a href="#portfolio" data-i18n="nav.portfolio">Portifólio</a></li>

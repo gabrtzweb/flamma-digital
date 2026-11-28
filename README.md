@@ -8,7 +8,8 @@ Personal brand hub and project ecosystem built with **Astro** and deployed on **
 
 - **Home (`/`)** — Personal studio hub featuring an animated scroll-morphing header, interactive project cards, an open-book contact form powered by Web3Forms, and an About Me showcase.
 - **Flamma eCommerce (`/ecommerce`)** — Dedicated landing page for custom Shopify themes and high-converting e-commerce solutions.
-- **Flamma Games (`/games`)** — Indie game development and game art showcase, starting with a custom Voxel Engine built in **Rust & Bevy**.
+- **Flamma Games (`/games`)** — Indie game development and game art showcase, featuring the open-source **Voxel Game Engine** built in **Rust & Bevy**.
+- **Web Studio (`/web`)** — Bespoke websites, web apps, and custom operational dashboards, featuring **Froggy Wallet** (Open Finance dashboard).
 
 ## Tech Stack
 
