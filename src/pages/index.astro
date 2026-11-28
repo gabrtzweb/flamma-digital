@@ -1,6 +1,7 @@
 ---
 import { Image } from "astro:assets";
 import HubLayout from "../layouts/HubLayout.astro";
+import HubFooter from "../components/HubFooter.astro";
 import profileCutout from "../assets/profile-black-cutout.png";
 
 const base = import.meta.env.BASE_URL.replace(/\/?$/, "/");
@@ -214,7 +215,7 @@ const marqueeItems = [
               <p class="project-card__kicker">
                 AGENCY • SHOPIFY &amp; PERFORMANCE
               </p>
-              <h3 class="project-card__title">Flamma eCommerce</h3>
+              <h3 class="project-card__title">Shopify Solutions</h3>
               <p class="project-card__desc">
                 Dedicated landing page for custom Shopify themes and
                 high-converting e-commerce engineering.
@@ -234,55 +235,13 @@ const marqueeItems = [
             </div>
           </a>
 
-          <!-- Card 2: Flamma Games -->
-          <a
-            href={`${base}games`}
-            class="project-card project-card--butter project-card--tilt-right"
-          >
-            <div class="project-card__media project-card__media--butter">
-              <div class="media-badge">IN DEV</div>
-              <div class="media-preview">
-                <span class="media-preview__brand">GAMES & MODS</span>
-                <span class="media-preview__sub">
-                  Voxel Engine • Rust &amp; Bevy
-                </span>
-              </div>
-              <span class="media-pin" aria-hidden="true">
-                ↗
-              </span>
-            </div>
-
-            <div class="project-card__body">
-              <p class="project-card__kicker">
-                GAME DEV • ENGINE &amp; GAME ART
-              </p>
-              <h3 class="project-card__title">Flamma Games</h3>
-              <p class="project-card__desc">
-                Indie game development and stylized game art — featuring our
-                custom Voxel Engine built in Rust &amp; Bevy.
-              </p>
-
-              <div class="project-card__meta">
-                <span>Route: /games</span>
-                <span class="project-card__cta">Open project ↗</span>
-              </div>
-            </div>
-
-            <div class="project-card__tags">
-              <span>Rust</span>
-              <span>Bevy</span>
-              <span>Voxel Engine</span>
-              <span>Game Art</span>
-            </div>
-          </a>
-
-          <!-- Card 3: Web & Dashboards (Active /web subpage) -->
+          <!-- Card 2: Web & Dashboards (Active /web subpage) -->
           <a
             href={`${base}web`}
-            class="project-card project-card--lavender project-card--tilt-left-sm"
+            class="project-card project-card--lavender project-card--tilt-right"
           >
             <div class="project-card__media project-card__media--lavender">
-              <div class="media-badge">IN DEV</div>
+              <div class="media-badge">LIVE</div>
               <div class="media-preview">
                 <span class="media-preview__brand">WEB STUDIO</span>
                 <span class="media-preview__sub">
@@ -318,9 +277,51 @@ const marqueeItems = [
             </div>
           </a>
 
-          <!-- Card 4: Flamma Lab / Unannounced -->
-          <article class="project-card project-card--sage project-card--tilt-right-sm project-card--soon">
+          <!-- Card 3: Game Development -->
+          <a
+            href={`${base}games`}
+            class="project-card project-card--sage project-card--tilt-left-sm"
+          >
             <div class="project-card__media project-card__media--sage">
+              <div class="media-badge">LIVE</div>
+              <div class="media-preview">
+                <span class="media-preview__brand">GAMES & MODS</span>
+                <span class="media-preview__sub">
+                  Voxel Engine • Rust &amp; Bevy
+                </span>
+              </div>
+              <span class="media-pin" aria-hidden="true">
+                ↗
+              </span>
+            </div>
+
+            <div class="project-card__body">
+              <p class="project-card__kicker">
+                GAME DEV • ENGINE &amp; GAME ART
+              </p>
+              <h3 class="project-card__title">Game Development</h3>
+              <p class="project-card__desc">
+                Indie game development and stylized game art — featuring our
+                custom Voxel Engine built in Rust &amp; Bevy.
+              </p>
+
+              <div class="project-card__meta">
+                <span>Route: /games</span>
+                <span class="project-card__cta">Open project ↗</span>
+              </div>
+            </div>
+
+            <div class="project-card__tags">
+              <span>Rust</span>
+              <span>Bevy</span>
+              <span>Voxel Engine</span>
+              <span>Game Art</span>
+            </div>
+          </a>
+
+          <!-- Card 4: Flamma Lab / Unannounced -->
+          <article class="project-card project-card--butter project-card--tilt-right-sm project-card--soon">
+            <div class="project-card__media project-card__media--butter">
               <div class="media-badge media-badge--dark">COMING SOON</div>
               <div class="media-preview">
                 <span class="media-preview__brand">LAB TOOLS</span>
@@ -655,10 +656,10 @@ const marqueeItems = [
                 href={`${base}ecommerce`}
                 class="about__btn about__btn--outline"
               >
-                Flamma eCommerce
+                Shopify Solutions
               </a>
               <a href={`${base}games`} class="about__btn about__btn--outline">
-                Flamma Games
+                Game Development
               </a>
             </div>
           </div>
@@ -667,12 +668,7 @@ const marqueeItems = [
     </section>
   </main>
 
-  <footer class="footer">
-    <div class="container footer__inner">
-      <span>© {new Date().getFullYear()} Flamma Digital</span>
-      <span>Built with focus on design &amp; code</span>
-    </div>
-  </footer>
+  <HubFooter accent="#eb5b6c" />
 </HubLayout>
 
 <script>

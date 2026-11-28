@@ -1,0 +1,94 @@
+---
+import { SOCIAL_LINKS } from "../data/site.js";
+
+interface Props {
+  accent?: string;
+}
+
+const { accent = "#eb5b6c" } = Astro.props;
+---
+
+<footer class="hub-footer" style={`--footer-accent: ${accent};`}>
+  <div class="hub-footer__inner">
+    <span class="hub-footer__copy">© {new Date().getFullYear()} Flamma Digital</span>
+
+    <div class="hub-footer__socials" aria-label="Social links">
+      {SOCIAL_LINKS.map((link) => (
+        <a
+          href={link.href}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label={link.label}
+          title={link.label}
+          class="hub-footer__social"
+          set:html={link.icon}
+        />
+      ))}
+    </div>
+
+    <span class="hub-footer__note">Built with focus on design &amp; code</span>
+  </div>
+</footer>
+
+<style>
+  .hub-footer {
+    border-top: 2px solid #1e252b;
+    background: #f3ece1;
+    padding: 1.5rem 0;
+  }
+
+  .hub-footer__inner {
+    width: 100%;
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.25rem;
+    font-family: "Space Mono", monospace;
+    font-size: 0.78rem;
+    color: #4e5861;
+    flex-wrap: wrap;
+  }
+
+  .hub-footer__socials {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+  }
+
+  .hub-footer__social {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border: 1.5px solid #1e252b;
+    background: #faf6f0;
+    color: #1e252b;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    box-shadow: 2px 3px 0 #1e252b;
+    transition: transform 0.18s ease, background-color 0.18s ease, color 0.18s ease;
+  }
+
+  .hub-footer__social :global(svg) {
+    width: 18px;
+    height: 18px;
+  }
+
+  .hub-footer__social:hover {
+    background: var(--footer-accent);
+    color: #faf6f0;
+    transform: translateY(-2px);
+  }
+
+  @media (max-width: 700px) {
+    .hub-footer__inner {
+      flex-direction: column;
+      text-align: center;
+      gap: 0.9rem;
+    }
+  }
+</style>

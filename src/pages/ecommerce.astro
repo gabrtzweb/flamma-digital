@@ -1,30 +1,1545 @@
 ---
-import ptBR from "../data/locales/pt-BR.json";
+import { Image } from "astro:assets";
+import HubLayout from "../layouts/HubLayout.astro";
+import HubFooter from "../components/HubFooter.astro";
+import { WHATSAPP_HREF } from "../data/site.js";
 
-import Layout from "../layouts/Layout.astro";
-import Header from "../components/Header.astro";
-import Hero from "../components/Hero.astro";
-import Solution from "../components/Solution.astro";
-import Features from "../components/Features.astro";
-import CtaBanner from "../components/CtaBanner.astro";
-import Portfolio from "../components/Portfolio.astro";
-import Faq from "../components/Faq.astro";
-import Footer from "../components/Footer.astro";
-import ClientScripts from "../components/ClientScripts.astro";
+import avatar1 from "../assets/avatar-1.png";
+import avatar2 from "../assets/avatar-2.png";
+import avatar3 from "../assets/avatar-3.png";
+import avatar4 from "../assets/avatar-4.png";
+import solutionImage from "../assets/solution-image.png";
+import featureCard1 from "../assets/feature-card-1.png";
+import featureCard2 from "../assets/feature-card-2.png";
+import featureCard3 from "../assets/feature-card-3.png";
+import mundomoob from "../assets/mundomoob.png";
+import belamagazine from "../assets/belamagazine.png";
+import botrelJoias from "../assets/portfolio/botrel-joias.jpg";
+import piticosPetshop from "../assets/portfolio/piticos-petshop.png";
+
+const base = import.meta.env.BASE_URL.replace(/\/?$/, "/");
+
+const marqueeItems = [
+  "SHOPIFY SOLUTIONS",
+  "CUSTOM THEMES",
+  "HIGH CONVERSION",
+  "LIQUID 2.0",
+  "STORE PERFORMANCE",
+  "OMNICHANNEL SALES",
+  "SHOPIFY PLUS",
+  "TAILORED UX",
+];
+
+const highlights = [
+  {
+    num: "01",
+    tone: "blue",
+    title: "Ease of use and rich features",
+    text: "A user-friendly interface with no technical team required, plus plenty of Shopify App Store apps to customize your store your way.",
+  },
+  {
+    num: "02",
+    tone: "cream",
+    title: "Security and scalability",
+    text: "Secure and scalable: with SSL and PCI DSS, Shopify protects your data and grows with your business, from startups to enterprises.",
+  },
+  {
+    num: "03",
+    tone: "butter",
+    title: "Complete app ecosystem",
+    text: "Connect your store to social media, sales channels, marketing tools, and even shipping platforms with ease — all in one place.",
+  },
+  {
+    num: "04",
+    tone: "lavender",
+    title: "24/7 support team",
+    text: "Continuous assistance to keep your store online, with fast and direct account support, no long queues or ticket delays.",
+  },
+];
+
+const features = [
+  {
+    img: featureCard1,
+    alt: "Real-time insights",
+    tone: "blue",
+    tilt: "left",
+    tag: "ANALYTICS",
+    title: "Real-time insights",
+    text: "Monitor your campaigns in real time to maximize effectiveness and identify opportunities for improvement.",
+  },
+  {
+    img: featureCard2,
+    alt: "Realistic data",
+    tone: "butter",
+    tilt: "right",
+    tag: "PERFORMANCE",
+    title: "Realistic data",
+    text: "Leverage analytics to streamline workflows, boost engagement, and make smarter decisions.",
+  },
+  {
+    img: featureCard3,
+    alt: "Publish across multiple channels",
+    tone: "lavender",
+    tilt: "left-sm",
+    tag: "OMNICHANNEL",
+    title: "Publish across multiple channels",
+    text: "Use multichannel integration and show up everywhere your customers browse.",
+  },
+];
+
+const advantages = [
+  "Essential Apps",
+  "Data Security",
+  "Scalability",
+  "Payment Integration",
+  "Simplified Management",
+  "Marketing Integration",
+  "Mobile-Friendly",
+  "SEO Optimized",
+];
+
+const faqs = [
+  {
+    code: "Q—01",
+    tag: "PLATFORM",
+    question: "What is Shopify?",
+    answer:
+      "Shopify is the world's most used e-commerce platform, allowing you to create and manage online stores easily and professionally, with advanced sales, payment, and marketing features built in.",
+  },
+  {
+    code: "Q—02",
+    tag: "MANAGEMENT",
+    question: "How will I manage my store?",
+    answer:
+      "After launch, you will have full access to the Shopify admin panel, where you can manage products, orders, customers, and reports intuitively. We also provide training so you feel comfortable with the platform.",
+  },
+  {
+    code: "Q—03",
+    tag: "SUPPORT",
+    question: "Do you offer post-launch support?",
+    answer:
+      "Yes! We offer post-launch support to ensure your store runs perfectly. Our plans include technical support, updates, and ongoing guidance to resolve any questions you may have.",
+  },
+  {
+    code: "Q—04",
+    tag: "TIMELINE",
+    question: "How long does it take to launch my store?",
+    answer:
+      "The timeline depends on project complexity, but typically between 2 and 6 weeks. Simpler projects can be delivered faster, while stores with advanced features take a bit longer.",
+  },
+  {
+    code: "Q—05",
+    tag: "MOBILE",
+    question: "Are your stores mobile responsive?",
+    answer:
+      "Yes, all stores we develop are fully responsive and mobile-optimized, ensuring an excellent shopping experience on any device.",
+  },
+];
 ---
 
-<Layout lang="pt-BR" title={ptBR.meta.title} description={ptBR.meta.description}>
-  <Header />
+<HubLayout
+  lang="en"
+  title="Shopify Solutions | Flamma Digital"
+  description="Transform your business with Shopify solutions from Flamma Digital: custom design, performance, and expert support for e-commerce."
+>
+  <div class="ecom-page">
+    <!-- Minimal sticky header matching /games and /web -->
+    <header class="ecom-header">
+      <div class="container ecom-header__inner">
+        <a href={base} class="ecom-back">← Back to Flamma Digital</a>
+        <span class="ecom-pill">SHOPIFY SOLUTIONS • LIVE</span>
+      </div>
+    </header>
 
-  <main>
-    <Hero />
-    <Solution />
-    <Features />
-    <CtaBanner />
-    <Portfolio />
-    <Faq />
-  </main>
+    <main>
+      <!-- =========================================
+           1. HERO — Blue Animated Flames + Editorial Punch
+           ========================================= -->
+      <section class="hero" id="hero">
+        <div class="hero__bg" aria-hidden="true">
+          <video class="hero__video" autoplay muted loop playsinline>
+            <source src={`${base}assets/hero-background.mov`} type="video/mp4" />
+          </video>
+          <div class="hero__tint"></div>
+          <div class="hero__grain"></div>
+        </div>
 
-  <Footer />
-  <ClientScripts />
-</Layout>
+        <div class="container hero__content">
+          <div class="social-proof">
+            <div class="social-proof__avatars">
+              <Image src={avatar1} width={30} height={30} alt="Merchant 1" loading="eager" />
+              <Image src={avatar2} width={30} height={30} alt="Merchant 2" loading="eager" />
+              <Image src={avatar3} width={30} height={30} alt="Merchant 3" loading="eager" />
+              <Image src={avatar4} width={30} height={30} alt="Merchant 4" loading="eager" />
+            </div>
+            <p class="social-proof__text">
+              Join over <strong><span id="merchantCount" data-start="72894" data-end="91425">91,425</span>+ merchants</strong> already using Shopify.
+            </p>
+          </div>
+
+          <h1 class="hero__title">
+            Elevate your eCommerce<br />
+            <span class="hero__title-accent">to the next level.</span>
+          </h1>
+
+          <p class="hero__sub">
+            Transform your local business into a true sales and performance machine, powered by Shopify technology.
+          </p>
+
+          <a href="#solution" class="hero__scroll">
+            <span>Explore solutions</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 5v14" />
+              <path d="m19 12-7 7-7-7" />
+            </svg>
+          </a>
+        </div>
+      </section>
+
+      <!-- Seamless infinite tilted marquee divider -->
+      <div class="marquee-wrap" aria-hidden="true">
+        <div class="marquee-track">
+          <div class="marquee-group">
+            {marqueeItems.map((item) => (
+              <>
+                <span>{item}</span>
+                <span class="marquee-star">✦</span>
+              </>
+            ))}
+          </div>
+          <div class="marquee-group" aria-hidden="true">
+            {marqueeItems.map((item) => (
+              <>
+                <span>{item}</span>
+                <span class="marquee-star">✦</span>
+              </>
+            ))}
+          </div>
+        </div>
+      </div>
+
+      <!-- =========================================
+           2. SOLUTION — Why Choose Shopify
+           ========================================= -->
+      <section class="section solution" id="solution">
+        <div class="container">
+          <div class="solution__split">
+            <div class="solution__copy">
+              <p class="eyebrow">BEST SOLUTIONS</p>
+              <h2 class="section-title">
+                WHY CHOOSE<br />
+                <span class="text-blue">SHOPIFY?</span>
+              </h2>
+              <p class="section-desc">
+                We especially recommend it for teams that are not very large and need a practical way to manage all day-to-day eCommerce demands. If you are looking for better workflow efficiency, exclusive design, and easier sales management for your online store, Shopify is an excellent solution.
+              </p>
+
+              <a
+                href={WHATSAPP_HREF}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn--blue"
+              >
+                <span>I want to create a Shopify store</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+
+            <div class="solution__frame">
+              <div class="frame-bar">
+                <div class="frame-dots" aria-hidden="true">
+                  <span></span><span></span><span></span>
+                </div>
+                <span>shopify-storefront.preview</span>
+              </div>
+              <div class="solution__media">
+                <Image src={solutionImage} alt="Shopify solution for your store" width={680} />
+              </div>
+            </div>
+          </div>
+
+          <div class="highlights-grid">
+            {highlights.map((item) => (
+              <article class={`highlight-card highlight-card--${item.tone}`}>
+                <div class="highlight-card__top">
+                  <span class="highlight-card__num">{item.num}</span>
+                  <span class="highlight-card__dot" aria-hidden="true">✦</span>
+                </div>
+                <h3>{item.title}</h3>
+                <p>{item.text}</p>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================
+           3. FEATURES — Sell Anywhere
+           ========================================= -->
+      <section class="section features" id="features">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">AVAILABLE FEATURES</p>
+              <h2 class="section-title">
+                SELL HERE, THERE AND<br />
+                <span class="text-blue">ANYWHERE!</span>
+              </h2>
+            </div>
+            <p class="section-aside">
+              Reach customers everywhere — selling online, on marketplaces, in person, B2B, and on any device.
+            </p>
+          </div>
+
+          <div class="features-grid">
+            {features.map((feat) => (
+              <article class={`feature-card feature-card--${feat.tone} feature-card--tilt-${feat.tilt}`}>
+                <div class="feature-card__media">
+                  <span class="feature-card__tag">{feat.tag}</span>
+                  <Image src={feat.img} alt={feat.alt} width={520} />
+                </div>
+                <div class="feature-card__body">
+                  <h3>{feat.title}</h3>
+                  <p>{feat.text}</p>
+                </div>
+              </article>
+            ))}
+          </div>
+
+          <div class="advantages-wrap" aria-label="Platform advantages">
+            {advantages.map((adv) => (
+              <span class="adv-pill">✦ {adv}</span>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================
+           4. CTA BANNER — Bold Flamma Blue Box
+           ========================================= -->
+      <section class="section cta-section">
+        <div class="container">
+          <div class="cta-box">
+            <div class="cta-box__copy">
+              <p class="eyebrow eyebrow--light">READY TO SCALE?</p>
+              <h2 class="cta-box__title">
+                Interested and need a personalized, high-quality service?
+              </h2>
+            </div>
+            <a
+              href={WHATSAPP_HREF}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn--cream"
+            >
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 256 256">
+                <path d="M187.3,159.06A36.09,36.09,0,0,1,152,188a84.09,84.09,0,0,1-84-84A36.09,36.09,0,0,1,96.94,68.7,12,12,0,0,1,110,75.1l11.48,23a12,12,0,0,1-.75,12l-8.52,12.78a44.56,44.56,0,0,0,20.91,20.91l12.78-8.52a12,12,0,0,1,12-.75l23,11.48A12,12,0,0,1,187.3,159.06ZM236,128A108,108,0,0,1,78.77,224.15L46.34,235A20,20,0,0,1,21,209.66l10.81-32.43A108,108,0,1,1,236,128Zm-24,0A84,84,0,1,0,55.27,170.06a12,12,0,0,1,1,9.81l-9.93,29.79,29.79-9.93a12.1,12.1,0,0,1,3.8-.62,12,12,0,0,1,6,1.62A84,84,0,0,0,212,128Z" />
+              </svg>
+              <span>Get in touch ↗</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================
+           5. PORTFOLIO — Shopify Storefront Cases
+           ========================================= -->
+      <section class="section portfolio" id="portfolio">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">STORE PORTFOLIO</p>
+              <h2 class="section-title">
+                SOME EXAMPLES OF<br />
+                <span class="text-blue">SHOPIFY STORES!</span>
+              </h2>
+            </div>
+            <p class="section-aside">
+              Get a stunning store built to sell, fully customized to give you total control.
+            </p>
+          </div>
+
+          <div class="portfolio-grid">
+            <!-- Case 1: Mundo Moob -->
+            <article class="store-card store-card--blue">
+              <div class="store-card__browser">
+                <div class="frame-bar">
+                  <div class="frame-dots" aria-hidden="true">
+                    <span></span><span></span><span></span>
+                  </div>
+                  <span class="frame-url">mundomoob.com.br</span>
+                  <span class="frame-status">LIVE</span>
+                </div>
+                <div class="store-card__screen">
+                  <Image src={mundomoob} alt="Mundo Moob — Shopify Store" width={720} />
+                </div>
+              </div>
+
+              <div class="store-card__body">
+                <div>
+                  <p class="store-card__kicker">SHOPIFY STOREFRONT</p>
+                  <h3>Mundo Moob</h3>
+                  <p class="store-card__desc">Chairs and electronics</p>
+                </div>
+                <a
+                  href="https://www.mundomoob.com.br/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn--ink"
+                >
+                  Visit store ↗
+                </a>
+              </div>
+            </article>
+
+            <!-- Case 2: Piticos PetShop -->
+            <article class="store-card store-card--butter">
+              <div class="store-card__browser">
+                <div class="frame-bar">
+                  <div class="frame-dots" aria-hidden="true">
+                    <span></span><span></span><span></span>
+                  </div>
+                  <span class="frame-url">piticospetshop.com.br</span>
+                  <span class="frame-status frame-status--muted">ARCHIVE</span>
+                </div>
+                <div class="store-card__screen">
+                  <Image src={piticosPetshop} alt="Piticos PetShop — Online Pet Store" width={720} />
+                </div>
+              </div>
+
+              <div class="store-card__body">
+                <div>
+                  <p class="store-card__kicker">SHOPIFY STOREFRONT • PET SHOP</p>
+                  <h3>Piticos PetShop</h3>
+                  <p class="store-card__desc">Pet accessories, curated collections &amp; care</p>
+                </div>
+                <span class="soon-chip">Archived Store</span>
+              </div>
+            </article>
+
+            <!-- Case 3: Botrel Joias -->
+            <article class="store-card store-card--cream">
+              <div class="store-card__browser">
+                <div class="frame-bar">
+                  <div class="frame-dots" aria-hidden="true">
+                    <span></span><span></span><span></span>
+                  </div>
+                  <span class="frame-url">botreljoias.com.br</span>
+                  <span class="frame-status">CLIENT STORE</span>
+                </div>
+                <div class="store-card__screen">
+                  <Image src={botrelJoias} alt="Botrel Joias — 18k Gold Wedding Rings" width={720} />
+                </div>
+              </div>
+
+              <div class="store-card__body">
+                <div>
+                  <p class="store-card__kicker">JEWELRY • E-COMMERCE</p>
+                  <h3>Botrel Joias</h3>
+                  <p class="store-card__desc">Handcrafted 18k gold wedding rings &amp; fine jewelry</p>
+                </div>
+                <span class="soon-chip">Client Build</span>
+              </div>
+            </article>
+
+            <!-- Case 4: Bela Magazine (Coming soon) -->
+            <article class="store-card store-card--lavender store-card--soon">
+              <div class="store-card__browser">
+                <div class="frame-bar">
+                  <div class="frame-dots" aria-hidden="true">
+                    <span></span><span></span><span></span>
+                  </div>
+                  <span class="frame-url">Coming soon</span>
+                  <span class="frame-status frame-status--muted">IN PROGRESS</span>
+                </div>
+                <div class="store-card__screen store-card__screen--soon">
+                  <Image src={belamagazine} alt="Bela Magazine — Coming soon" width={720} />
+                  <div class="store-soon-overlay">
+                    <span>COMING SOON</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="store-card__body">
+                <div>
+                  <p class="store-card__kicker">NEW BUILD</p>
+                  <h3>Coming soon</h3>
+                  <p class="store-card__desc">New project in progress</p>
+                </div>
+                <span class="soon-chip">In Progress</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================
+           6. CREATIVE FAQ — Boarding Pass / Ticket Stubs
+           ========================================= -->
+      <section class="section faq" id="faq">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">FREQUENTLY ASKED QUESTIONS</p>
+              <h2 class="section-title">
+                QUESTIONS? WE HAVE<br />
+                <span class="text-blue">THE ANSWERS!</span>
+              </h2>
+            </div>
+            <p class="section-aside">
+              Click any ticket below to stamp and reveal quick answers about our Shopify process.
+            </p>
+          </div>
+
+          <div class="ticket-stack">
+            {faqs.map((item, idx) => (
+              <details class="ticket" open={idx === 0}>
+                <summary class="ticket__summary">
+                  <div class="ticket__stub">
+                    <span class="ticket__code">{item.code}</span>
+                    <span class="ticket__tag">{item.tag}</span>
+                  </div>
+                  <div class="ticket__main">
+                    <span class="ticket__question">{item.question}</span>
+                    <span class="ticket__toggle" aria-hidden="true">+</span>
+                  </div>
+                </summary>
+                <div class="ticket__body">
+                  <div class="ticket__stub-spacer" aria-hidden="true">
+                    <span>ADMIT ONE</span>
+                  </div>
+                  <div class="ticket__answer">
+                    <p>{item.answer}</p>
+                  </div>
+                </div>
+              </details>
+            ))}
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <HubFooter accent="#1f67ff" />
+  </div>
+</HubLayout>
+
+<script>
+  // Smooth animated merchant counter in the Hero social proof pill
+  const countEl = document.getElementById("merchantCount");
+  if (countEl) {
+    const start = Number(countEl.dataset.start || 72894);
+    const end = Number(countEl.dataset.end || 91425);
+    const duration = 1400;
+    const t0 = performance.now();
+
+    const step = (now: number) => {
+      const p = Math.min((now - t0) / duration, 1);
+      const ease = 1 - Math.pow(1 - p, 3);
+      const val = Math.round(start + (end - start) * ease);
+      countEl.textContent = val.toLocaleString("en-US");
+      if (p < 1) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  }
+</script>
+
+<style>
+  :root {
+    --blue: #1f67ff;
+    --blue-deep: #0e4ce0;
+    --blue-sky: #8fdaff;
+    --cream: #faf6f0;
+    --cream-warm: #f3ece1;
+    --ink: #1e252b;
+    --ink-muted: #4e5861;
+    --card-blue: #d8eae8;
+    --card-butter: #f6d28b;
+    --card-lavender: #d9c9ec;
+
+    --font-display: "Bricolage Grotesque", sans-serif;
+    --font-body: "Plus Jakarta Sans", sans-serif;
+    --font-mono: "Space Mono", monospace;
+  }
+
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background: var(--cream);
+  }
+
+  body {
+    font-family: var(--font-body);
+    background: var(--cream);
+    color: var(--ink);
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .ecom-page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .container {
+    width: 100%;
+    max-width: 1160px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+  }
+
+  .text-blue {
+    color: var(--blue);
+  }
+
+  .eyebrow {
+    font-family: var(--font-mono);
+    font-size: 0.76rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--ink-muted);
+    margin-bottom: 0.6rem;
+  }
+
+  .eyebrow--light {
+    color: rgba(250, 246, 240, 0.82);
+  }
+
+  .section {
+    padding: 5.5rem 0;
+  }
+
+  .section-head {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 2rem;
+    margin-bottom: 3rem;
+    flex-wrap: wrap;
+  }
+
+  .section-title {
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: clamp(2.4rem, 5vw, 4rem);
+    line-height: 0.96;
+    letter-spacing: -0.03em;
+    color: var(--ink);
+  }
+
+  .section-aside {
+    max-width: 38ch;
+    font-size: 0.98rem;
+    line-height: 1.6;
+    color: var(--ink-muted);
+    text-align: right;
+  }
+
+  .section-desc {
+    font-size: 1.04rem;
+    line-height: 1.7;
+    color: var(--ink-muted);
+    margin: 1.35rem 0 2rem;
+    max-width: 56ch;
+  }
+
+  /* Buttons */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.55rem;
+    padding: 0.9rem 1.5rem;
+    border-radius: 12px;
+    border: 2px solid var(--ink);
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: 0.96rem;
+    text-decoration: none;
+    box-shadow: 4px 5px 0 var(--ink);
+    transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+  }
+
+  .btn:hover {
+    transform: translateY(-2px);
+  }
+
+  .btn--blue {
+    background: var(--blue);
+    color: var(--cream);
+  }
+
+  .btn--blue:hover {
+    background: var(--ink);
+    color: var(--cream);
+  }
+
+  .btn--cream {
+    background: var(--cream);
+    color: var(--ink);
+  }
+
+  .btn--cream:hover {
+    background: var(--ink);
+    color: var(--cream);
+  }
+
+  .btn--ink {
+    background: var(--ink);
+    color: var(--cream);
+  }
+
+  .btn--ink:hover {
+    background: var(--blue);
+    color: var(--cream);
+  }
+
+  /* =========================================
+     HEADER (Minimal sibling of /games & /web)
+     ========================================= */
+  .ecom-header {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    border-bottom: 2px solid var(--ink);
+    background: rgba(250, 246, 240, 0.94);
+    backdrop-filter: blur(10px);
+    padding: 1rem 0;
+  }
+
+  .ecom-header__inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+
+  .ecom-back {
+    font-family: var(--font-mono);
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--ink);
+    text-decoration: none;
+    padding: 0.48rem 0.95rem;
+    border: 2px solid var(--ink);
+    border-radius: 999px;
+    transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+  }
+
+  .ecom-back:hover {
+    background: var(--blue);
+    color: var(--cream);
+    transform: translateX(-2px);
+  }
+
+  .ecom-pill {
+    font-family: var(--font-mono);
+    font-size: 0.74rem;
+    font-weight: 700;
+    padding: 0.38rem 0.8rem;
+    border-radius: 999px;
+    background: var(--ink);
+    color: var(--cream);
+  }
+
+  /* =========================================
+     1. HERO — Blue Animated Flames
+     ========================================= */
+  .hero {
+    position: relative;
+    min-height: calc(100svh - 68px);
+    background: #081948;
+    color: var(--cream);
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+  }
+
+  .hero__bg {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+  }
+
+  .hero__video {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.88;
+    filter: saturate(1.25) contrast(1.1);
+  }
+
+  .hero__tint {
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(circle at 50% 45%, rgba(31, 103, 255, 0.16) 0%, rgba(8, 25, 72, 0.62) 100%),
+      linear-gradient(180deg, rgba(8, 25, 72, 0.35) 0%, rgba(8, 25, 72, 0.55) 100%);
+  }
+
+  .hero__grain {
+    position: absolute;
+    inset: 0;
+    background-image: radial-gradient(rgba(250, 246, 240, 0.14) 1px, transparent 1px);
+    background-size: 28px 28px;
+    opacity: 0.25;
+  }
+
+  .hero__content {
+    position: relative;
+    z-index: 2;
+    padding: 4.5rem 1.5rem 5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .social-proof {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.45rem 1rem 0.45rem 0.55rem;
+    border-radius: 999px;
+    background: rgba(250, 246, 240, 0.94);
+    color: var(--ink);
+    border: 2px solid var(--ink);
+    box-shadow: 4px 5px 0 rgba(30, 37, 43, 0.4);
+    margin-bottom: 2.2rem;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .social-proof__avatars {
+    display: inline-flex;
+  }
+
+  .social-proof__avatars img {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    border: 2px solid var(--cream);
+    object-fit: cover;
+    margin-left: -8px;
+  }
+
+  .social-proof__avatars img:first-child {
+    margin-left: 0;
+  }
+
+  .social-proof__text {
+    font-family: var(--font-mono);
+    font-size: 0.76rem;
+    color: var(--ink);
+  }
+
+  .hero__title {
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: clamp(2.6rem, 6.2vw, 5.2rem);
+    line-height: 1.04;
+    letter-spacing: -0.03em;
+    color: var(--cream);
+    margin-bottom: 1.5rem;
+  }
+
+  .hero__title-accent {
+    display: inline-block;
+    color: var(--blue-deep);
+    background: var(--cream);
+    padding: 0.06em 0.32em 0.1em;
+    border-radius: 16px;
+    border: 2.5px solid var(--ink);
+    margin-top: 0.15em;
+    transform: rotate(-1.2deg);
+    box-shadow: 7px 9px 0 var(--ink);
+  }
+
+  .hero__sub {
+    font-size: clamp(1rem, 1.5vw, 1.22rem);
+    line-height: 1.65;
+    color: rgba(250, 246, 240, 0.9);
+    max-width: 52ch;
+    margin-bottom: 2.5rem;
+  }
+
+  .hero__scroll {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-family: var(--font-mono);
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--cream);
+    text-decoration: none;
+    padding: 0.75rem 1.35rem;
+    border: 2px solid rgba(250, 246, 240, 0.65);
+    border-radius: 999px;
+    background: rgba(8, 25, 72, 0.35);
+    backdrop-filter: blur(6px);
+    transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+  }
+
+  .hero__scroll:hover {
+    background: var(--cream);
+    color: var(--blue-deep);
+    border-color: var(--cream);
+    transform: translateY(2px);
+  }
+
+  /* =========================================
+     TILTED MARQUEE RIBBON
+     ========================================= */
+  .marquee-wrap {
+    background: var(--ink);
+    color: var(--cream);
+    padding: 0.95rem 0;
+    overflow: hidden;
+    border-top: 2px solid var(--ink);
+    border-bottom: 2px solid var(--ink);
+    transform: rotate(-1.1deg) scale(1.04);
+    margin: -1.1rem 0 2rem;
+    position: relative;
+    z-index: 5;
+  }
+
+  .marquee-track {
+    display: flex;
+    width: max-content;
+    animation: marquee 34s linear infinite;
+    will-change: transform;
+  }
+
+  .marquee-group {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+    min-width: 100vw;
+    justify-content: space-around;
+    gap: 2.2rem;
+    padding-right: 2.2rem;
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: 1rem;
+    letter-spacing: 0.08em;
+    white-space: nowrap;
+  }
+
+  .marquee-star {
+    color: var(--blue-sky);
+  }
+
+  @keyframes marquee {
+    from {
+      transform: translate3d(0, 0, 0);
+    }
+    to {
+      transform: translate3d(-50%, 0, 0);
+    }
+  }
+
+  /* =========================================
+     2. SOLUTION
+     ========================================= */
+  .solution__split {
+    display: grid;
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+    gap: clamp(2rem, 5vw, 4rem);
+    align-items: center;
+    margin-bottom: 4rem;
+  }
+
+  .solution__frame {
+    border: 2.5px solid var(--ink);
+    border-radius: 16px;
+    overflow: hidden;
+    background: var(--card-blue);
+    box-shadow: 9px 11px 0 var(--blue);
+    transform: rotate(1deg);
+  }
+
+  .frame-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    padding: 0.7rem 1rem;
+    background: var(--ink);
+    color: rgba(250, 246, 240, 0.85);
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+  }
+
+  .frame-dots {
+    display: inline-flex;
+    gap: 0.35rem;
+  }
+
+  .frame-dots span {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: rgba(250, 246, 240, 0.35);
+  }
+
+  .solution__media {
+    padding: 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .solution__media img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 10px;
+  }
+
+  .highlights-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.75rem;
+  }
+
+  .highlight-card {
+    border: 2.5px solid var(--ink);
+    border-radius: 16px;
+    padding: 1.75rem;
+    box-shadow: 6px 8px 0 var(--ink);
+    transition: transform 0.22s ease, box-shadow 0.22s ease;
+  }
+
+  .highlight-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 8px 11px 0 var(--ink);
+  }
+
+  .highlight-card--blue {
+    background: var(--card-blue);
+  }
+  .highlight-card--cream {
+    background: var(--cream-warm);
+  }
+  .highlight-card--butter {
+    background: var(--card-butter);
+  }
+  .highlight-card--lavender {
+    background: var(--card-lavender);
+  }
+
+  .highlight-card__top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+  }
+
+  .highlight-card__num {
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    font-weight: 700;
+    padding: 0.25rem 0.6rem;
+    border-radius: 6px;
+    background: var(--ink);
+    color: var(--cream);
+  }
+
+  .highlight-card__dot {
+    color: var(--blue);
+    font-size: 1.05rem;
+  }
+
+  .highlight-card h3 {
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: 1.35rem;
+    margin-bottom: 0.55rem;
+  }
+
+  .highlight-card p {
+    font-size: 0.94rem;
+    line-height: 1.6;
+    color: var(--ink-muted);
+  }
+
+  /* =========================================
+     3. FEATURES
+     ========================================= */
+  .features-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 2rem;
+    margin-bottom: 2.75rem;
+  }
+
+  .feature-card {
+    border: 2.5px solid var(--ink);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 7px 9px 0 var(--ink);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+  }
+
+  .feature-card--blue {
+    background: var(--card-blue);
+  }
+  .feature-card--butter {
+    background: var(--card-butter);
+  }
+  .feature-card--lavender {
+    background: var(--card-lavender);
+  }
+
+  .feature-card--tilt-left {
+    transform: rotate(-1deg);
+  }
+  .feature-card--tilt-right {
+    transform: rotate(0.9deg);
+  }
+  .feature-card--tilt-left-sm {
+    transform: rotate(-0.8deg);
+  }
+
+  .feature-card:hover {
+    transform: rotate(0deg) translateY(-6px);
+    box-shadow: 9px 12px 0 var(--ink);
+  }
+
+  .feature-card__media {
+    position: relative;
+    margin: 0.85rem 0.85rem 0;
+    border: 2px solid var(--ink);
+    border-radius: 10px;
+    background: var(--cream);
+    padding: 1rem;
+    overflow: hidden;
+  }
+
+  .feature-card__media img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 6px;
+  }
+
+  .feature-card__tag {
+    position: absolute;
+    top: 0.65rem;
+    left: 0.65rem;
+    font-family: var(--font-mono);
+    font-size: 0.66rem;
+    font-weight: 700;
+    padding: 0.22rem 0.55rem;
+    border-radius: 6px;
+    background: var(--blue);
+    color: var(--cream);
+    border: 1.5px solid var(--ink);
+  }
+
+  .feature-card__body {
+    padding: 1.35rem 1.25rem 1.5rem;
+  }
+
+  .feature-card__body h3 {
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: 1.35rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .feature-card__body p {
+    font-size: 0.93rem;
+    line-height: 1.6;
+    color: var(--ink-muted);
+  }
+
+  .advantages-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.7rem;
+  }
+
+  .adv-pill {
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    font-weight: 700;
+    padding: 0.5rem 0.95rem;
+    border-radius: 999px;
+    background: var(--cream-warm);
+    color: var(--ink);
+    border: 2px solid var(--ink);
+    box-shadow: 3px 4px 0 var(--ink);
+  }
+
+  /* =========================================
+     4. CTA BANNER — Bold Blue Editorial Box
+     ========================================= */
+  .cta-section {
+    padding: 2rem 0;
+  }
+
+  .cta-box {
+    background: var(--blue);
+    color: var(--cream);
+    border: 2.5px solid var(--ink);
+    border-radius: 20px;
+    box-shadow: 9px 11px 0 var(--ink);
+    padding: clamp(2rem, 5vw, 3.5rem);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+    flex-wrap: wrap;
+  }
+
+  .cta-box__title {
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: clamp(1.7rem, 3.4vw, 2.5rem);
+    line-height: 1.1;
+    letter-spacing: -0.025em;
+    max-width: 28ch;
+  }
+
+  /* =========================================
+     5. PORTFOLIO — Framed Storefront Showcases
+     ========================================= */
+  .portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2.25rem;
+  }
+
+  .store-card {
+    border: 2.5px solid var(--ink);
+    border-radius: 18px;
+    padding: 1.25rem;
+    box-shadow: 8px 10px 0 var(--ink);
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+  }
+
+  .store-card--blue {
+    background: var(--card-blue);
+  }
+  .store-card--butter {
+    background: var(--card-butter);
+  }
+  .store-card--cream {
+    background: var(--cream-warm);
+  }
+  .store-card--lavender {
+    background: var(--card-lavender);
+  }
+
+  .store-card__browser {
+    border: 2px solid var(--ink);
+    border-radius: 12px;
+    overflow: hidden;
+    background: var(--ink);
+  }
+
+  .frame-url {
+    opacity: 0.85;
+  }
+
+  .frame-status {
+    font-size: 0.66rem;
+    font-weight: 700;
+    padding: 0.18rem 0.5rem;
+    border-radius: 4px;
+    background: var(--blue);
+    color: var(--cream);
+  }
+
+  .frame-status--muted {
+    background: rgba(250, 246, 240, 0.16);
+    color: var(--cream);
+  }
+
+  .store-card__screen {
+    position: relative;
+    aspect-ratio: 16 / 10;
+    overflow: hidden;
+    background: #0e1318;
+  }
+
+  .store-card__screen img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top;
+    display: block;
+  }
+
+  .store-card__screen--soon img {
+    filter: blur(4px) brightness(0.65);
+    transform: scale(1.04);
+  }
+
+  .store-soon-overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .store-soon-overlay span {
+    font-family: var(--font-mono);
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    padding: 0.55rem 1.15rem;
+    border-radius: 999px;
+    background: var(--cream);
+    color: var(--ink);
+    border: 2px solid var(--ink);
+    box-shadow: 4px 5px 0 var(--ink);
+  }
+
+  .store-card__body {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+    padding: 0 0.25rem;
+  }
+
+  .store-card__kicker {
+    font-family: var(--font-mono);
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    color: var(--ink-muted);
+    margin-bottom: 0.25rem;
+  }
+
+  .store-card__body h3 {
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: 1.5rem;
+  }
+
+  .store-card__desc {
+    font-size: 0.92rem;
+    color: var(--ink-muted);
+    margin-top: 0.2rem;
+  }
+
+  .soon-chip {
+    font-family: var(--font-mono);
+    font-size: 0.74rem;
+    font-weight: 700;
+    padding: 0.45rem 0.85rem;
+    border-radius: 8px;
+    background: rgba(30, 37, 43, 0.12);
+    color: var(--ink);
+    border: 1.5px dashed var(--ink);
+  }
+
+  /* =========================================
+     6. CREATIVE FAQ — Boarding Pass / Ticket Stubs
+     ========================================= */
+  .faq {
+    padding-bottom: 7rem;
+  }
+
+  .ticket-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+  }
+
+  .ticket {
+    border: 2.5px solid var(--ink);
+    border-radius: 14px;
+    background: var(--cream);
+    box-shadow: 6px 8px 0 var(--ink);
+    overflow: hidden;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .ticket:hover {
+    transform: translateY(-2px);
+    box-shadow: 8px 10px 0 var(--ink);
+  }
+
+  .ticket__summary {
+    list-style: none;
+    display: grid;
+    grid-template-columns: 150px minmax(0, 1fr);
+    cursor: pointer;
+    user-select: none;
+  }
+
+  .ticket__summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .ticket__stub {
+    background: var(--card-blue);
+    border-right: 2px dashed var(--ink);
+    padding: 1.25rem 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 0.25rem;
+    transition: background-color 0.22s ease, color 0.22s ease;
+  }
+
+  .ticket[open] .ticket__stub {
+    background: var(--blue);
+    color: var(--cream);
+  }
+
+  .ticket__code {
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: 1.25rem;
+    letter-spacing: -0.02em;
+  }
+
+  .ticket__tag {
+    font-family: var(--font-mono);
+    font-size: 0.64rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    opacity: 0.8;
+  }
+
+  .ticket__main {
+    padding: 1.25rem 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.25rem;
+  }
+
+  .ticket__question {
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: clamp(1.1rem, 2vw, 1.35rem);
+    color: var(--ink);
+  }
+
+  .ticket__toggle {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    border: 2px solid var(--ink);
+    background: var(--cream-warm);
+    color: var(--ink);
+    font-family: var(--font-mono);
+    font-size: 1.25rem;
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    transition: transform 0.25s ease, background-color 0.2s ease, color 0.2s ease;
+  }
+
+  .ticket[open] .ticket__toggle {
+    transform: rotate(45deg);
+    background: var(--blue);
+    color: var(--cream);
+  }
+
+  .ticket__body {
+    display: grid;
+    grid-template-columns: 150px minmax(0, 1fr);
+    border-top: 1.5px dashed rgba(30, 37, 43, 0.25);
+  }
+
+  .ticket__stub-spacer {
+    background: var(--blue-deep);
+    color: rgba(250, 246, 240, 0.72);
+    border-right: 2px dashed var(--ink);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-mono);
+    font-size: 0.62rem;
+    letter-spacing: 0.14em;
+    padding: 1rem;
+  }
+
+  .ticket__answer {
+    padding: 1.25rem 1.5rem 1.45rem;
+    background: var(--cream-warm);
+  }
+
+  .ticket__answer p {
+    font-size: 0.96rem;
+    line-height: 1.7;
+    color: var(--ink-muted);
+  }
+
+  /* =========================================
+     RESPONSIVE
+     ========================================= */
+  @media (max-width: 960px) {
+    .solution__split,
+    .features-grid,
+    .portfolio-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .section-aside {
+      text-align: left;
+    }
+
+    .solution__frame,
+    .feature-card--tilt-left,
+    .feature-card--tilt-right,
+    .feature-card--tilt-left-sm {
+      transform: rotate(0deg);
+    }
+  }
+
+  @media (max-width: 720px) {
+    .section {
+      padding: 4rem 0;
+    }
+
+    .highlights-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .ticket__summary,
+    .ticket__body {
+      grid-template-columns: 1fr;
+    }
+
+    .ticket__stub {
+      border-right: none;
+      border-bottom: 2px dashed var(--ink);
+      flex-direction: row;
+      justify-content: space-between;
+      padding: 0.75rem 1.25rem;
+    }
+
+    .ticket__stub-spacer {
+      display: none;
+    }
+  }
+</style>
