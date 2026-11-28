@@ -1,0 +1,181 @@
+---
+import { Image } from "astro:assets";
+import HubLayout from "../layouts/HubLayout.astro";
+import voxelEngineImg from "../assets/voxel-engine.png";
+
+const base = import.meta.env.BASE_URL.replace(/\/?$/, "/");
+---
+
+<HubLayout
+  lang="en"
+  title="Flamma Games | Indie Game Development"
+  description="Indie game development, game art, and custom Rust + Bevy voxel engine under Flamma Digital."
+>
+  <div class="gaming-page">
+    <header class="gaming-header">
+      <div class="gaming-container gaming-header__inner">
+        <a href={base} class="gaming-back">← Back to Flamma Digital</a>
+        <span class="gaming-pill">FLAMMA GAMES • WIP</span>
+      </div>
+    </header>
+
+    <main class="gaming-main">
+      <section class="gaming-container gaming-hero">
+        <p class="gaming-eyebrow">INDIE GAME STUDIO • RUST &amp; BEVY</p>
+        <h1 class="gaming-title">
+          FLAMMA <span class="text-coral">GAMES.</span>
+        </h1>
+        <p class="gaming-sub">
+          Original indie games, stylized game art, and custom engine engineering — starting with our in-house Voxel Engine built from scratch in Rust &amp; Bevy.
+        </p>
+
+        <div class="gaming-showcase">
+          <div class="gaming-showcase__bar">
+            <span>VOXEL ENGINE — EARLY PROTOTYPE</span>
+            <span>RUST • BEVY • 100+ FPS</span>
+          </div>
+          <Image
+            src={voxelEngineImg}
+            alt="Flamma Games Voxel Engine prototype built in Rust and Bevy"
+            width={1200}
+            class="gaming-showcase__img"
+            loading="eager"
+          />
+        </div>
+      </section>
+    </main>
+  </div>
+</HubLayout>
+
+<style>
+  :root {
+    --coral: #eb5b6c;
+    --cream: #faf6f0;
+    --ink: #1e252b;
+    --ink-muted: #4e5861;
+    --font-display: "Bricolage Grotesque", sans-serif;
+    --font-body: "Plus Jakarta Sans", sans-serif;
+    --font-mono: "Space Mono", monospace;
+  }
+
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: var(--font-body);
+    background: var(--cream);
+    color: var(--ink);
+  }
+
+  .gaming-container {
+    width: 100%;
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+  }
+
+  .gaming-header {
+    border-bottom: 2px solid var(--ink);
+    background: var(--cream);
+    padding: 1.1rem 0;
+  }
+
+  .gaming-header__inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+
+  .gaming-back {
+    font-family: var(--font-mono);
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: var(--ink);
+    text-decoration: none;
+    padding: 0.45rem 0.9rem;
+    border: 2px solid var(--ink);
+    border-radius: 999px;
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+
+  .gaming-back:hover {
+    background: var(--coral);
+    color: var(--cream);
+  }
+
+  .gaming-pill {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 0.35rem 0.75rem;
+    border-radius: 999px;
+    background: var(--ink);
+    color: var(--cream);
+  }
+
+  .gaming-hero {
+    padding: 4rem 1.5rem 5rem;
+  }
+
+  .gaming-eyebrow {
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    color: var(--ink-muted);
+    margin-bottom: 0.75rem;
+  }
+
+  .gaming-title {
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: clamp(2.6rem, 6vw, 4.8rem);
+    line-height: 0.96;
+    letter-spacing: -0.03em;
+    margin-bottom: 1.25rem;
+  }
+
+  .text-coral {
+    color: var(--coral);
+  }
+
+  .gaming-sub {
+    font-size: 1.1rem;
+    line-height: 1.65;
+    color: var(--ink-muted);
+    max-width: 62ch;
+    margin-bottom: 2.5rem;
+  }
+
+  .gaming-showcase {
+    border: 2.5px solid var(--ink);
+    border-radius: 16px;
+    overflow: hidden;
+    background: var(--ink);
+    box-shadow: 9px 11px 0 var(--ink);
+  }
+
+  .gaming-showcase__bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.85rem 1.2rem;
+    font-family: var(--font-mono);
+    font-size: 0.76rem;
+    color: var(--cream);
+    border-bottom: 2px solid rgba(250, 246, 240, 0.15);
+    flex-wrap: wrap;
+  }
+
+  .gaming-showcase__img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+</style>

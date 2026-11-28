@@ -1,24 +1,22 @@
-# Flamma Digital – Agency Website
+# Flamma Digital
 
-This repository contains the source code for the Flamma Digital agency website. It is a custom-built landing page designed to showcase our web development services and Shopify eCommerce solutions.
+Personal brand hub and project ecosystem built with **Astro** and deployed on **GitHub Pages**.
 
-## About the Project
+## Overview
 
-Flamma Digital specializes in developing custom Shopify themes and tailored code solutions. This website serves as a landing page that explains our services, highlights the benefits of using Shopify storefronts, and presents the features we offer.
+**Flamma Digital** brings together my work across front-end engineering, Shopify e-commerce, indie game development, and custom web tools under one roof:
 
-Through the site, potential clients can learn more about our work, explore our services, and contact us directly to request project quotes.
+- **Home (`/`)** — Personal studio hub featuring an animated scroll-morphing header, interactive project cards, an open-book contact form powered by Web3Forms, and an About Me showcase.
+- **Flamma eCommerce (`/ecommerce`)** — Dedicated landing page for custom Shopify themes and high-converting e-commerce solutions.
+- **Flamma Games (`/games`)** — Indie game development and game art showcase, starting with a custom Voxel Engine built in **Rust & Bevy**.
 
-## Built With
+## Tech Stack
 
-* Astro (Framework)
-* HTML/CSS/JavaScript
-* Hosted on GitHub Pages
+- **Framework:** [Astro](https://astro.build/)
+- **Styling:** Custom CSS with isolated design tokens per brand vertical
+- **Contact Form:** [Web3Forms](https://web3forms.com/)
+- **Hosting & CI/CD:** GitHub Pages via GitHub Actions (`.github/workflows/deploy.yml`)
 
 ## Live Site
 
-Check out the live website here:
-<https://gabrtzweb.github.io/flamma-digital/>
-
-## Contact
-
-For business inquiries or Shopify project quotes, please reach out via the WhatsApp button on our live site.
+- **Home:** <https://gabrtzweb.github.io/flamma-digital/>
