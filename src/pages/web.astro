@@ -22,6 +22,7 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, "/");
 const t = enUS.web;
 const c = enUS.common;
 const marqueeItems = t.marquee;
+const faqCodes = ["Q—01", "Q—02", "Q—03", "Q—04", "Q—05"];
 
 const froggySlides = [
   {
@@ -237,9 +238,9 @@ const archiveProjects = [
             </p>
           </div>
 
-          <article class="showcase-card showcase-card--lavender">
-            <div class="showcase-card__head">
-              <div>
+          <div class="featured-grid">
+            <article class="showcase-card showcase-card--lavender">
+              <div class="showcase-card__head">
                 <div class="showcase-card__badges">
                   <span class="badge badge--purple" data-i18n="common.inDev">{c.inDev}</span>
                   <span class="badge badge--outline">OPEN FINANCE</span>
@@ -250,71 +251,59 @@ const archiveProjects = [
                 </p>
               </div>
 
-              <a
-                href="https://github.com/gabrtzweb/froggy-wallet"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="btn btn--ink"
-                data-i18n="common.viewOnGithub"
-              >
-                {c.viewOnGithub}
-              </a>
-            </div>
+              <ProjectSlider
+                repoLabel="gabrtzweb/froggy-wallet"
+                statLabel="NEXT.JS • PLUGGY API"
+                statColor="#c4b5fd"
+                slides={froggySlides}
+              />
 
-            <ProjectSlider
-              repoLabel="github.com/gabrtzweb/froggy-wallet"
-              statLabel="NEXT.JS • TYPESCRIPT • PLUGGY API"
-              statColor="#c4b5fd"
-              slides={froggySlides}
-            />
+              <div class="showcase-details">
+                <div>
+                  <p class="detail-eyebrow" data-i18n="common.aboutProject">{c.aboutProject}</p>
+                  <p class="detail-text" data-i18n-html="web.froggy.aboutHtml" set:html={t.froggy.aboutHtml} />
+                </div>
 
-            <div class="showcase-details">
-              <div class="showcase-details__about">
-                <p class="detail-eyebrow" data-i18n="common.aboutProject">{c.aboutProject}</p>
-                <p class="detail-text" data-i18n-html="web.froggy.aboutHtml" set:html={t.froggy.aboutHtml} />
+                <div>
+                  <p class="detail-eyebrow" data-i18n="common.keyHighlights">{c.keyHighlights}</p>
+                  <ul class="highlight-list">
+                    {t.froggy.highlights.map((item, idx) => (
+                      <li>
+                        <span class="highlight-star" aria-hidden="true">✦</span>
+                        <span data-i18n={`web.froggy.highlights.${idx}`}>{item}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+
                 <div class="tech-tags">
                   <span>TypeScript</span>
                   <span>Next.js</span>
                   <span>SWR</span>
                   <span>Open Finance</span>
                   <span>Pluggy API</span>
-                  <span>Dashboard UI</span>
                 </div>
               </div>
 
-              <div class="showcase-details__highlights">
-                <p class="detail-eyebrow" data-i18n="common.keyHighlights">{c.keyHighlights}</p>
-                <ul class="highlight-list">
-                  {t.froggy.highlights.map((item, idx) => (
-                    <li>
-                      <span class="highlight-star" aria-hidden="true">✦</span>
-                      <span data-i18n={`web.froggy.highlights.${idx}`}>{item}</span>
-                    </li>
-                  ))}
-                </ul>
+              <div class="showcase-card__foot">
+                <span class="showcase-card__meta" data-i18n="web.froggy.meta">
+                  {t.froggy.meta}
+                </span>
+                <a
+                  href="https://github.com/gabrtzweb/froggy-wallet"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn--purple"
+                  data-i18n="common.viewOnGithub"
+                >
+                  {c.viewOnGithub}
+                </a>
               </div>
-            </div>
+            </article>
 
-            <div class="showcase-card__foot">
-              <span class="showcase-card__meta" data-i18n="web.froggy.meta">
-                {t.froggy.meta}
-              </span>
-              <a
-                href="https://github.com/gabrtzweb/froggy-wallet"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="btn btn--purple"
-                data-i18n="common.exploreRepo"
-              >
-                {c.exploreRepo}
-              </a>
-            </div>
-          </article>
-
-          <!-- Flagship Project 2: LifePanel (Private Personal OS) -->
-          <article class="showcase-card showcase-card--blue showcase-card--spaced">
-            <div class="showcase-card__head">
-              <div>
+            <!-- Flagship Project 2: LifePanel (Private Personal OS) -->
+            <article class="showcase-card showcase-card--blue">
+              <div class="showcase-card__head">
                 <div class="showcase-card__badges">
                   <span class="badge badge--purple" data-i18n="common.privateRepoBadge">{c.privateRepoBadge}</span>
                   <span class="badge badge--outline">OFFLINE-FIRST OS</span>
@@ -325,52 +314,48 @@ const archiveProjects = [
                 </p>
               </div>
 
-              <span class="btn btn--private" aria-label="Private repository" data-i18n="common.privateRepoLock">
-                {c.privateRepoLock}
-              </span>
-            </div>
+              <ProjectSlider
+                repoLabel="private/LifePanel (blurred)"
+                statLabel="VANILLA JS • A4 PDF"
+                statColor="#8fdaff"
+                slides={lifePanelSlides}
+              />
 
-            <ProjectSlider
-              repoLabel="private/LifePanel (sensitive data blurred)"
-              statLabel="VANILLA JS • JSON SCHEMA • PRINT-TO-PDF"
-              statColor="#8fdaff"
-              slides={lifePanelSlides}
-            />
+              <div class="showcase-details">
+                <div>
+                  <p class="detail-eyebrow" data-i18n="common.aboutProject">{c.aboutProject}</p>
+                  <p class="detail-text" data-i18n-html="web.lifepanel.aboutHtml" set:html={t.lifepanel.aboutHtml} />
+                </div>
 
-            <div class="showcase-details">
-              <div class="showcase-details__about">
-                <p class="detail-eyebrow" data-i18n="common.aboutProject">{c.aboutProject}</p>
-                <p class="detail-text" data-i18n-html="web.lifepanel.aboutHtml" set:html={t.lifepanel.aboutHtml} />
+                <div>
+                  <p class="detail-eyebrow" data-i18n="common.keyHighlights">{c.keyHighlights}</p>
+                  <ul class="highlight-list">
+                    {t.lifepanel.highlightsHtml.map((item, idx) => (
+                      <li>
+                        <span class="highlight-star" aria-hidden="true">✦</span>
+                        <span data-i18n-html={`web.lifepanel.highlightsHtml.${idx}`} set:html={item} />
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+
                 <div class="tech-tags">
                   <span>Vanilla JS</span>
-                  <span>HTML5 / CSS3</span>
+                  <span>HTML / CSS</span>
                   <span>JSON Schema</span>
-                  <span>Print-to-PDF A4</span>
+                  <span>A4 PDF</span>
                   <span>Offline-First</span>
-                  <span>Obsidian UI</span>
                 </div>
               </div>
 
-              <div class="showcase-details__highlights">
-                <p class="detail-eyebrow" data-i18n="common.keyHighlights">{c.keyHighlights}</p>
-                <ul class="highlight-list">
-                  {t.lifepanel.highlightsHtml.map((item, idx) => (
-                    <li>
-                      <span class="highlight-star" aria-hidden="true">✦</span>
-                      <span data-i18n-html={`web.lifepanel.highlightsHtml.${idx}`} set:html={item} />
-                    </li>
-                  ))}
-                </ul>
+              <div class="showcase-card__foot">
+                <span class="showcase-card__meta" data-i18n="web.lifepanel.meta">
+                  {t.lifepanel.meta}
+                </span>
+                <span class="private-note" data-i18n="common.privateRepoLock">{c.privateRepoLock}</span>
               </div>
-            </div>
-
-            <div class="showcase-card__foot">
-              <span class="showcase-card__meta" data-i18n="web.lifepanel.meta">
-                {t.lifepanel.meta}
-              </span>
-              <span class="private-note" data-i18n="common.privateRepo">{c.privateRepo}</span>
-            </div>
-          </article>
+            </article>
+          </div>
         </div>
       </section>
 
@@ -442,6 +427,52 @@ const archiveProjects = [
                   </div>
                 </div>
               </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================
+           4. CREATIVE FAQ — Boarding Pass / Ticket Stubs
+           ========================================= -->
+      <section class="section faq" id="faq">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow" data-i18n="web.faq.eyebrow">{t.faq.eyebrow}</p>
+              <h2 class="section-title">
+                <span data-i18n="web.faq.titleLine1">{t.faq.titleLine1}</span>
+                <br />
+                <span class="text-purple" data-i18n="web.faq.titleAccent">{t.faq.titleAccent}</span>
+              </h2>
+            </div>
+            <p class="section-aside" data-i18n="web.faq.aside">
+              {t.faq.aside}
+            </p>
+          </div>
+
+          <div class="ticket-stack">
+            {t.faq.items.map((item, idx) => (
+              <details class="ticket" open={idx === 0}>
+                <summary class="ticket__summary">
+                  <div class="ticket__stub">
+                    <span class="ticket__code">{faqCodes[idx]}</span>
+                    <span class="ticket__tag" data-i18n={`web.faq.items.${idx}.tag`}>{item.tag}</span>
+                  </div>
+                  <div class="ticket__main">
+                    <span class="ticket__question" data-i18n={`web.faq.items.${idx}.question`}>{item.question}</span>
+                    <span class="ticket__toggle" aria-hidden="true">+</span>
+                  </div>
+                </summary>
+                <div class="ticket__body">
+                  <div class="ticket__stub-spacer" aria-hidden="true">
+                    <span>ADMIT ONE</span>
+                  </div>
+                  <div class="ticket__answer">
+                    <p data-i18n={`web.faq.items.${idx}.answer`}>{item.answer}</p>
+                  </div>
+                </div>
+              </details>
             ))}
           </div>
         </div>
@@ -749,8 +780,9 @@ const archiveProjects = [
     border-bottom: 2px solid var(--ink);
     transform: rotate(-1.1deg) scale(1.04);
     margin: calc(-1.5rem - 1vw) 0 2rem;
+    box-shadow: 0 56px 0 0 var(--cream);
     position: relative;
-    z-index: 5;
+    z-index: 2;
   }
 
   .marquee-track {
@@ -789,16 +821,23 @@ const archiveProjects = [
   }
 
   /* =========================================
-     2. FLAGSHIP CARD (Froggy Wallet)
+     2. FLAGSHIP FEATURED GRID (2-Column Cards)
      ========================================= */
+  .featured-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.75rem;
+    align-items: stretch;
+  }
+
   .showcase-card {
     border: 2.5px solid var(--ink);
     border-radius: 18px;
-    box-shadow: 9px 11px 0 var(--ink);
-    padding: clamp(1.5rem, 3.5vw, 2.5rem);
+    box-shadow: 7px 9px 0 var(--ink);
+    padding: clamp(1.25rem, 2.2vw, 1.65rem);
     display: flex;
     flex-direction: column;
-    gap: 1.75rem;
+    gap: 1.25rem;
   }
 
   .showcase-card--lavender {
@@ -809,54 +848,36 @@ const archiveProjects = [
     background: #d8eae8;
   }
 
-  .showcase-card--spaced {
-    margin-top: 2.75rem;
-  }
-
-  .btn--private {
-    background: var(--cream);
-    color: var(--ink-muted);
-    box-shadow: none;
-    border-style: dashed;
-    cursor: default;
-  }
-
-  .btn--private:hover {
-    transform: none;
-  }
-
   .private-note {
     font-family: var(--font-mono);
-    font-size: 0.76rem;
+    font-size: 0.74rem;
     font-weight: 700;
-    padding: 0.45rem 0.9rem;
-    border-radius: 8px;
-    background: rgba(30, 37, 43, 0.1);
+    padding: 0.5rem 0.9rem;
+    border-radius: 10px;
+    background: rgba(250, 246, 240, 0.72);
     color: var(--ink);
     border: 1.5px dashed var(--ink);
   }
 
   .showcase-card__head {
     display: flex;
-    align-items: flex-end;
-    justify-content: space-between;
-    gap: 1.5rem;
-    flex-wrap: wrap;
+    flex-direction: column;
+    gap: 0.35rem;
   }
 
   .showcase-card__badges {
     display: flex;
     align-items: center;
-    gap: 0.5rem;
-    margin-bottom: 0.65rem;
+    gap: 0.45rem;
+    margin-bottom: 0.25rem;
   }
 
   .badge {
     font-family: var(--font-mono);
-    font-size: 0.7rem;
+    font-size: 0.66rem;
     font-weight: 700;
     letter-spacing: 0.08em;
-    padding: 0.28rem 0.65rem;
+    padding: 0.24rem 0.55rem;
     border-radius: 6px;
     border: 1.5px solid var(--ink);
   }
@@ -874,43 +895,41 @@ const archiveProjects = [
   .showcase-card__title {
     font-family: var(--font-display);
     font-weight: 800;
-    font-size: clamp(1.9rem, 3.5vw, 2.75rem);
-    line-height: 1.02;
+    font-size: clamp(1.55rem, 2.4vw, 2rem);
+    line-height: 1.05;
     letter-spacing: -0.03em;
-    margin-bottom: 0.45rem;
   }
 
   .showcase-card__tagline {
-    font-size: 1rem;
-    line-height: 1.5;
+    font-size: 0.92rem;
+    line-height: 1.48;
     color: var(--ink-muted);
-    max-width: 54ch;
   }
 
   .showcase-details {
     background: var(--cream);
     border: 2px solid var(--ink);
     border-radius: 14px;
-    padding: clamp(1.25rem, 3vw, 2rem);
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
-    gap: clamp(1.5rem, 3vw, 2.5rem);
+    padding: 1.2rem 1.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.05rem;
+    flex: 1;
   }
 
   .detail-eyebrow {
     font-family: var(--font-mono);
-    font-size: 0.72rem;
+    font-size: 0.68rem;
     font-weight: 700;
     letter-spacing: 0.1em;
     color: var(--purple-deep);
-    margin-bottom: 0.75rem;
+    margin-bottom: 0.45rem;
   }
 
   .detail-text {
-    font-size: 0.96rem;
-    line-height: 1.65;
+    font-size: 0.9rem;
+    line-height: 1.58;
     color: var(--ink-muted);
-    margin-bottom: 1.25rem;
   }
 
   .detail-text strong {
@@ -920,16 +939,18 @@ const archiveProjects = [
   .tech-tags {
     display: flex;
     flex-wrap: wrap;
-    gap: 0.45rem;
+    gap: 0.4rem;
+    margin-top: auto;
+    padding-top: 0.35rem;
   }
 
   .tech-tags span {
     font-family: var(--font-mono);
-    font-size: 0.7rem;
+    font-size: 0.66rem;
     font-weight: 700;
     color: var(--cream);
     background: var(--ink);
-    padding: 0.3rem 0.6rem;
+    padding: 0.26rem 0.55rem;
     border-radius: 6px;
   }
 
@@ -937,15 +958,15 @@ const archiveProjects = [
     list-style: none;
     display: flex;
     flex-direction: column;
-    gap: 0.75rem;
+    gap: 0.55rem;
   }
 
   .highlight-list li {
     display: flex;
     align-items: flex-start;
-    gap: 0.65rem;
-    font-size: 0.93rem;
-    line-height: 1.55;
+    gap: 0.55rem;
+    font-size: 0.87rem;
+    line-height: 1.48;
     color: var(--ink);
   }
 
@@ -956,18 +977,19 @@ const archiveProjects = [
   }
 
   .showcase-card__foot {
+    margin-top: auto;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 1rem;
-    padding-top: 0.5rem;
+    gap: 0.85rem;
+    padding-top: 0.75rem;
     border-top: 1.5px dashed rgba(30, 37, 43, 0.3);
     flex-wrap: wrap;
   }
 
   .showcase-card__meta {
     font-family: var(--font-mono);
-    font-size: 0.76rem;
+    font-size: 0.72rem;
     color: var(--ink-muted);
   }
 
@@ -976,14 +998,14 @@ const archiveProjects = [
     align-items: center;
     justify-content: center;
     gap: 0.45rem;
-    padding: 0.8rem 1.35rem;
+    padding: 0.65rem 1.1rem;
     border-radius: 10px;
     border: 2px solid var(--ink);
     font-family: var(--font-display);
     font-weight: 800;
-    font-size: 0.94rem;
+    font-size: 0.88rem;
     text-decoration: none;
-    box-shadow: 4px 5px 0 var(--ink);
+    box-shadow: 3px 4px 0 var(--ink);
     transition:
       transform 0.2s ease,
       background-color 0.2s ease,
@@ -1215,9 +1237,153 @@ const archiveProjects = [
   }
 
   /* =========================================
+     4. CREATIVE FAQ — Boarding Pass Tickets
+     ========================================= */
+  .faq {
+    padding-top: 1.5rem;
+    padding-bottom: 6.5rem;
+  }
+
+  .ticket-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 1.15rem;
+  }
+
+  .ticket {
+    border: 2.5px solid var(--ink);
+    border-radius: 14px;
+    background: var(--cream);
+    box-shadow: 6px 8px 0 var(--ink);
+    overflow: hidden;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .ticket:hover {
+    transform: translateY(-2px);
+    box-shadow: 8px 10px 0 var(--ink);
+  }
+
+  .ticket__summary {
+    list-style: none;
+    display: grid;
+    grid-template-columns: 150px minmax(0, 1fr);
+    cursor: pointer;
+    user-select: none;
+  }
+
+  .ticket__summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .ticket__stub {
+    background: var(--card-lavender);
+    border-right: 2px dashed var(--ink);
+    padding: 1.25rem 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 0.25rem;
+    transition: background-color 0.22s ease, color 0.22s ease;
+  }
+
+  .ticket[open] .ticket__stub {
+    background: var(--purple);
+    color: var(--cream);
+  }
+
+  .ticket__code {
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: 1.25rem;
+    letter-spacing: -0.02em;
+  }
+
+  .ticket__tag {
+    font-family: var(--font-mono);
+    font-size: 0.64rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    opacity: 0.8;
+  }
+
+  .ticket__main {
+    padding: 1.25rem 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.25rem;
+  }
+
+  .ticket__question {
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: clamp(1.1rem, 2vw, 1.35rem);
+    color: var(--ink);
+  }
+
+  .ticket__toggle {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    border: 2px solid var(--ink);
+    background: var(--cream-warm);
+    color: var(--ink);
+    font-family: var(--font-mono);
+    font-size: 1.25rem;
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    transition: transform 0.25s ease, background-color 0.2s ease, color 0.2s ease;
+  }
+
+  .ticket[open] .ticket__toggle {
+    transform: rotate(45deg);
+    background: var(--purple);
+    color: var(--cream);
+  }
+
+  .ticket__body {
+    display: grid;
+    grid-template-columns: 150px minmax(0, 1fr);
+    border-top: 1.5px dashed rgba(30, 37, 43, 0.25);
+  }
+
+  .ticket__stub-spacer {
+    background: var(--purple-deep);
+    color: rgba(250, 246, 240, 0.72);
+    border-right: 2px dashed var(--ink);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-mono);
+    font-size: 0.62rem;
+    letter-spacing: 0.14em;
+    padding: 1rem;
+  }
+
+  .ticket__answer {
+    padding: 1.25rem 1.5rem 1.45rem;
+    background: var(--cream-warm);
+  }
+
+  .ticket__answer p {
+    font-size: 0.96rem;
+    line-height: 1.7;
+    color: var(--ink-muted);
+  }
+
+  /* =========================================
      RESPONSIVE
      ========================================= */
   @media (max-width: 980px) {
+    .featured-grid {
+      grid-template-columns: 1fr;
+    }
+
     .archive-grid {
       grid-template-columns: repeat(2, minmax(0, 1fr));
     }
@@ -1227,13 +1393,22 @@ const archiveProjects = [
     }
   }
 
-  @media (max-width: 820px) {
-    .showcase-details {
+  @media (max-width: 720px) {
+    .ticket__summary,
+    .ticket__body {
       grid-template-columns: 1fr;
     }
 
-    .showcase-card {
-      box-shadow: 6px 8px 0 var(--ink);
+    .ticket__stub {
+      border-right: none;
+      border-bottom: 2px dashed var(--ink);
+      flex-direction: row;
+      justify-content: space-between;
+      padding: 0.75rem 1.25rem;
+    }
+
+    .ticket__stub-spacer {
+      display: none;
     }
   }
 

@@ -298,35 +298,33 @@
       "aside": "Meus principais web apps recentes — de um dashboard full-stack com Open Finance até um sistema pessoal offline-first de carreira e produtividade."
     },
     "froggy": {
-      "tagline": "Dashboard de finanças pessoais com integração bancária via Open Finance usando a Pluggy API.",
+      "tagline": "Dashboard de finanças pessoais com Open Finance integrado via Pluggy API.",
       "slides": [
         "Landing Page & Contas Conectadas",
         "Visão Geral Financeira & Evolução de Saldo"
       ],
-      "aboutHtml": "<strong>Froggy Wallet</strong> é um dashboard moderno de finanças pessoais que conecta contas bancárias, cartões de crédito e investimentos em uma visão unificada via <strong>Open Finance (Pluggy API)</strong>. Desenvolvido com TypeScript, Next.js e SWR para leituras instantâneas em cache e revalidação em segundo plano.",
+      "aboutHtml": "<strong>Froggy Wallet</strong> unifica contas bancárias, cartões e investimentos em um só lugar via <strong>Open Finance</strong>, feito com Next.js, TypeScript e cache SWR.",
       "highlights": [
-        "Visão geral unificada acompanhando contas bancárias conectadas, cartões de crédito, investimentos e evolução patrimonial.",
-        "Modal de configurações BYOK (Bring Your Own Keys) com importação/exportação JSON local para controle privado das credenciais.",
-        "Arquitetura SWR no client mantendo a interface responsiva em cache durante sincronizações em segundo plano.",
-        "Roadmap ativo expandindo para análises de Fluxo de Caixa, detalhamento de Ativos e Planejamento Financeiro."
+        "Visão unificada de bancos, cartões de crédito, investimentos e patrimônio.",
+        "Modal BYOK com importação/exportação JSON local para privacidade.",
+        "Interface instantânea em cache via SWR com sincronização em segundo plano."
       ],
-      "meta": "Web app de finanças pessoais • Em desenvolvimento ativo"
+      "meta": "Open-source • Em desenvolvimento ativo"
     },
     "lifepanel": {
-      "tagline": "Sistema operacional pessoal modular para acompanhamento de carreira internacional, gerador bilíngue de currículo A4 em PDF e planejamento financeiro.",
+      "tagline": "Sistema pessoal offline-first para funil de vagas, currículo A4 em PDF e metas financeiras.",
       "slides": [
         "Radar de Vagas & Rastreador Multi-Portais",
         "Gerador Bilíngue de Currículo & Cover Letter em PDF A4",
         "Dossiê Pessoal & Workspace Modular em JSON"
       ],
-      "aboutHtml": "<strong>LifePanel</strong> é um cockpit pessoal offline-first, sem servidor, construído com HTML5 modular, CSS3 moderno e JavaScript puro. Cada módulo — do funil de vagas às metas financeiras — roda direto no navegador com persistência automática em <code>localStorage</code> e backup JSON em um clique.",
+      "aboutHtml": "<strong>LifePanel</strong> é um cockpit pessoal sem servidor feito com HTML5 modular, CSS3 e Vanilla JS, com persistência em <code>localStorage</code> e backup JSON em 1 clique.",
       "highlightsHtml": [
-        "<strong>Radar de Vagas &amp; Funil:</strong> Acompanha oportunidades remotas selecionadas na Europa, EUA e Brasil com filtros por stack e etapas.",
-        "<strong>Gerador Ao Vivo de Currículo &amp; Cover Letter:</strong> Edição inline bilíngue (EN / PT) com CSS calibrado para exportar em exatamente 1 página A4 em PDF.",
-        "<strong>Arsenal de Respostas &amp; Dossiê:</strong> Abordagens copiáveis em um clique, perfil estruturado de carreira e painel de voluntariado na Europa.",
-        "<strong>Planejamento Financeiro &amp; Portabilidade JSON:</strong> Simulador de reserva para mudança internacional com exportação/importação completa entre dispositivos."
+        "<strong>Radar de Vagas &amp; Funil:</strong> Gestão de vagas remotas na Europa, EUA e Brasil.",
+        "<strong>Gerador de Currículo Ao Vivo:</strong> Editor bilíngue (EN / PT) calibrado para 1 página A4 em PDF.",
+        "<strong>Dossiê &amp; Finanças:</strong> Abordagens copiáveis, simulador de reserva e backup JSON."
       ],
-      "meta": "Ferramenta pessoal privada • Imagens borradas por privacidade"
+      "meta": "Ferramenta privada • Imagens borradas"
     },
     "archive": {
       "eyebrow": "TRABALHOS DE CLIENTES & ARQUIVO",
@@ -358,6 +356,39 @@
           "title": "Infoprodutos Digitais",
           "category": "EBOOK • DESIGN VISUAL & LANÇAMENTO",
           "desc": "Criação completa de infoprodutos digitais — diagramação editorial de eBook, mockups 3D e criativos de lançamento."
+        }
+      ]
+    },
+    "faq": {
+      "eyebrow": "PERGUNTAS FREQUENTES",
+      "titleLine1": "DÚVIDAS? TEMOS",
+      "titleAccent": "AS RESPOSTAS!",
+      "aside": "Clique em qualquer ticket abaixo para revelar respostas rápidas sobre o processo de desenvolvimento web.",
+      "items": [
+        {
+          "tag": "SERVIÇOS",
+          "question": "Que tipos de projetos web você desenvolve?",
+          "answer": "Projeto e desenvolvo landing pages de alta conversão, sites institucionais e corporativos, dashboards internos sob medida e aplicações web completas adaptadas ao seu fluxo."
+        },
+        {
+          "tag": "TECNOLOGIA",
+          "question": "Quais tecnologias você utiliza?",
+          "answer": "Conforme o objetivo do projeto, trabalho com Astro, Next.js, React, TypeScript, CSS moderno e JavaScript puro leve — sempre priorizando velocidade, facilidade de manutenção e código limpo."
+        },
+        {
+          "tag": "PRAZO",
+          "question": "Quanto tempo leva para entregar um site ou painel?",
+          "answer": "Uma landing page sob medida ou site institucional geralmente leva de 1 a 2 semanas. Web apps e painéis operacionais mais complexos com integrações de API costumam levar entre 3 e 6 semanas."
+        },
+        {
+          "tag": "PERFORMANCE",
+          "question": "Os sites são responsivos e otimizados para SEO?",
+          "answer": "Sim! Todo projeto nasce mobile-first, otimizado para Core Web Vitals rápidos e estruturado com HTML semântico, metadados limpos e boas práticas técnicas de SEO desde o primeiro dia."
+        },
+        {
+          "tag": "ENTREGA",
+          "question": "Tenho posse total do código e suporte pós-lançamento?",
+          "answer": "Com certeza. Você recebe 100% de propriedade do código limpo e documentado, configuração de deploy (Vercel, GitHub Pages, Cloudflare ou seu servidor) e opção de suporte contínuo."
         }
       ]
     }

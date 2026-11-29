@@ -298,35 +298,33 @@
       "aside": "My latest flagship web apps — from a full-stack Open Finance dashboard to an offline-first personal career & productivity OS."
     },
     "froggy": {
-      "tagline": "Personal finance dashboard with Open Finance bank integration powered by the Pluggy API.",
+      "tagline": "Personal finance dashboard with Open Finance bank sync powered by Pluggy API.",
       "slides": [
         "Landing & Connected Accounts",
         "Financial Overview & Balance Evolution"
       ],
-      "aboutHtml": "<strong>Froggy Wallet</strong> is a modern personal finance dashboard that connects bank accounts, credit cards, and investments into one unified view via <strong>Open Finance (Pluggy API)</strong>. Built with TypeScript, Next.js, and SWR for instant cached reads and background revalidation.",
+      "aboutHtml": "<strong>Froggy Wallet</strong> unifies bank accounts, credit cards, and investments in one view via <strong>Open Finance</strong>, built with Next.js, TypeScript, and SWR caching.",
       "highlights": [
-        "Unified Overview tracking connected bank accounts, credit cards, investments, and net worth evolution.",
-        "BYOK (Bring Your Own Keys) Settings modal with local JSON import/export for private credential control.",
-        "SWR client data-fetching architecture that keeps cached UI responsive during background syncs.",
-        "Active roadmap expanding into Cash Flow analytics, Asset breakdowns, and Financial Planning."
+        "Unified overview of bank accounts, credit cards, investments & net worth.",
+        "BYOK credential modal with local JSON import/export for privacy.",
+        "Instant cached UI via SWR with background bank syncs."
       ],
-      "meta": "Personal finance web app • Active development"
+      "meta": "Open-source • Active development"
     },
     "lifepanel": {
-      "tagline": "Modular personal operating system for international career tracking, bilingual 1-page A4 resume PDF generation, and financial planning.",
+      "tagline": "Offline-first personal OS for career tracking, 1-page A4 resume PDFs & financial goals.",
       "slides": [
         "Job Radar & Multi-Portal Opportunity Tracker",
         "Bilingual 1-Page A4 Resume & Cover Letter PDF Generator",
         "Personal Dossier & Modular JSON Workspace"
       ],
-      "aboutHtml": "<strong>LifePanel</strong> is a zero-server, offline-first personal cockpit built with modular HTML5, modern CSS3, and Vanilla JavaScript. Every module — from career tracking to financial goals — runs directly in the browser with automatic <code>localStorage</code> persistence and one-click JSON import/export.",
+      "aboutHtml": "<strong>LifePanel</strong> is a zero-server browser cockpit built with modular HTML5, CSS3, and Vanilla JS, featuring <code>localStorage</code> persistence and 1-click JSON portability.",
       "highlightsHtml": [
-        "<strong>Job Radar &amp; Funnel:</strong> Tracks curated remote opportunities across Europe, US &amp; Brazil with stack filters and stage pipelines.",
-        "<strong>Live Resume &amp; Cover Letter Generator:</strong> Bilingual (EN / PT) inline editing with precision CSS calibrated to export cleanly onto 1 single A4 PDF page.",
-        "<strong>Response Arsenal &amp; Dossier:</strong> One-click copyable cold pitches, structured career profile, and Europe volunteering board.",
-        "<strong>Financial Planning &amp; JSON Portability:</strong> Relocation savings simulator with full local state export/import across devices."
+        "<strong>Job Radar &amp; Funnel:</strong> Remote roles tracker across Europe, US &amp; Brazil.",
+        "<strong>Live Resume Generator:</strong> Bilingual (EN / PT) inline editor calibrated to 1 A4 PDF page.",
+        "<strong>Dossier &amp; Finance:</strong> Copyable pitches, relocation savings simulator &amp; JSON backup."
       ],
-      "meta": "Personal & private tool • Screenshots blurred for privacy"
+      "meta": "Private tool • Blurred for privacy"
     },
     "archive": {
       "eyebrow": "SELECTED CLIENT & PAST WORK",
@@ -358,6 +356,39 @@
           "title": "Digital Info-Products",
           "category": "EBOOK • VISUAL & LAUNCH DESIGN",
           "desc": "End-to-end digital info-product creation — editorial eBook layout, 3D mockups, and launch visuals."
+        }
+      ]
+    },
+    "faq": {
+      "eyebrow": "FREQUENTLY ASKED QUESTIONS",
+      "titleLine1": "QUESTIONS? WE HAVE",
+      "titleAccent": "THE ANSWERS!",
+      "aside": "Click any ticket below to reveal quick answers about my web development process and deliverables.",
+      "items": [
+        {
+          "tag": "SERVICES",
+          "question": "What kinds of web projects do you build?",
+          "answer": "I design and build high-converting landing pages, institutional and corporate websites, custom internal dashboards, and full-stack web applications tailored to your exact workflow."
+        },
+        {
+          "tag": "TECH STACK",
+          "question": "What technologies do you use?",
+          "answer": "Depending on the project goals, I work with Astro, Next.js, React, TypeScript, modern CSS, and lightweight Vanilla JS — always prioritizing speed, maintainability, and clean architecture."
+        },
+        {
+          "tag": "TIMELINE",
+          "question": "How long does it take to launch a website or panel?",
+          "answer": "A custom landing page or institutional website typically takes 1 to 2 weeks. More complex web apps and custom operational panels with API integrations usually take between 3 and 6 weeks."
+        },
+        {
+          "tag": "PERFORMANCE",
+          "question": "Are the websites responsive and SEO-optimized?",
+          "answer": "Yes! Every build is mobile-first, optimized for fast Core Web Vitals, and structured with semantic HTML, clean metadata, and technical SEO best practices from day one."
+        },
+        {
+          "tag": "HANDOFF",
+          "question": "Do I get full code ownership and post-launch support?",
+          "answer": "Absolutely. You receive 100% ownership of the clean, documented codebase along with deployment setup (Vercel, GitHub Pages, Cloudflare, or your host) and optional ongoing support."
         }
       ]
     }
