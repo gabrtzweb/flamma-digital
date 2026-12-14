@@ -305,14 +305,20 @@ const marqueeItems = t.marquee;
             </div>
           </a>
 
-          <!-- Card 4: Flamma Lab / Unannounced -->
-          <article class="project-card project-card--butter project-card--tilt-right-sm project-card--soon">
+          <!-- Card 4: Flamma Lab / Dev Tools -->
+          <a
+            href={`${base}tools`}
+            class="project-card project-card--butter project-card--tilt-right-sm"
+          >
             <div class="project-card__media project-card__media--butter">
-              <div class="media-badge media-badge--dark" data-i18n="common.comingSoon">{c.comingSoon}</div>
+              <div class="media-badge" data-i18n="common.live">{c.live}</div>
               <div class="media-preview">
                 <span class="media-preview__brand" data-i18n="home.projects.cards.lab.brand">{t.projects.cards.lab.brand}</span>
                 <span class="media-preview__sub" data-i18n="home.projects.cards.lab.sub">{t.projects.cards.lab.sub}</span>
               </div>
+              <span class="media-pin" aria-hidden="true">
+                ↗
+              </span>
             </div>
 
             <div class="project-card__body">
@@ -326,18 +332,19 @@ const marqueeItems = t.marquee;
 
               <div class="project-card__meta">
                 <span data-i18n="home.projects.cards.lab.meta">{t.projects.cards.lab.meta}</span>
-                <span class="project-card__cta project-card__cta--muted" data-i18n="home.projects.soon">
-                  {t.projects.soon}
+                <span class="project-card__cta" data-i18n="home.projects.openProject">
+                  {t.projects.openProject}
                 </span>
               </div>
             </div>
 
             <div class="project-card__tags">
-              <span>Experiments</span>
-              <span>AI Tools</span>
-              <span>Open Source</span>
+              <span>Python</span>
+              <span>Flask</span>
+              <span>HTML5 Canvas</span>
+              <span>Dev Tools</span>
             </div>
-          </article>
+          </a>
         </div>
       </div>
     </section>

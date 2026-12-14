@@ -20,7 +20,8 @@
     "archive": "ARQUIVO",
     "archived": "ARQUIVADO",
     "clientStore": "LOJA DE CLIENTE",
-    "privateRepoBadge": "REPO PRIVADO"
+    "privateRepoBadge": "REPO PRIVADO",
+    "openSource": "OPEN SOURCE"
   },
   "home": {
     "pageTitle": "Flamma Digital",
@@ -79,12 +80,12 @@
           "meta": "Rota: /games"
         },
         "lab": {
-          "brand": "LAB TOOLS",
-          "sub": "Experimentos & Ferramentas",
-          "kicker": "P&D • FERRAMENTAS & EXPERIMENTOS",
-          "title": "Projeto Não Anunciado",
-          "desc": "Futuros experimentos de código criativo, fluxos com IA e novas ferramentas digitais que uso nos meus projetos.",
-          "meta": "Status: No laboratório"
+          "brand": "DEV TOOLS",
+          "sub": "Utilitários & Fluxos",
+          "kicker": "FERRAMENTAS • DEV & GAME PIPELINES",
+          "title": "Dev Tools",
+          "desc": "Utilitários sob medida, estúdios de texturas pixel-art e ferramentas criadas para acelerar meus jogos e apps.",
+          "meta": "Rota: /tools"
         }
       }
     },
@@ -461,6 +462,52 @@
     "nextSlot": {
       "label": "PRÓXIMO LANÇAMENTO",
       "text": "Mais devlogs, builds jogáveis e títulos originais da Flamma Games chegando em breve."
+    }
+  },
+  "tools": {
+    "pageTitle": "Dev Tools | Flamma Digital",
+    "pill": "DEV TOOLS • NO AR",
+    "hero": {
+      "badge": "DEV TOOLS • UTILITÁRIOS & PIPELINES",
+      "titleLine1": "Utilitários sob medida &",
+      "titleAccent": "ferramentas de fluxo.",
+      "sub": "Estúdios locais leves, pipelines de assets e utilitários open-source criados para acelerar a produção de jogos e aplicações web.",
+      "cta": "Explorar ferramentas"
+    },
+    "marquee": [
+      "DEV TOOLS",
+      "ESTÚDIO PIXEL ART",
+      "PIPELINES DE ASSETS",
+      "PYTHON & FLASK",
+      "HTML5 CANVAS",
+      "FLUXOS EM LOTE",
+      "OPEN SOURCE",
+      "UTILITÁRIOS INDIE"
+    ],
+    "featured": {
+      "eyebrow": "FERRAMENTAS EM DESTAQUE",
+      "titleLine1": "FERRAMENTAS",
+      "titleAccent": "DEV.",
+      "aside": "Software feito sob medida para resolver gargalos reais de assets, design e engenharia."
+    },
+    "voxelTextureTools": {
+      "tagline": "Estúdio web leve para navegar, inspecionar, recolorir e editar texturas voxel em pixel-art.",
+      "slides": [
+        "Grade de Texturas, Filtros & Inspetor 3x3 Tiling",
+        "Editor Pixel Art Integrado em Canvas com Grade"
+      ],
+      "aboutHtml": "<strong>VoxelTextureTools</strong> é um estúdio local em Python + Flask criado para acelerar a produção de texturas pixel-art da minha voxel engine em Rust. Combina navegação rápida por pastas, prévia de animações, transferência de paleta, fluxos em lote e editor integrado em HTML5 Canvas.",
+      "highlights": [
+        "Grade de texturas com busca por múltiplos termos, filtros de categoria, agrupamento por prefixo, tiling 3x3 e prévia de tiras animadas.",
+        "Transferência de cores combinada ao tamanho da paleta de uma textura doadora, troca rápida de cor única e ajustes ao vivo de Matiz/Saturação/Brilho/Contraste.",
+        "Fluxos em lote com seleção múltipla para recoloração, renomeação com checagem de conflitos, movimentação, exclusão e remoção de fundo.",
+        "Editor Pixel Art em HTML5 Canvas integrado com Lápis, Borracha, Conta-gotas, Balde de Tinta, Linha/Retângulo, Desfazer/Refazer e grade 1px."
+      ],
+      "meta": "Ferramenta open-source de game dev • Python, Flask & HTML5 Canvas"
+    },
+    "nextSlot": {
+      "label": "PRÓXIMA FERRAMENTA",
+      "text": "Mais utilitários open-source, pipelines criativos e experimentos do Flamma Lab chegando em breve."
     }
   }
 }

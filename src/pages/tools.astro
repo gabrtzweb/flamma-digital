@@ -1,0 +1,753 @@
+---
+import HubLayout from "../layouts/HubLayout.astro";
+import HubFooter from "../components/HubFooter.astro";
+import ProjectSlider from "../components/ProjectSlider.astro";
+import voxelToolsGrid from "../assets/tools/voxel-texture-tools-grid.png";
+import voxelToolsEditor from "../assets/tools/voxel-texture-tools-editor.png";
+import enUS from "../i18n/en-us.json";
+
+const base = import.meta.env.BASE_URL.replace(/\/?$/, "/");
+const t = enUS.tools;
+const c = enUS.common;
+const marqueeItems = t.marquee;
+
+const voxelToolsSlides = [
+  {
+    src: voxelToolsGrid,
+    alt: "VoxelTextureTools texture grid, category filtering, 3x3 tiling preview, and accordion inspector",
+    caption: t.voxelTextureTools.slides[0],
+    captionKey: "tools.voxelTextureTools.slides.0",
+    fit: "contain" as const,
+  },
+  {
+    src: voxelToolsEditor,
+    alt: "VoxelTextureTools built-in HTML5 Canvas grid-aligned pixel art editor",
+    caption: t.voxelTextureTools.slides[1],
+    captionKey: "tools.voxelTextureTools.slides.1",
+    fit: "contain" as const,
+  },
+];
+---
+
+<HubLayout
+  lang="en"
+  title={t.pageTitle}
+  titleKey="tools.pageTitle"
+  description="Custom developer utilities, pixel-art texture studios, and workflow tools crafted under Flamma Digital."
+>
+  <div class="vertical-page">
+    <header class="vertical-header">
+      <div class="vertical-container vertical-header__inner">
+        <a href={base} class="vertical-back" data-i18n="common.backToHub">{c.backToHub}</a>
+        <span class="vertical-pill" data-i18n="tools.pill">{t.pill}</span>
+      </div>
+    </header>
+
+    <main class="vertical-main">
+      <!-- Full-height Hero with Animated Warm Yellow / Amber-Gold Flames matching /ecommerce, /web & /games -->
+      <section class="hero" id="hero">
+        <div class="hero__bg" aria-hidden="true">
+          <video class="hero__video" autoplay muted loop playsinline>
+            <source src={`${base}assets/hero-background.mov`} type="video/mp4" />
+          </video>
+          <div class="hero__tint"></div>
+          <div class="hero__grain"></div>
+        </div>
+
+        <div class="vertical-container hero__content">
+          <span class="hero__badge" data-i18n="tools.hero.badge">{t.hero.badge}</span>
+
+          <h1 class="hero__title">
+            <span data-i18n="tools.hero.titleLine1">{t.hero.titleLine1}</span><br />
+            <span class="hero__title-accent" data-i18n="tools.hero.titleAccent">{t.hero.titleAccent}</span>
+          </h1>
+
+          <p class="hero__sub" data-i18n="tools.hero.sub">
+            {t.hero.sub}
+          </p>
+
+          <a href="#featured" class="hero__scroll">
+            <span data-i18n="tools.hero.cta">{t.hero.cta}</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 5v14" />
+              <path d="m19 12-7 7-7-7" />
+            </svg>
+          </a>
+        </div>
+      </section>
+
+      <!-- Seamless infinite tilted marquee divider -->
+      <div class="marquee-wrap" aria-hidden="true">
+        <div class="marquee-track">
+          <div class="marquee-group">
+            {marqueeItems.map((item, idx) => (
+              <>
+                <span data-i18n={`tools.marquee.${idx}`}>{item}</span>
+                <span class="marquee-star">✦</span>
+              </>
+            ))}
+          </div>
+          <div class="marquee-group" aria-hidden="true">
+            {marqueeItems.map((item, idx) => (
+              <>
+                <span data-i18n={`tools.marquee.${idx}`}>{item}</span>
+                <span class="marquee-star">✦</span>
+              </>
+            ))}
+          </div>
+        </div>
+      </div>
+
+      <section class="vertical-container vertical-projects" id="featured">
+        <div class="section-head">
+          <div>
+            <p class="vertical-eyebrow" data-i18n="tools.featured.eyebrow">{t.featured.eyebrow}</p>
+            <h2 class="vertical-title">
+              <span data-i18n="tools.featured.titleLine1">{t.featured.titleLine1}</span><br />
+              <span class="text-amber" data-i18n="tools.featured.titleAccent">{t.featured.titleAccent}</span>
+            </h2>
+          </div>
+          <p class="section-aside" data-i18n="tools.featured.aside">
+            {t.featured.aside}
+          </p>
+        </div>
+
+        <article class="showcase-card showcase-card--butter">
+          <!-- Title & quick action above the image -->
+          <div class="showcase-card__head">
+            <div>
+              <div class="showcase-card__badges">
+                <span class="badge badge--amber" data-i18n="common.openSource">{c.openSource}</span>
+                <span class="badge badge--outline">PYTHON • FLASK</span>
+              </div>
+              <h2 class="showcase-card__title">VoxelTextureTools</h2>
+              <p class="showcase-card__tagline" data-i18n="tools.voxelTextureTools.tagline">
+                {t.voxelTextureTools.tagline}
+              </p>
+            </div>
+
+            <a
+              href="https://github.com/gabrtzweb/VoxelTextureTools"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn--ink"
+              data-i18n="common.viewOnGithub"
+            >
+              {c.viewOnGithub}
+            </a>
+          </div>
+
+          <!-- Interactive screenshot slider -->
+          <ProjectSlider
+            repoLabel="github.com/gabrtzweb/VoxelTextureTools"
+            statLabel="PYTHON • FLASK • HTML5 CANVAS"
+            statColor="#fde68a"
+            slides={voxelToolsSlides}
+          />
+
+          <!-- Project explanation & highlights below the image -->
+          <div class="showcase-details">
+            <div class="showcase-details__about">
+              <p class="detail-eyebrow" data-i18n="common.aboutProject">{c.aboutProject}</p>
+              <p class="detail-text" data-i18n-html="tools.voxelTextureTools.aboutHtml" set:html={t.voxelTextureTools.aboutHtml} />
+              <div class="tech-tags">
+                <span>Python</span>
+                <span>Flask</span>
+                <span>Pillow</span>
+                <span>NumPy</span>
+                <span>HTML5 Canvas</span>
+                <span>Vanilla JS</span>
+              </div>
+            </div>
+
+            <div class="showcase-details__highlights">
+              <p class="detail-eyebrow" data-i18n="common.keyHighlights">{c.keyHighlights}</p>
+              <ul class="highlight-list">
+                {t.voxelTextureTools.highlights.map((item, idx) => (
+                  <li>
+                    <span class="highlight-star" aria-hidden="true">✦</span>
+                    <span data-i18n={`tools.voxelTextureTools.highlights.${idx}`}>{item}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
+
+          <div class="showcase-card__foot">
+            <span class="showcase-card__meta" data-i18n="tools.voxelTextureTools.meta">{t.voxelTextureTools.meta}</span>
+            <a
+              href="https://github.com/gabrtzweb/VoxelTextureTools"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn--amber"
+              data-i18n="common.exploreRepo"
+            >
+              {c.exploreRepo}
+            </a>
+          </div>
+        </article>
+
+        <div class="next-slot">
+          <span class="next-slot__label" data-i18n="tools.nextSlot.label">{t.nextSlot.label}</span>
+          <p data-i18n="tools.nextSlot.text">{t.nextSlot.text}</p>
+        </div>
+      </section>
+    </main>
+
+    <HubFooter accent="#d98a00" />
+  </div>
+</HubLayout>
+
+<style>
+  :root {
+    --accent: #d98a00;
+    --accent-deep: #b46900;
+    --coral: #d98a00;
+    --yellow-soft: #fde68a;
+    --cream: #faf6f0;
+    --cream-warm: #f3ece1;
+    --ink: #1e252b;
+    --ink-muted: #4e5861;
+    --card-butter: #f6d28b;
+    --font-display: "Bricolage Grotesque", sans-serif;
+    --font-body: "Plus Jakarta Sans", sans-serif;
+    --font-mono: "Space Mono", monospace;
+  }
+
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background: var(--cream);
+  }
+
+  body {
+    font-family: var(--font-body);
+    background: var(--cream);
+    color: var(--ink);
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .vertical-page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .vertical-main {
+    flex: 1;
+  }
+
+  .vertical-container {
+    width: 100%;
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+  }
+
+  .vertical-header {
+    position: sticky;
+    top: 0;
+    z-index: 30;
+    border-bottom: 2px solid var(--ink);
+    background: rgba(250, 246, 240, 0.94);
+    backdrop-filter: blur(10px);
+    padding: 1rem 0;
+  }
+
+  .vertical-header__inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+
+  .vertical-back {
+    font-family: var(--font-mono);
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--ink);
+    text-decoration: none;
+    padding: 0.48rem 0.95rem;
+    border: 2px solid var(--ink);
+    border-radius: 999px;
+    transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+  }
+
+  .vertical-back:hover {
+    background: var(--accent);
+    color: var(--cream);
+    transform: translateX(-2px);
+  }
+
+  .vertical-pill {
+    font-family: var(--font-mono);
+    font-size: 0.74rem;
+    font-weight: 700;
+    padding: 0.38rem 0.8rem;
+    border-radius: 999px;
+    background: var(--ink);
+    color: var(--cream);
+  }
+
+  /* =========================================
+     HERO — Warm Yellow / Amber-Gold Animated Flames
+     ========================================= */
+  .hero {
+    position: relative;
+    min-height: calc(100svh - 68px);
+    padding-bottom: 3rem;
+    background: #d49317;
+    color: var(--cream);
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+  }
+
+  .hero__bg {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+  }
+
+  .hero__video {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.7;
+    mix-blend-mode: screen;
+    filter: hue-rotate(175deg) saturate(1.25) contrast(1.12) brightness(1.12);
+  }
+
+  .hero__tint {
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(circle at 50% 45%, rgba(253, 230, 138, 0.22) 0%, rgba(217, 138, 0, 0.35) 58%, rgba(180, 105, 0, 0.56) 100%),
+      linear-gradient(180deg, rgba(212, 147, 23, 0.32) 0%, rgba(217, 138, 0, 0.22) 55%, rgba(180, 105, 0, 0.45) 100%);
+  }
+
+  .hero__grain {
+    position: absolute;
+    inset: 0;
+    background-image: radial-gradient(rgba(250, 246, 240, 0.14) 1px, transparent 1px);
+    background-size: 28px 28px;
+    opacity: 0.25;
+  }
+
+  .hero__content {
+    position: relative;
+    z-index: 2;
+    padding: 4.5rem 1.5rem 5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .hero__badge {
+    font-family: var(--font-mono);
+    font-size: 0.74rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    padding: 0.45rem 1rem;
+    border-radius: 999px;
+    background: rgba(250, 246, 240, 0.94);
+    color: var(--ink);
+    border: 2px solid var(--ink);
+    box-shadow: 4px 5px 0 rgba(30, 37, 43, 0.4);
+    margin-bottom: 2.2rem;
+  }
+
+  .hero__title {
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: clamp(2.6rem, 6.2vw, 5.2rem);
+    line-height: 1.04;
+    letter-spacing: -0.03em;
+    color: var(--cream);
+    margin-bottom: 1.5rem;
+  }
+
+  .hero__title-accent {
+    display: inline-block;
+    color: var(--accent-deep);
+    background: var(--cream);
+    padding: 0.06em 0.32em 0.1em;
+    border-radius: 16px;
+    border: 2.5px solid var(--ink);
+    margin-top: 0.15em;
+    transform: rotate(-1.2deg);
+    box-shadow: 7px 9px 0 var(--ink);
+  }
+
+  .hero__sub {
+    font-size: clamp(1rem, 1.5vw, 1.22rem);
+    line-height: 1.65;
+    color: rgba(250, 246, 240, 0.92);
+    max-width: 54ch;
+    margin-bottom: 2.5rem;
+  }
+
+  .hero__scroll {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-family: var(--font-mono);
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--cream);
+    text-decoration: none;
+    padding: 0.75rem 1.35rem;
+    border: 2px solid rgba(250, 246, 240, 0.65);
+    border-radius: 999px;
+    background: rgba(28, 16, 5, 0.35);
+    backdrop-filter: blur(6px);
+    transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+  }
+
+  .hero__scroll:hover {
+    background: var(--cream);
+    color: var(--accent-deep);
+    border-color: var(--cream);
+    transform: translateY(2px);
+  }
+
+  .marquee-wrap {
+    background: var(--ink);
+    color: var(--cream);
+    padding: 0.95rem 0;
+    overflow: hidden;
+    border-top: 2px solid var(--ink);
+    border-bottom: 2px solid var(--ink);
+    transform: rotate(-1.1deg) scale(1.04);
+    margin: calc(-1.5rem - 1vw) 0 2rem;
+    box-shadow: 0 56px 0 0 var(--cream);
+    position: relative;
+    z-index: 2;
+  }
+
+  .marquee-track {
+    display: flex;
+    width: max-content;
+    animation: marquee 34s linear infinite;
+    will-change: transform;
+  }
+
+  .marquee-group {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+    min-width: 100vw;
+    justify-content: space-around;
+    gap: 2.2rem;
+    padding-right: 2.2rem;
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: 1rem;
+    letter-spacing: 0.08em;
+    white-space: nowrap;
+  }
+
+  .marquee-star {
+    color: var(--yellow-soft);
+  }
+
+  @keyframes marquee {
+    from {
+      transform: translate3d(0, 0, 0);
+    }
+    to {
+      transform: translate3d(-50%, 0, 0);
+    }
+  }
+
+  .section-head {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 2rem;
+    padding-top: 3.5rem;
+    flex-wrap: wrap;
+  }
+
+  .section-aside {
+    max-width: 36ch;
+    font-size: 0.98rem;
+    line-height: 1.6;
+    color: var(--ink-muted);
+    text-align: right;
+  }
+
+  .text-amber {
+    color: var(--accent);
+  }
+
+  .vertical-eyebrow {
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    color: var(--ink-muted);
+    margin-bottom: 0.7rem;
+  }
+
+  .vertical-title {
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: clamp(2.8rem, 6vw, 4.8rem);
+    line-height: 0.95;
+    letter-spacing: -0.03em;
+    margin-bottom: 1.1rem;
+  }
+
+  .vertical-projects {
+    padding-bottom: 5.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2.75rem;
+  }
+
+  .showcase-card {
+    border: 2.5px solid var(--ink);
+    border-radius: 18px;
+    box-shadow: 9px 11px 0 var(--ink);
+    padding: clamp(1.5rem, 3.5vw, 2.5rem);
+    display: flex;
+    flex-direction: column;
+    gap: 1.75rem;
+  }
+
+  .showcase-card--butter {
+    background: var(--card-butter);
+  }
+
+  .showcase-card__head {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+  }
+
+  .showcase-card__badges {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.65rem;
+  }
+
+  .badge {
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    padding: 0.28rem 0.65rem;
+    border-radius: 6px;
+    border: 1.5px solid var(--ink);
+  }
+
+  .badge--amber {
+    background: var(--accent);
+    color: var(--cream);
+  }
+
+  .badge--outline {
+    background: var(--cream);
+    color: var(--ink);
+  }
+
+  .showcase-card__title {
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: clamp(1.9rem, 3.5vw, 2.75rem);
+    line-height: 1.02;
+    letter-spacing: -0.03em;
+    margin-bottom: 0.45rem;
+  }
+
+  .showcase-card__tagline {
+    font-size: 1rem;
+    line-height: 1.5;
+    color: var(--ink);
+    opacity: 0.82;
+    max-width: 54ch;
+  }
+
+  .showcase-details {
+    background: var(--cream);
+    border: 2px solid var(--ink);
+    border-radius: 14px;
+    padding: clamp(1.25rem, 3vw, 2rem);
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+    gap: clamp(1.5rem, 3vw, 2.5rem);
+  }
+
+  .detail-eyebrow {
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    color: var(--accent-deep);
+    margin-bottom: 0.75rem;
+  }
+
+  .detail-text {
+    font-size: 0.96rem;
+    line-height: 1.65;
+    color: var(--ink-muted);
+    margin-bottom: 1.25rem;
+  }
+
+  .detail-text strong {
+    color: var(--ink);
+  }
+
+  .tech-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+  }
+
+  .tech-tags span {
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--cream);
+    background: var(--ink);
+    padding: 0.3rem 0.6rem;
+    border-radius: 6px;
+  }
+
+  .highlight-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  .highlight-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.65rem;
+    font-size: 0.93rem;
+    line-height: 1.55;
+    color: var(--ink);
+  }
+
+  .highlight-star {
+    color: var(--accent);
+    flex-shrink: 0;
+    margin-top: 0.05rem;
+  }
+
+  .showcase-card__foot {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding-top: 0.5rem;
+    border-top: 1.5px dashed rgba(30, 37, 43, 0.3);
+    flex-wrap: wrap;
+  }
+
+  .showcase-card__meta {
+    font-family: var(--font-mono);
+    font-size: 0.76rem;
+    color: var(--ink);
+    opacity: 0.78;
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.45rem;
+    padding: 0.8rem 1.35rem;
+    border-radius: 10px;
+    border: 2px solid var(--ink);
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: 0.94rem;
+    text-decoration: none;
+    box-shadow: 4px 5px 0 var(--ink);
+    transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+  }
+
+  .btn:hover {
+    transform: translateY(-2px);
+  }
+
+  .btn--ink {
+    background: var(--ink);
+    color: var(--cream);
+  }
+
+  .btn--ink:hover {
+    background: var(--accent);
+    color: var(--cream);
+  }
+
+  .btn--amber {
+    background: var(--accent);
+    color: var(--cream);
+  }
+
+  .btn--amber:hover {
+    background: var(--cream);
+    color: var(--ink);
+  }
+
+  .next-slot {
+    margin-top: 2rem;
+    border: 2px dashed rgba(30, 37, 43, 0.35);
+    border-radius: 14px;
+    padding: 1.5rem 1.75rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+    color: var(--ink-muted);
+    font-size: 0.94rem;
+  }
+
+  .next-slot__label {
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    color: var(--ink);
+    background: var(--cream-warm);
+    padding: 0.3rem 0.65rem;
+    border-radius: 6px;
+    border: 1.5px solid rgba(30, 37, 43, 0.25);
+  }
+
+  @media (max-width: 980px) {
+    .section-aside {
+      text-align: left;
+    }
+  }
+
+  @media (max-width: 820px) {
+    .showcase-details {
+      grid-template-columns: 1fr;
+    }
+
+    .showcase-card {
+      box-shadow: 6px 8px 0 var(--ink);
+    }
+  }
+</style>
